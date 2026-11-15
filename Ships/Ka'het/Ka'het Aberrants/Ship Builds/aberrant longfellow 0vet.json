@@ -5,11 +5,11 @@
   "BuildFaction": 223,
   "Components": [
     {
-      "ComponentId": 1497,
+      "ComponentId": 1439,
       "X": 9
     },
     {
-      "ComponentId": 1497,
+      "ComponentId": 1439,
       "X": 13,
       "BarrelId": 1
     },

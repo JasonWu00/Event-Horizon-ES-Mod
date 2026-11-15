@@ -962,14 +962,14 @@ Changelog:
   - Adjusted parameters for many battles (starbase capture, local pirates, etc)
     - Timer now ranges from 90 at 0LY to 30 at 200LY
 
-### 0.17.1 ??? Update
+### 0.16.4 ??? Update
 
 Changelog:
 - Major Updates
   - **Added Ka'het Aberrants as a new faction, alongside appropriate ships and outfits**
   - Added a "global faction reputation" system and tracker
-    - You lose reputation when attacking faction bases and gain reputation when doing missions.
-    - Beacon nodes give an opportunity to measure your current relation with all factions.
+    - You lose reputation when attacking faction bases and gain reputation when doing missions
+    - Beacon nodes give an opportunity to measure your current relation with all factions
     - Started work on a number of spontaneous faction retaliation mechanics. They will be fully implemented in another update.
   - Increased map size from 200 to 250
 - Outfits
@@ -1032,5 +1032,3 @@ Changelog:
     - Asteroid mining
   - Reclaim quests
     - Various factions attacking stations you took from them
-  - <first> <last>
-    - Undecided as of now

@@ -746,17 +746,17 @@ Ka'het Aberrants Organization
 Ship Name | Description | Size class
 --- | --- | ---
 Aberrant Latte | n/a | Frigate
-Aberrant Chomper | ("heavily armed") | Destroyer
-Aberrant Pileup | ("larger and sturdier") | Cruiser
-Aberrant Hugger | ("lighter, yet still enlarged armaments") | Destroyer
-Aberrant Longfellow | ("extra thrusters") | Destroyer
-Aberrant Dancer | ("extra turrets") | Capital
-Aberrant Junior | ("compact, still growing") | Frigate
-Aberrant Icebreaker | ("tougher hull than most") | Battleship
 Aberrant Pike | ("sleek, elongated") | Frigate
+Aberrant Junior | ("compact, still growing") | Frigate
+Aberrant Longfellow | ("extra thrusters") | Destroyer
+Aberrant Chomper | ("heavily armed") | Destroyer
+Aberrant Hugger | ("lighter, yet still enlarged armaments") | Destroyer
+Aberrant Pileup | ("larger and sturdier") | Cruiser
 Aberrant Mole | ("sharp, bladed prow, more guns") | Cruiser
 Aberrant Whiskers | ("tail structure, agility") | Cruiser
+Aberrant Icebreaker | ("tougher hull than most") | Battleship
 Aberrant Trip | ("lopsided, deformed") | Battleship
+Aberrant Dancer | ("extra turrets") | Capital
 Aberrant Triplet | ("two or three fused") | Capital
 
 Kaltheim

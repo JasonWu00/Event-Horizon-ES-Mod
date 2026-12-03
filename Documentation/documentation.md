@@ -689,6 +689,29 @@ Chiisana Rift Steering | 1372
 Solar Battery | 1373
 Solar Cell | 1374
 
+Incipias
+Item Name | Item ID | Build IDs (if applicable)
+--- | --- | ---
+Cirrus | 571
+Stratus | 572
+Gero | 573
+Nimbus | 574
+Venta | 575
+Gas Shield | 1459
+Liquid Shield | 1460
+MH Red Thruster | 1461
+MH Red Steering | 1462
+MH Green Thruster | 1463
+MH Green Steering | 1464
+MH Blue Thruster | 1465
+MH Blue Steeriing | 1466
+Stagnation Beam | 1467
+Plasma Discharger | 1468
+Star Tail | 1469
+Star Tail Holding Rack | 1470
+Horizon Grappler | 1471
+Metallic Hydrogen Cell | 1472
+
 Ka'het
 
 Item Name | Item ID | Build IDs (if applicable)

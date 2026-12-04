@@ -3,7 +3,7 @@
   "Id": 40000001,
   "Name": "Reputation Tracker",
   "StartCondition": 1,
-  "Weight": 10.0,
+  "Weight": 1.0,
   "Nodes": [
     {
       "Id": 1,

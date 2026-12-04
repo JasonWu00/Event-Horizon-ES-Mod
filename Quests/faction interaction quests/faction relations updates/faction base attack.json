@@ -37,7 +37,7 @@
           "ButtonText": "$Attack"
         },
         {
-          "TargetNode": 50,
+          "TargetNode": 51,
           "ButtonText": "$Cancel"
         }
       ]
@@ -62,7 +62,7 @@
     {
       "Id": 40,
       "Type": 10,
-      "Message": "You have captured the base of a faction that tracks their relations with you. They will remember this. You may wish to consult a reputation tracker at a beacon for more information.",
+      "Message": "You captured a faction base whose owner keeps track of your reputation. You may wish to consult a reputation tracker at a beacon for more information.",
       "Actions": [
         {
           "TargetNode": 41,
@@ -77,7 +77,7 @@
     {
       "Id": 50,
       "Type": 10,
-      "Message": "You have attacked (but failed to capture) the base of a faction that tracks their relations with you. They will remember this. You may wish to consult a reputation tracker at a beacon for more information.",
+      "Message": "You attacked but failed to conquer a faction base whose owner keeps track of your reputation. You may wish to consult a reputation tracker at a beacon for more information.",
       "Actions": [
         {
           "TargetNode": 51,
@@ -92,7 +92,7 @@
     {
       "Id": 110,
       "Type": 15,
-      "DefaultTransition": 50,
+      "DefaultTransition": 51,
       "Transitions": [
         {
           "TargetNode": 301,
@@ -384,7 +384,7 @@
     {
       "Id": 100,
       "Type": 15,
-      "DefaultTransition": 40,
+      "DefaultTransition": 41,
       "Transitions": [
         {
           "TargetNode": 201,

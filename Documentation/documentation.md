@@ -10,6 +10,7 @@ Syndicated Systems | 100 | 203
 Confederation of Free Worlds | 150 | 204
 Marauder Pirates | 175 | 219
 Republic of Earth | 200 | 205
+Incipias | 225 | 224
 Hai | 250 | 206
 Trisolar Coalition | 250 | 218
 Sheragi | 275 | 217
@@ -18,6 +19,7 @@ Korath Exiles | 300 | 209
 Bunrodea | 325 | 221
 Wanderers | 350 | 211
 Ka'het | 350 | 210
+Ka'het Aberrants | 375 | 223
 Kaltheim | 375 | 220
 Mereti Collective | 400 | 212
 Sestor Federation | 400 | 213
@@ -422,6 +424,29 @@ R0518 | 1420
 Battlecruiser | 514 | 5140-5142
 Typhoon Torpedo VLS Rack | 1424
 
+Incipias
+Item Name | Item ID | Build IDs (if applicable)
+--- | --- | ---
+Cirrus | 571
+Stratus | 572
+Gero | 573
+Nimbus | 574
+Venta | 575
+Gas Shield | 1459
+Liquid Shield | 1460
+MH Red Thruster | 1461
+MH Red Steering | 1462
+MH Green Thruster | 1463
+MH Green Steering | 1464
+MH Blue Thruster | 1465
+MH Blue Steeriing | 1466
+Stagnation Beam | 1467
+Plasma Discharger | 1468
+Star Tail | 1469
+Star Tail Holding Rack | 1470
+Horizon Grappler | 1471
+Metallic Hydrogen Cell | 1472
+
 Hai
 
 Item Name | Item ID | Build IDs (if applicable)
@@ -688,29 +713,6 @@ Chiisana Rift Thruster | 1371
 Chiisana Rift Steering | 1372
 Solar Battery | 1373
 Solar Cell | 1374
-
-Incipias
-Item Name | Item ID | Build IDs (if applicable)
---- | --- | ---
-Cirrus | 571
-Stratus | 572
-Gero | 573
-Nimbus | 574
-Venta | 575
-Gas Shield | 1459
-Liquid Shield | 1460
-MH Red Thruster | 1461
-MH Red Steering | 1462
-MH Green Thruster | 1463
-MH Green Steering | 1464
-MH Blue Thruster | 1465
-MH Blue Steeriing | 1466
-Stagnation Beam | 1467
-Plasma Discharger | 1468
-Star Tail | 1469
-Star Tail Holding Rack | 1470
-Horizon Grappler | 1471
-Metallic Hydrogen Cell | 1472
 
 Ka'het
 
@@ -1158,8 +1160,8 @@ First unused IDs:
 
 .json file type | ID
 --- | ---
-Component | 1458
-Ship | 560
+Component | 1473
+Ship | 576
 Drone | 9040
 Quest | 1049
 

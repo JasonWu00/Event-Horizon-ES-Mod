@@ -983,6 +983,7 @@ Changelog:
 - Tech
   - Fixed an issue with the NPT 103 tech not appearing as intended in the Sestor Federaton tech tree
 - Others
+  - Fixed Xmas bases not being attackable due to the Xmas event lacking combat rules
 
 ### Update Template
 

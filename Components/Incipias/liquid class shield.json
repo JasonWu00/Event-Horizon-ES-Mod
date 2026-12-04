@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1460,
+  "Name": "Liquid-class Shield",
+  "Description": "This more advanced shield generator injects hydrogen in liquid instead of gas form. This raises the efficiency considerably but also requires more space, making this outfit popular only on larger ships.",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1460,
+  "Faction": 224,
+  "Level": 250,
+  "Icon": "liquid class shield.png",
+  "Layout": "111111111",
+  "CellType": "1",
+  "PossibleModifications": [
+    3,
+    12,
+    101
+  ]
+}

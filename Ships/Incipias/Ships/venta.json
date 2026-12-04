@@ -1,0 +1,39 @@
+{
+  "ItemType": 6,
+  "Id": 575,
+  "SizeClass": 4,
+  "Name": "Venta",
+  "Description": "When the Hicemus came to power they needed a ship to symbolize their strength. With six guns, the Venta is the most powerful ship in the Incipias' history. Thanks to its sleek and aerodynamic design it is as comfortable hunting down outlaws in space as in the clouds of a gas giant.",
+  "Faction": 224,
+  "IconImage": "venta icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "venta.png",
+  "ModelScale": 5.2,
+  "EngineColor": "#FF32FE",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.2
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.2
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "0001441000000144100000122221000012222100011222211001122221100112222110011122111000112211000055555500",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.8
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLMT"
+    }
+  ]
+}

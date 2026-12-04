@@ -1,0 +1,38 @@
+{
+  "ItemType": 6,
+  "Id": 571,
+  "Name": "Cirrus",
+  "Description": "When Pon'tes was built, the need arose for a ship that could carry large amounts of material and supplies into orbit. When the Nimbus proved insufficient at this task, the Nimbo Cirrus, a specialized cargo ship, was built. The inhabitants of Pon'tes rely on its regular deliveries for basic goods and equipment. With the recent surge in raiders from other systems, however, the Incipias hastily retrofitted the Cirrus with a single gun port.",
+  "Faction": 224,
+  "IconImage": "cirrus icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "cirrus.png",
+  "ModelScale": 1.2,
+  "EngineColor": "#FF32FE",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.2
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.2
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "0001441000000144100000122221000012222100011222211001122221100112222110011122111000112211000055555500",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.8
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLMT"
+    }
+  ]
+}

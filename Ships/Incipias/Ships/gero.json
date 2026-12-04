@@ -1,0 +1,39 @@
+{
+  "ItemType": 6,
+  "Id": 573,
+  "SizeClass": 2,
+  "Name": "Gero",
+  "Description": "The completion of Pon'tes caused a huge increase in travel between the station and Redias. Designers from Alto Shipyards quickly saw an opportunity and so the Incipias' first transport ship was built. Much like the Cirrus, the Gero is now being pressed into battle with hasty modifications to support a single turret slot.",
+  "Faction": 224,
+  "IconImage": "gero icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "gero.png",
+  "ModelScale": 3.2,
+  "EngineColor": "#FF32FE",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.2
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.2
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "0001441000000144100000122221000012222100011222211001122221100112222110011122111000112211000055555500",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.8
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLMT"
+    }
+  ]
+}

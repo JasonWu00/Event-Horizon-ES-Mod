@@ -1,0 +1,19 @@
+{
+  "ItemType": 1,
+  "Id": 1459,
+  "Name": "Gas-class Shield",
+  "Description": "Shield technology is one of the most recent developments of the Incipias. While this shield appears similar to a human shield device, it works on a completely different basis. Its core burns hydrogen, providing energy for both regeneration and other systems requirements. This proved so effective that it became the main power source of all of their ships.",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1418,
+  "Faction": 224,
+  "Level": 250,
+  "Icon": "gas class shield.png",
+  "Layout": "111111111",
+  "CellType": "1",
+  "PossibleModifications": [
+    3,
+    12,
+    101
+  ]
+}

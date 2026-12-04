@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 1476,
+  "Name": "MH Blue Steering",
+  "Description": "This steering barely provides the minimum force needed to turn a ship, but it is still used often because of how cheap it is.",
+  "DisplayCategory": 4,
+  "Availability": 1,
+  "ComponentStatsId": 1476,
+  "Faction": 224,
+  "Level": 250,
+  "Icon": "mh blue steering.png",
+  "Layout": "1111",
+  "CellType": "5",
+  "PossibleModifications": [
+    11
+  ]
+}

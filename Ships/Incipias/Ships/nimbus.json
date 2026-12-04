@@ -1,0 +1,39 @@
+{
+  "ItemType": 6,
+  "Id": 574,
+  "SizeClass": 3,
+  "Name": "Nimbus",
+  "Description": "The Nimbus is the first spaceship that the Incipias built that was truly able to navigate through a system. Since it was first manufactured it has been cherished among wealthier captains and a dream of captains just starting out.\n\nAlthough the Nimbus is labeled as a medium warship, it is multipurpose; whether one uses it for mining, passenger transport or cargo, it will perform its job nicely.",
+  "Faction": 224,
+  "IconImage": "nimbus icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "nimbus.png",
+  "ModelScale": 4.2,
+  "EngineColor": "#FF32FE",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.2
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.2
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "0001441000000144100000122221000012222100011222211001122221100112222110011122111000112211000055555500",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.8
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLMT"
+    }
+  ]
+}

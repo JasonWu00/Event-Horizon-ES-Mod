@@ -3,5 +3,7 @@
   "Id": 223,
   "Name": "Ka'het Aberrants",
   "Color": "#FF00E5",
+  "HomeStarDistance": 375,
+  "WanderingShipsDistance": 375,
   "NoMissions": true
 }

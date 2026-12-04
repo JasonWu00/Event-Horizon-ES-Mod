@@ -1,6 +1,6 @@
 # game database editor files
 *.dll
-GameDatabase.exe
+*.exe
 # shortcut to EH
 *.lnk
 *.config

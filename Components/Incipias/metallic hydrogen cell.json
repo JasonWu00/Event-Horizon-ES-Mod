@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 1472,
   "Name": "Metallic Hydrogen Cell",
-  "Description": "Hydrogen energy storage was discovered early by the Incipias because of the great amount of metallic hydrogen on their homeworld.",
+  "Description": "Hydrogen energy storage was discovered early by the Incipias because of the great amount of metallic hydrogen on their homeworld. Because Incipias ships usually access their energy at the time it is produced, only a small amount of storage is needed. Most of their ships have only a few cells installed.",
   "DisplayCategory": 3,
   "Availability": 1,
   "ComponentStatsId": 1472,
@@ -10,7 +10,6 @@
   "Level": 250,
   "Icon": "metallic hydrogen cell.png",
   "Layout": "1111",
-  "CellType": "0",
   "PossibleModifications": [
     9
   ]

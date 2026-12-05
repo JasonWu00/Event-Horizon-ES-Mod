@@ -1,11 +1,11 @@
 {
   "ItemType": 1,
-  "Id": 1475,
+  "Id": 1465,
   "Name": "MH Blue Thruster",
   "Description": "In Incipian culture, blue is the weakest color. A thruster labeled as blue does not bode well for the speed of any ship using it.",
   "DisplayCategory": 4,
   "Availability": 1,
-  "ComponentStatsId": 1475,
+  "ComponentStatsId": 1465,
   "Faction": 224,
   "Level": 250,
   "Icon": "mh blue thruster.png",

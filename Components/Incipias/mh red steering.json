@@ -1,15 +1,15 @@
 {
   "ItemType": 1,
-  "Id": 1472,
+  "Id": 1462,
   "Name": "MH Red Steering",
   "Description": "Even the Incipias realize that ships need to turn towards their target to be able to shoot it. This steering is specifically designed for combat, but captains with a lot of money find it very useful for mining.",
   "DisplayCategory": 4,
   "Availability": 1,
-  "ComponentStatsId": 1472,
+  "ComponentStatsId": 1462,
   "Faction": 224,
   "Level": 250,
   "Icon": "mh red steering.png",
-  "Layout": "111111111",
+  "Layout": "1111111111111111",
   "CellType": "5",
   "PossibleModifications": [
     11

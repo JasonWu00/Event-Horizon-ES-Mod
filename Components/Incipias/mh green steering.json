@@ -1,11 +1,11 @@
 {
   "ItemType": 1,
-  "Id": 1474,
+  "Id": 1464,
   "Name": "MH Green Steering",
   "Description": "The Incipias seem to have something against turning their ships. Even though this steering is supposed to be an upgrade from the Blue-Class steering, it is barely an improvement.",
   "DisplayCategory": 4,
   "Availability": 1,
-  "ComponentStatsId": 1474,
+  "ComponentStatsId": 1464,
   "Faction": 224,
   "Level": 250,
   "Icon": "mh green steering.png",

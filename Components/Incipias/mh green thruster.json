@@ -1,11 +1,11 @@
 {
   "ItemType": 1,
-  "Id": 1473,
+  "Id": 1463,
   "Name": "MH Green Thruster",
   "Description": "Green is a color of balance for the Incipias. This thruster balances the need for space with the need for powerful engines.",
   "DisplayCategory": 4,
   "Availability": 1,
-  "ComponentStatsId": 1473,
+  "ComponentStatsId": 1463,
   "Faction": 224,
   "Level": 250,
   "Icon": "mh green thruster.png",

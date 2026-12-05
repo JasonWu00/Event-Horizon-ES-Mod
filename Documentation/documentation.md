@@ -128,8 +128,6 @@ Non-weapon stats | Conversion
 Battery energy storage | (Energy / space) * 10 (and * 2 for Syscores and Sun Reactors)
 Alternate battery energy storage | (Energy / space) / 40 (or /20)
 Reactor energy output | Power output / space
-Engine thrust | (Thrust / size) / (ion engine thrust / size)
-Engine steering | (Steering / size) / (ion engine thrust / size)
 Module heat production | Heat / size / 250
 Module cooling | Cooling / size / 500 (or / 250 for active cooling)
 Active cooling energy cost | Energy / size / 2.5 (or 5?)
@@ -146,7 +144,8 @@ Determining stats:
 
 Calculating engine thrust: ((thrust + steering) / (sum of outfit sizes)) / scaler   
 Scaler is in the range of (2000, 1500) inclusive and decreases as the "size scale" of the engine increases   
-1x1 engines have a scaler of 2000 while Vector Engines have a scaler of 1500   
+1x1 engines have a scaler of 2000 while Vector Engines (6x4) have a scaler of 1500   
+(1 -> 2000, 2 -> 1900, 3 -> 1800, 4 -> 1700, 5 -> 1600, 6 -> 1500)    
 Afterburners have a scaler of 1000.
 
 Calculating engine power consumption: [(thrust energy + steering energy) / (sum of outfit sizes)] / 10   

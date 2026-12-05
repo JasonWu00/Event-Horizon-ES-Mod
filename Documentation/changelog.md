@@ -995,20 +995,31 @@ Changelog:
 - Others
 
 ### Planned changes:
-- Battle gameplay loop adjustments
-  - Recreating EHF: enlarge map and cause all ships to spawn at once
+- Reverse engines go in red slots
 - Add Korath afterburners (and maybe reversers too?)
 - Add the Flintlock and/or Coffer to Korath Exiles
-- Add the Cicada, Antlion, Scarab, Stag Beetle to Hai
-- Add the Ka'het Aberrants
+- Add various ships
+  - Cicada, Antlion, Scarab, Stag Beetle to Hai
+  - Hornet to Pirates
+- Add various outfits
+  - Outfit/Cargo Expansions (as drone factories) to Merchants
+  - Mining Laser to Merchants
+  - Ion Mortar to Hai
+  - Proton Cascader to Syndicate
+  - AGS Trapper Minelayer and Tremor to Marauder Pirates
+  - Jump Tunnel as a super Jump Drive
+  - Thunderhead Rack to Wanderers
 - Create 3vet Merchants builds to be used in Pirates
 - Create 3vet Pirates builds to be used in Marauder Pirates
 - Create Syndicate Extremists faction to contain the nuclear missile
 - **Add the new aliens** (in order of feasibility)
+  - Aberrants (almost done)
   - Incipias
+  - Avgi
+    - Electric engines go everywhere
+    - Torch drives are weapons
   - Successors
   - Vyu-ira and other misc alien ships
-  - Avgi
   - Gegno (all 3 subfactions at once)
   - Decompression of the faction light year requirement list
 - **Add new ships and outfits**
@@ -1017,6 +1028,8 @@ Changelog:
 - Incorporate scanners as drone and missile capturer weapons (ON HOLD)
 - Incorporate the Shunt-Strike
 - Incorporate the IBS as a C type weapon firing triple HIPC rounds
+
+#### Planned Changes: Faction Reputations
 - Faction interaction missions and corresponding loot
   - Faction raids and invasions against each other (e.g. Exiles or Unfettered attacks)
     - Exiles -> Wanderers, Mereti, Sestor, Hai, Syndicate, Republic, Remnant
@@ -1025,11 +1038,29 @@ Changelog:
     - Republic, FW -> Marauders
     - FW, Merchants, Syndicate -> Pirates
     - Possibly "extra large" variants of these quests with more ships at higher light years
+  - Spying Missions
+    - Heliarchs <> Quarg
+    - Remnant <> Exiles
+    - Mereti <> Sestor
+    - Others
+  - Tech Sampling
+    - Remnant -> everything
+    - Republic -> aliens
+    - Heliarchs -> Quarg
+    - Coalition -> Humans
   - Hunter-killer revenge attacks (after reaching a relation limit; includes unique ships)
     - Auto -100 reputation with factions you stole unique ships from
   - <first> <last> challenging the player, a "worthy adversary", with a doomstack
   - Random beacon encounters:
     - Beacon node battles between different faction groups
+      - Territorial struggles, breaking up battles, etc
     - Asteroid mining
   - Reclaim quests
     - Various factions attacking stations you took from them
+  - Max reputation rewards
+    - Open access to faction bases (shop, outfitter, shipyard)
+    - Reinforcements (special spawners for drone version of big ships)
+    - Unique ships given, if available
+    - "Tribute" (Pirates/Marauders)?
+  - Min reputation punishments
+    - Hunter-Killer forces with unique ships

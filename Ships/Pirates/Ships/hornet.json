@@ -1,0 +1,43 @@
+{
+  "ItemType": 6,
+  "Id": 577,
+  "Name": "Hornet",
+  "Description": "The Hornet is an interceptor that weighs in above its predecessor the Wasp, designed by Syndicated Shipyards to serve as a more reliable successor. It improves where the Wasp fails by a very thin margin. Many consider the Hornet to be a needless product as it offers little improvement over almost a doubly high price.",
+  "Faction": 202,
+  "IconImage": "hornet icon.png",
+  "IconScale": 0.5,
+  "ModelImage": "hornet.png",
+  "ModelScale": 1.0,
+  "EngineColor": "#00BFFF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.8
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "000004400000000004400000000442244000011442244110011112211110001112211100001122221100000022220000000022220000000055550000000005500000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.9
+      },
+      "AutoAimingArc": 20.0
+    },
+    {
+      "Position": {
+        "x": 0.7,
+        "y": 0.3
+      },
+      "AutoAimingArc": 20.0
+    },
+    {
+      "Position": {
+        "x": 0.7,
+        "y": -0.3
+      },
+      "AutoAimingArc": 20.0
+    }
+  ]
+}

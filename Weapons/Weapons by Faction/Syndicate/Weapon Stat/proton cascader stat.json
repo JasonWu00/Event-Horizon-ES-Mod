@@ -1,0 +1,11 @@
+{
+  "ItemType": 3,
+  "Id": 1496,
+  "FireRate": 0.44,
+  "Spread": 1.0,
+  "Magazine": 56,
+  "ActivationType": 1,
+  "ShotSound": "proton",
+  "ShotEffectPrefab": "FlashAdditive",
+  "ControlButtonIcon": "proton cascader.png"
+}

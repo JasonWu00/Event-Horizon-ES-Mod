@@ -1,0 +1,77 @@
+{
+  "ItemType": 25,
+  "Id": 1496,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 24.0,
+    "Range": 46.8,
+    "BulletPrefab": 1034,
+    "EnergyCost": 1.5,
+    "CanBeDisarmed": true
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "VisualEffect": 1034,
+      "Size": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "proton",
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 3034,
+      "Color": "#00000000",
+      "Quantity": 6,
+      "RandomFactor": 0.1,
+      "Rotation": "IF(Quantity <= 1, 0, RANDOM(-1,1))"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 1034,
+      "Color": "#00000000",
+      "Quantity": 8,
+      "RandomFactor": 0.1,
+      "Rotation": "IF(Quantity <= 1, 0, RANDOM(-2,2))"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 2034,
+      "Color": "#00000000",
+      "Quantity": 10,
+      "RandomFactor": 0.1,
+      "Rotation": "IF(Quantity <= 1, 0, RANDOM(-3,3))"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 4034,
+      "Color": "#00000000",
+      "Quantity": 14,
+      "RandomFactor": 0.1,
+      "Rotation": "IF(Quantity <= 1, 0, RANDOM(-4,4))"
+    },
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 5034,
+      "Color": "#00000000",
+      "Quantity": 18,
+      "RandomFactor": 0.1,
+      "Rotation": "IF(Quantity <= 1, 0, RANDOM(-5,5))"
+    }
+  ],
+  "Effects": [
+    {
+      "DamageType": 1,
+      "Power": 0.01
+    }
+  ]
+}

@@ -4,6 +4,7 @@
   "Body": {
     "Size": 1.0,
     "Velocity": 24.0,
+    "ParentVelocityEffect": 0.0,
     "Range": 62.4,
     "BulletPrefab": 1034,
     "EnergyCost": 1.5,

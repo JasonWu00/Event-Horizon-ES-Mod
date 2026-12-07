@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1468,
+  "Name": "Plasma Discharger",
+  "Description": "The Incipias started to mine asteroids long before they began intrasystem travel due to the proximity of their home world's atmosphere to its rings. As a result this mining tool seems to be more advanced than their general technology, yet it is still not comparable to the efficiency of human weapons.\n\nThe discharger itself shoots bolts of high density plasma that split up into small particles after some time. Because of the plasma infuser the fire rate is exceptional, but the energy usage is severe.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 224,
+  "Level": 125,
+  "Icon": "plasma discharger.png",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 1468,
+  "AmmunitionId": 1468,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

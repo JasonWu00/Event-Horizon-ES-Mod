@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1467,
+  "Name": "Stagnation Beam",
+  "Description": "The Stagnation Beam is one of the few technologies of the Incipias that surpasses anything humanity has made thus far - in fact, the first prototypes were built before the Incipias even dreamed of space travel. The weapon's origins lie in giant reactors that were constructed to pull asteroids out of their home planet's orbit, providing easy access to more resources.\n\nAs the Incipias' mastery of spaceflight grew, so did the generators' efficiency, which allowed for more compact, ship-based tractor beams.\n\nThe secret of how these beams work is only known to a few scientists of the Incipias who are under the control of the state.",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 224,
+  "Level": 125,
+  "Icon": "stagnation beam.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1467,
+  "AmmunitionId": 1467,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

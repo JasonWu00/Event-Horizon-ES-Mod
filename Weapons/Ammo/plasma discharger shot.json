@@ -1,0 +1,52 @@
+{
+  "ItemType": 25,
+  "Id": 1468,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 10.0,
+    "Range": 64.0,
+    "BulletPrefab": 1468,
+    "EnergyCost": 6.0,
+    "CanBeDisarmed": true
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "VisualEffect": 1022
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "plasma-discharger",
+      "Color": "#00000000"
+    },
+    {
+      "Condition": 5,
+      "EffectType": 2,
+      "Ammunition": 2468,
+      "Color": "#00000000",
+      "Quantity": 5,
+      "Rotation": "IF(Quantity <= 1, 0, RANDOM(-30,30))"
+    },
+    {
+      "Condition": 2,
+      "EffectType": 2,
+      "Ammunition": 2468,
+      "Color": "#00000000",
+      "Quantity": 5,
+      "Rotation": "IF(Quantity <= 1, 0, RANDOM(-30,30))"
+    }
+  ],
+  "Effects": [
+    {
+      "DamageType": 2,
+      "Power": 7.8
+    },
+    {
+      "Type": 14,
+      "DamageType": 2,
+      "Power": 1.2
+    }
+  ]
+}

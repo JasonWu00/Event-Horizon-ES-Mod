@@ -8,7 +8,7 @@
   "ComponentStatsId": 1461,
   "Faction": 224,
   "Level": 250,
-  "Icon": "mh red thruster.png",
+  "Icon": "mh red-class thruster.png",
   "Layout": "1111111111111111",
   "CellType": "5",
   "PossibleModifications": [

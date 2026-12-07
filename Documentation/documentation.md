@@ -271,6 +271,7 @@ Extra Large Interference Plating | 1315
 Small Radar Jammer | 1321
 Jackal | 527 | 5270-5272
 Monitor | 528 | 5280-5282
+Hornet | 577 | 5770-5772
 
 Marauder Pirates
 
@@ -289,6 +290,7 @@ Cutthroat | 445 | 4450-4452
 Bulwark | 446 | 4460-4462
 Valkyrie | 447 | 4470-4472
 Mammoth | 448 | 4480-4482
+Tremor | 578 | 5780-5782
 RT-II Radiothermal | 1319
 Accurate Gatling | 1320
 Large Radar Jammer | 1322
@@ -346,6 +348,7 @@ Nest | 342 | 3420-3422
 Roost | 343 | 3430-3432
 Skein | 344 | 3440-3442
 Dreadnought | 345 | 3450-3452
+Prototype D | 576 | 5760-5762
 Dagger | 3002
 Finch | 3003
 Chipmunk Plasma Thruster | 1040
@@ -1163,7 +1166,7 @@ First unused IDs:
 .json file type | ID
 --- | ---
 Component | 1473
-Ship | 576
+Ship | 579
 Drone | 9040
 Quest | 1049
 

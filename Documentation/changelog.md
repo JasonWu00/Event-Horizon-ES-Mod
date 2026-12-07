@@ -979,6 +979,7 @@ Changelog:
   - Fixed a copy-pasted description for the Proton Punt Cannon
   - Added Proton Cascader to Syndicated Systems
 - Ships
+  - Added Hornet to Pirates
   - Decreased cooldown time for the Harbinger 2vet
   - Replaced machine guns on 1vet Haulers with blasters
   - Replaced Meteor+Sidewinder combo on Rainmaker with Typhoon+Rocket
@@ -1003,6 +1004,10 @@ Changelog:
 - Add various ships
   - Cicada, Antlion, Scarab, Stag Beetle to Hai
   - Hornet to Pirates
+  - Palisade (Southern Quicksilver) to Free Worlds
+  - Cutlass, Super Scrapper, Tremor (from Todd's IMV and Tremor) to Marauder Pirates
+  - Support Auxiliary (from Todd's IMV) to Republic of Earth
+  - Lzdihsek (from Beyond the Sky) to Pug
 - Add various outfits
   - Outfit/Cargo Expansions (as drone factories) to Merchants
   - Mining Laser to Merchants
@@ -1016,7 +1021,7 @@ Changelog:
 - Create Syndicate Extremists faction to contain the nuclear missile
 - **Add the new aliens** (in order of feasibility)
   - Aberrants (almost done)
-  - Incipias
+  - Incipias (in progress)
   - Avgi
     - Electric engines go everywhere
     - Torch drives are weapons
@@ -1030,6 +1035,8 @@ Changelog:
 - Incorporate scanners as drone and missile capturer weapons (ON HOLD)
 - Incorporate the Shunt-Strike
 - Incorporate the IBS as a C type weapon firing triple HIPC rounds
+- Other quests
+  - Salvaging derelict ships for random outfits
 
 #### Planned Changes: Faction Reputations
 - Faction interaction missions and corresponding loot

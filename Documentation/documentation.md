@@ -171,6 +171,9 @@ Explosion ammo starts at 5000 and correspond to their parent munition in IDs.
 Gun version of turret weapons start at 2000 and correspond to their turret variant.   
 Submunitions for weapons start at 3000 and correspond to their weapon.   
 
+== Ship Cell Counts ==
+Take the square root of the outfit space and adjust from there.
+
 Merchants
 
 Item Name | Item ID | Build IDs (if applicable)

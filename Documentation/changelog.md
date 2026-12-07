@@ -976,6 +976,8 @@ Changelog:
   - Added shield and hull damage separation for some weapons
   - Updated damage of some weapons to match latest Endless Sky values
   - KP-6 Array solar generation (per cell): 6 -> 3
+  - Fixed a copy-pasted description for the Proton Punt Cannon
+  - Added Proton Cascader to Syndicated Systems
 - Ships
   - Decreased cooldown time for the Harbinger 2vet
   - Replaced machine guns on 1vet Haulers with blasters

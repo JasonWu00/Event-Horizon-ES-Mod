@@ -1,6 +1,7 @@
 {
   "ItemType": 6,
   "Id": 575,
+  "ShipType": 4,
   "SizeClass": 4,
   "Name": "Venta",
   "Description": "When the Hicemus came to power they needed a ship to symbolize their strength. With six guns, the Venta is the most powerful ship in the Incipias' history. Thanks to its sleek and aerodynamic design it is as comfortable hunting down outlaws in space as in the clouds of a gas giant.",
@@ -13,24 +14,75 @@
   "Engines": [
     {
       "Position": {
-        "x": -0.9,
-        "y": -0.2
+        "y": -0.3
       },
       "Size": 0.1
     },
     {
       "Position": {
-        "x": -0.9,
-        "y": 0.2
+        "y": 0.3
       },
       "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.2,
+        "y": 0.6
+      }
+    },
+    {
+      "Position": {
+        "x": -0.2,
+        "y": -0.6
+      }
     }
   ],
-  "Layout": "0001441000000144100000122221000012222100011222211001122221100112222110011122111000112211000055555500",
+  "Layout": "0000004404424404400000000000044044244044000000000011100022200011100000000111000222000111000000001110002220001110000000111333322233331110000001113333222333311100000044433332223333444000000444333322233334440000004445555222555544400000011155552225555111000000011555522255551100000000115555222555511000000005511002220011550000000055110022200115500000000011100222001110000000000111002220011100000000000110022200110000000000001100020001100000000000011000200011000000000000110002000110000000000000100020001000000000000000000000000000000",
   "Barrels": [
     {
       "Position": {
-        "x": 0.8
+        "x": 0.5,
+        "y": 0.4
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLMT"
+    },
+    {
+      "Position": {
+        "x": 0.5,
+        "y": 0.2
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLMT"
+    },
+    {
+      "Position": {
+        "x": 0.5,
+        "y": -0.2
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLMT"
+    },
+    {
+      "Position": {
+        "x": 0.5,
+        "y": -0.4
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLMT"
+    },
+    {
+      "Position": {
+        "x": 0.3,
+        "y": 0.65
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLMT"
+    },
+    {
+      "Position": {
+        "x": 0.3,
+        "y": -0.65
       },
       "AutoAimingArc": 20.0,
       "WeaponClass": "CLMT"

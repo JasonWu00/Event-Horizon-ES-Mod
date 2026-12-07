@@ -1,36 +1,51 @@
 {
   "ItemType": 6,
   "Id": 572,
-  "SizeClass": 1,
+  "SizeClass": 2,
   "Name": "Stratus",
   "Description": "Mining has always been a big business in Incipias society, which is why the Nimbo Stratus is the most common ship for beginning captains. Its cheap price tag and ability to bring money in quickly ensure its continuing popularity. While the Stratus could theoretically be used in combat, it stands no chance against the Nimbus and therefore has never been used by the Hicemus military forces - until now.",
   "Faction": 224,
   "IconImage": "stratus icon.png",
   "IconScale": 1.0,
   "ModelImage": "stratus.png",
-  "ModelScale": 2.2,
+  "ModelScale": 3.2,
   "EngineColor": "#FF32FE",
   "Engines": [
     {
       "Position": {
+        "x": -0.9
+      },
+      "Size": 0.2
+    },
+    {
+      "Position": {
         "x": -0.9,
-        "y": -0.2
+        "y": 0.1
       },
       "Size": 0.1
     },
     {
       "Position": {
         "x": -0.9,
-        "y": 0.2
+        "y": -0.1
       },
       "Size": 0.1
     }
   ],
-  "Layout": "0001441000000144100000122221000012222100011222211001122221100112222110011122111000112211000055555500",
+  "Layout": "0000000220000000000004422440000000000442244000000000002222000000000001222210000000001122221100000001112222111000001111222211110000111122221111000001112222111000000001222210000000000122221000000000002222000000000005555550000000000555555000000000055555500000",
   "Barrels": [
     {
       "Position": {
-        "x": 0.8
+        "x": 0.8,
+        "y": 0.2
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLMT"
+    },
+    {
+      "Position": {
+        "x": 0.8,
+        "y": -0.2
       },
       "AutoAimingArc": 20.0,
       "WeaponClass": "CLMT"

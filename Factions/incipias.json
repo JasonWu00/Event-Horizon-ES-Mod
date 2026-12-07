@@ -2,7 +2,7 @@
   "ItemType": 14,
   "Id": 224,
   "Name": "Incipias",
-  "Color": "#66009A",
-  "HomeStarDistance": 225,
-  "WanderingShipsDistance": 225
+  "Color": "#FF32FE",
+  "HomeStarDistance": 75,
+  "WanderingShipsDistance": 75
 }

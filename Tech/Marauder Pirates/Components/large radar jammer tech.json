@@ -4,5 +4,8 @@
   "ItemId": 1322,
   "Faction": 219,
   "Price": 10,
-  "Dependencies": []
+  "Dependencies": [
+    6444,
+    6436
+  ]
 }

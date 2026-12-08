@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1473,
+  "Name": "Rapid-Fire Plasma Burster",
+  "Description": "The RFPB is a next step in Plasma Cannon technology. An integrated super-preheater keeps some plasma ready-to-fire, but puts a strain on your ship's power and cooling systems, even when not shooting. When the shooting does start, ships power and cooling systems are subject to a torture test of the sort that engineers have nightmares (or fantasies) about. Most ships can manage a crippling volley, but sustained fire is nearly impossible except on the heaviest of warships.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 204,
+  "Level": 150,
+  "Icon": "plasma burster.png",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 1473,
+  "AmmunitionId": 1473,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

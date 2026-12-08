@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 2474,
+  "Name": "Mining Laser",
+  "Description": "The development of the Beam Laser in the mid-2400s not only led to advancements in space warfare, but also to the field of asteroid mining, as the traditional but inefficient method of towing asteroids to bases for extraction was supplanted by individual spacecraft that could precisely extract the ore from asteroids themselves.\n\nThe modern Mining Laser is a derivative of the Beam Laser engineered to optimize mineral yield and extraction rates at the expense of range and shield damage.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 201,
+  "Level": 25,
+  "Icon": "mining laser.png",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 2474,
+  "AmmunitionId": 2474,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

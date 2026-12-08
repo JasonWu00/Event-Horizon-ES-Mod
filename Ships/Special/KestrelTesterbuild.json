@@ -111,14 +111,7 @@
       "KeyBinding": 3
     },
     {
-      "ComponentId": 1467,
-      "X": 63,
-      "Y": 68,
-      "BarrelId": 3,
-      "KeyBinding": 1
-    },
-    {
-      "ComponentId": 1496,
+      "ComponentId": 1473,
       "X": 40,
       "Y": 69,
       "BarrelId": 4
@@ -129,6 +122,13 @@
       "Y": 69,
       "BarrelId": -1,
       "KeyBinding": 2
+    },
+    {
+      "ComponentId": 1474,
+      "X": 57,
+      "Y": 69,
+      "BarrelId": 5,
+      "KeyBinding": 1
     },
     {
       "ComponentId": 1137,

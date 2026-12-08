@@ -5,78 +5,37 @@
   "BuildFaction": 201,
   "Components": [
     {
-      "ComponentId": 55,
-      "X": 4,
-      "Y": 9,
+      "ComponentId": 1002,
+      "X": 5,
       "BarrelId": -1
     },
     {
-      "ComponentId": 58,
-      "X": 6,
-      "Y": 9,
+      "ComponentId": 1002,
+      "X": 5,
+      "Y": 2,
       "BarrelId": -1
     },
     {
-      "ComponentId": 77,
-      "X": 5,
-      "Y": 5,
-      "BarrelId": -1,
-      "KeyBinding": 1
+      "ComponentId": 2474,
+      "Y": 7
     },
     {
-      "ComponentId": 66,
-      "X": 5,
-      "BarrelId": -1,
-      "KeyBinding": 1
-    },
-    {
-      "ComponentId": 67,
-      "X": 5,
-      "Y": 2,
-      "BarrelId": -1,
-      "KeyBinding": 1
-    },
-    {
-      "ComponentId": 67,
-      "X": 6,
-      "Y": 2,
-      "BarrelId": -1,
-      "KeyBinding": 1
-    },
-    {
-      "ComponentId": 77,
-      "X": 4,
-      "Y": 7,
-      "BarrelId": -1,
-      "KeyBinding": 1
-    },
-    {
-      "ComponentId": 77,
-      "X": 6,
-      "Y": 7,
-      "BarrelId": -1,
-      "KeyBinding": 1
-    },
-    {
-      "ComponentId": 67,
+      "ComponentId": 1006,
       "X": 3,
       "Y": 7,
-      "BarrelId": -1,
-      "KeyBinding": 1
+      "BarrelId": -1
     },
     {
-      "ComponentId": 67,
+      "ComponentId": 1006,
       "X": 8,
       "Y": 7,
-      "BarrelId": -1,
-      "KeyBinding": 1
+      "BarrelId": -1
     },
     {
-      "ComponentId": 11,
-      "X": 8,
-      "Y": 8,
-      "BarrelId": -1,
-      "KeyBinding": 1
+      "ComponentId": 2474,
+      "X": 10,
+      "Y": 7,
+      "BarrelId": 1
     },
     {
       "ComponentId": 11,
@@ -86,32 +45,47 @@
       "KeyBinding": 1
     },
     {
-      "ComponentId": 77,
-      "X": 5,
-      "Y": 3,
+      "ComponentId": 11,
+      "X": 8,
+      "Y": 8,
       "BarrelId": -1,
       "KeyBinding": 1
     },
     {
-      "ComponentId": 115,
-      "X": 10,
-      "Y": 7,
-      "BarrelId": 1
+      "ComponentId": 1006,
+      "Y": 9,
+      "BarrelId": -1
     },
     {
-      "ComponentId": 115,
-      "X": 11,
-      "Y": 7,
-      "BarrelId": 1
-    },
-    {
-      "ComponentId": 115,
+      "ComponentId": 1006,
       "X": 1,
-      "Y": 7
+      "Y": 9,
+      "BarrelId": -1
     },
     {
-      "ComponentId": 115,
-      "Y": 7
+      "ComponentId": 1014,
+      "X": 4,
+      "Y": 9,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1013,
+      "X": 6,
+      "Y": 9,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1006,
+      "X": 10,
+      "Y": 9,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1006,
+      "X": 11,
+      "Y": 9,
+      "BarrelId": -1
     }
-  ]
+  ],
+  "Perks": {}
 }

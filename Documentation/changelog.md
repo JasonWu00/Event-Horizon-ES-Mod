@@ -962,7 +962,7 @@ Changelog:
   - Adjusted parameters for many battles (starbase capture, local pirates, etc)
     - Timer now ranges from 90 at 0LY to 30 at 200LY
 
-### 0.16.4 ??? Update
+### 0.16.4 "Redias" (also the third Australian Bloody Pissmas Miracle) Update
 
 Changelog:
 - Major Updates
@@ -970,19 +970,25 @@ Changelog:
   - Added a "global faction reputation" system and tracker
     - You lose reputation when attacking faction bases and gain reputation when doing missions
     - Beacon nodes give an opportunity to measure your current relation with all factions
-    - Started work on a number of spontaneous faction retaliation mechanics. They will be fully implemented in another update.
+    - Started work on a number of quests related to the reputation system. They will be fully implemented in another update.
   - Increased map size from 200 to 250
 - Outfits
   - Added shield and hull damage separation for some weapons
   - Updated damage of some weapons to match latest Endless Sky values
   - KP-6 Array solar generation (per cell): 6 -> 3
   - Fixed a copy-pasted description for the Proton Punt Cannon
+  - Added Mining Laser to Merchant Alliance
   - Added Proton Cascader to Syndicated Systems
+  - Added Rapidfire Plasma Burster to Free Worlds
+  - Moved Gatling Gun to Merchant Alliance
+  - Moved Accurate Gatling to Pirates
 - Ships
+  - Fixed an issue with Pug Tulikaa 1vet and 2vet having no outfits
   - Added Hornet to Pirates
   - Decreased cooldown time for the Harbinger 2vet
   - Replaced machine guns on 1vet Haulers with blasters
   - Replaced Meteor+Sidewinder combo on Rainmaker with Typhoon+Rocket
+  - Remade the builds for numerous Merchant ships
 - Tech
   - Fixed an issue with the NPT 103 tech not appearing as intended in the Sestor Federaton tech tree
 - Others

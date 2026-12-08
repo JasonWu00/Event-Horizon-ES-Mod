@@ -230,6 +230,11 @@ PK-6 Photovoltaic Array | 1413
 Volcano Afterburner | 1409
 Hauler 6 | 517 | 5170-5172
 Ramscoop | 1453
+Blaster | 2022
+Twin Blaster | 1296
+Blaster Turret | 4022
+Beam Laser | 2024 (Turret 1024)
+Mining Laser Turret | 1474 (Gun 2474)
 
 Pirates
 
@@ -240,7 +245,6 @@ Marauder Bounder | 326 | 3260-3262
 Quad Blaster | 1022
 Modified Blaster Turret | 1023
 Modified Blaster | 2023
-Laser Turret | 1024
 Heavy Laser Turret | 1025
 Modified Argosy | 327 | 3270-3272
 Raven | 328 | 3280-3282
@@ -254,14 +258,10 @@ Leviathan | 353 | 3530-3532
 Hogshead | 477 | 4770-4772
 Gunbarge | 511 | 5110-5112
 Pirate Freighter | 512 | 5120-5122
-Blaster | 2022
-Blaster Turret | 4022
-Laser Beam | 2024
 Heavy Laser | 2025
 Gatling Turret | 2029
 Javelin Turret | 1274
 Barrage Turret | 1275
-Twin Blaster | 1296
 Twin Mod Blaster | 1297
 Cargo Scanner | 1306
 Small Interference Plating | 1312
@@ -372,6 +372,7 @@ D23-QP | 1057
 D41-HY | 1058
 Liquid Nitrogen Cooling | 1079
 Plasma Repeater | 1084
+Rapid Fire Plasma Burster | 1473
 Quad Plasma Turret | 1246
 Capybara Plasma Engines | 1302
 Tactical Scanner | 1308
@@ -1165,7 +1166,7 @@ First unused IDs:
 
 .json file type | ID
 --- | ---
-Component | 1473
+Component | 1475
 Ship | 579
 Drone | 9040
 Quest | 1049
@@ -1208,3 +1209,4 @@ Baellie Engines | -25% thrust and turn
 Type 5 Radiant Engines | +57% thrust and turn (to match the engine buffs in [6686](https://github.com/endless-sky/endless-sky/pull/6686) and [9616](https://github.com/endless-sky/endless-sky/pull/9616))
 Sentinel Reactor | -10% reactor output
 KP-6 Array | -50% solar output
+Metallic Hydrogen Cell | x4 energy storage

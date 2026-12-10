@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1470,
+  "Name": "Star Tail Cell Storage",
+  "Description": "Because Star Tail Cells are highly volatile, they need a robust storage system. This radial design is able to withstand minor explosions by using a variant of a shield that can be deployed temporarily.\n\nOne layer of this easily expandable system is already shipped with the gun itself. To increase storage space, more layers are simply stacked on top.\n\nConveniently enough, these storage cells can also rapidly dump their contents all at once - leaving behind an unwelcome surprise for anyone following too closely.",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 224,
+  "Level": 100,
+  "Icon": "star tail cell storage.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1470,
+  "AmmunitionId": 1469,
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

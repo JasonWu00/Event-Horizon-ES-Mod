@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1476,
+  "Name": "Thunderhead Rack",
+  "Description": "The Thunderhead Storage Rack is used to store extra ammunition for Thunderhead Launchers - or, in this case, launching missiles in bursts instead of salvos.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 211,
+  "Level": 375,
+  "Icon": "thunderhead rack.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1476,
+  "AmmunitionId": 1208,
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

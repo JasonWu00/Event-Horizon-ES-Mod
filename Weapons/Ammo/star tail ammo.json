@@ -1,0 +1,38 @@
+{
+  "ItemType": 25,
+  "Id": 2469,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 10.0,
+    "Range": 30.0,
+    "Weight": 0.1,
+    "BulletPrefab": 1469,
+    "EnergyCost": 2.5,
+    "CanBeDisarmed": true,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1,
+    "SmartAim": true
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "VisualEffect": 1469
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "seeker",
+      "Color": "#00000000"
+    }
+  ],
+  "Effects": [
+    {
+      "DamageType": 1,
+      "Power": 3.7
+    }
+  ]
+}

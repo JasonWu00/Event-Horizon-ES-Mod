@@ -1,0 +1,95 @@
+{
+  "ItemType": 26,
+  "Id": 1469,
+  "Elements": [
+    {
+      "Image": "star tail hit+1.png",
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+2.png",
+      "StartTime": 0.05,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+3.png",
+      "StartTime": 0.1,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+4.png",
+      "StartTime": 0.15,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+5.png",
+      "StartTime": 0.2,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+6.png",
+      "StartTime": 0.55,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+7.png",
+      "StartTime": 0.6,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+8.png",
+      "StartTime": 0.65,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+9.png",
+      "StartTime": 0.7,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+10.png",
+      "StartTime": 0.75,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+11.png",
+      "StartTime": 0.8,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+12.png",
+      "StartTime": 0.85,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+13.png",
+      "StartTime": 0.9,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+14.png",
+      "StartTime": 0.95,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+15.png",
+      "StartTime": 1.0,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+16.png",
+      "StartTime": 1.05,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+17.png",
+      "StartTime": 1.1,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail hit+18.png",
+      "StartTime": 1.15,
+      "Lifetime": 0.1
+    }
+  ]
+}

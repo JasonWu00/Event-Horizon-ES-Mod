@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1469,
+  "Name": "Star Tail Launcher",
+  "Description": "Little to no information about this weapon has ever been made public. Rumors are that it shoots highly volatile plasma chunks.\n\nCaptains that have used this weapon say that its projectiles could change direction mid-flight, and were able to follow their targets despite attempts by their victims to dodge the shots.",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 224,
+  "Level": 100,
+  "Icon": "star tail launcher.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1469,
+  "AmmunitionId": 1469,
+  "WeaponSlotType": "M",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

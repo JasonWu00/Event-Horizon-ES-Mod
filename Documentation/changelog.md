@@ -966,11 +966,11 @@ Changelog:
 
 Changelog:
 - Major Updates
-  - **Added Ka'het Aberrants as a new faction, alongside appropriate ships and outfits**
+  - **Added Ka'het Aberrants and Incipias as new factions, alongside appropriate ships and outfits**
   - Added a "global faction reputation" system and tracker
     - You lose reputation when attacking faction bases and gain reputation when doing missions
     - Beacon nodes give an opportunity to measure your current relation with all factions
-    - Started work on a number of quests related to the reputation system. They will be fully implemented in another update.
+    - Started work on a number of quests related to the reputation system. They will be fully implemented in later updates.
   - Increased map size from 200 to 250
 - Outfits
   - Added shield and hull damage separation for some weapons
@@ -980,10 +980,12 @@ Changelog:
   - Added Mining Laser to Merchant Alliance
   - Added Proton Cascader to Syndicated Systems
   - Added Rapidfire Plasma Burster to Free Worlds
+  - Added Thunderhead Rack to Wanderers
   - Moved Gatling Gun to Merchant Alliance
   - Moved Accurate Gatling to Pirates
 - Ships
   - Fixed an issue with Pug Tulikaa 1vet and 2vet having no outfits
+  - Fixed an issue with the Quarg Wardragon having negative regen
   - Added Hornet to Pirates
   - Decreased cooldown time for the Harbinger 2vet
   - Replaced machine guns on 1vet Haulers with blasters
@@ -1009,7 +1011,6 @@ Changelog:
 - Add the Flintlock and/or Coffer to Korath Exiles
 - Add various ships
   - Cicada, Antlion, Scarab, Stag Beetle to Hai
-  - Hornet to Pirates
   - Palisade (Southern Quicksilver) to Free Worlds
   - Cutlass, Super Scrapper, Tremor (from Todd's IMV and Tremor) to Marauder Pirates
   - Support Auxiliary (from Todd's IMV) to Republic of Earth

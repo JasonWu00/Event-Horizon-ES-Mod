@@ -122,6 +122,7 @@ Missile, torpedo reload | Reload / 5 (and / 2.25 for pods)
 Cannon reload | Reload / 2
 Scanner range | ???
 Anti-missile range | Range * 0.2 (Put the value in "Size" field)
+Burst-fire missile/rocket outfit reloads | Salvo-fire outfit reload / (burst-fire count : salvo-fire count) + "a little wiggle room"
 
 Non-weapon stats | Conversion
 --- | ---
@@ -448,7 +449,7 @@ MH Blue Thruster | 1465
 MH Blue Steeriing | 1466
 Stagnation Beam | 1467
 Plasma Discharger | 1468
-Star Tail | 1469
+Star Tail Launcher | 1469
 Star Tail Holding Rack | 1470
 Horizon Grappler | 1471
 Metallic Hydrogen Cell | 1472
@@ -840,6 +841,7 @@ Wanderer Heat Sink | 1205
 Wanderer Large Heat Sink | 1206
 Sunbeam Turret | 1207 (gun 2207)
 Thunderhead Launcher | 1208 (fragment 3208)
+Thunderhead Storage Rack | 1476
 Wanderer AM | 1209
 Wanderer Heavy AM | 1210
 Type 0 Radiant Engines | 1211
@@ -1166,7 +1168,7 @@ First unused IDs:
 
 .json file type | ID
 --- | ---
-Component | 1475
+Component | 1476
 Ship | 579
 Drone | 9040
 Quest | 1049

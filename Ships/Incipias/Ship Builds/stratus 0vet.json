@@ -2,5 +2,78 @@
   "ItemType": 8,
   "Id": 5720,
   "ShipId": 572,
-  "BuildFaction": 224
+  "BuildFaction": 224,
+  "Components": [
+    {
+      "ComponentId": 1472,
+      "X": 7,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1468,
+      "X": 5,
+      "Y": 1
+    },
+    {
+      "ComponentId": 1468,
+      "X": 9,
+      "Y": 1,
+      "BarrelId": 1
+    },
+    {
+      "ComponentId": 1460,
+      "X": 6,
+      "Y": 3,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 11,
+      "X": 4,
+      "Y": 5,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 11,
+      "X": 10,
+      "Y": 5,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 10,
+      "X": 3,
+      "Y": 7,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 10,
+      "X": 10,
+      "Y": 7,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1472,
+      "X": 5,
+      "Y": 10,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1472,
+      "X": 9,
+      "Y": 10,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1463,
+      "X": 5,
+      "Y": 13,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1464,
+      "X": 8,
+      "Y": 13,
+      "BarrelId": -1
+    }
+  ],
+  "Perks": {}
 }

@@ -92,7 +92,8 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "stagnation beam turret sprite.png"
+      "Image": "stagnation beam turret sprite.png",
+      "Size": 0.1
     }
   ]
 }

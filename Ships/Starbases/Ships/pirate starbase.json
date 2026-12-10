@@ -30,7 +30,7 @@
       },
       "Rotation": 30.0,
       "AutoAimingArc": 80.0,
-      "Image": "laser turret sprite.png",
+      "Image": "heavy laser turret sprite.png",
       "Size": 0.12
     },
     {
@@ -40,7 +40,7 @@
       },
       "Rotation": 200.0,
       "AutoAimingArc": 80.0,
-      "Image": "laser turret sprite.png",
+      "Image": "heavy laser turret sprite.png",
       "Size": 0.12
     },
     {

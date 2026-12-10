@@ -4,7 +4,7 @@
   "WeaponClass": 3,
   "FireRate": 0.02,
   "Spread": 10.0,
-  "Magazine": 3,
+  "Magazine": 20,
   "ActivationType": 1,
   "ShotEffectPrefab": "OrbAdditive",
   "ControlButtonIcon": "thunderhead.png"

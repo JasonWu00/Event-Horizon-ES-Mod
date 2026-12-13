@@ -66,6 +66,20 @@
       "BarrelId": -1
     },
     {
+      "ComponentId": 1469,
+      "X": 3,
+      "Y": 7,
+      "BarrelId": 4,
+      "KeyBinding": 1
+    },
+    {
+      "ComponentId": 1469,
+      "X": 17,
+      "Y": 7,
+      "BarrelId": 5,
+      "KeyBinding": 1
+    },
+    {
       "ComponentId": 1461,
       "X": 6,
       "Y": 9,

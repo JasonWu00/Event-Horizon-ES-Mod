@@ -22,6 +22,11 @@
       "BarrelId": -1
     },
     {
+      "ComponentId": 1469,
+      "X": 5,
+      "Y": 5
+    },
+    {
       "ComponentId": 10,
       "X": 2,
       "Y": 7,

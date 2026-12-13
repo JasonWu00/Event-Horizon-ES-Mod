@@ -6,6 +6,13 @@
   "BuildFaction": 217,
   "Components": [
     {
+      "ComponentId": 9024,
+      "X": 12,
+      "Y": 2,
+      "BarrelId": -1,
+      "KeyBinding": -1
+    },
+    {
       "ComponentId": 1271,
       "X": 8,
       "Y": 4,
@@ -17,6 +24,12 @@
       "Y": 4,
       "BarrelId": 1,
       "KeyBinding": 2
+    },
+    {
+      "ComponentId": 2110,
+      "X": 12,
+      "Y": 5,
+      "BarrelId": -1
     },
     {
       "ComponentId": 1271,
@@ -35,6 +48,14 @@
     {
       "ComponentId": 9024,
       "X": 8,
+      "Y": 8,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1265,
+      "Modification": 3,
+      "Quality": 5,
+      "X": 12,
       "Y": 8,
       "BarrelId": -1
     },
@@ -59,13 +80,15 @@
     {
       "ComponentId": 1398,
       "Y": 11,
-      "BarrelId": 4
+      "BarrelId": 4,
+      "KeyBinding": 1
     },
     {
       "ComponentId": 1398,
       "X": 24,
       "Y": 11,
-      "BarrelId": 5
+      "BarrelId": 5,
+      "KeyBinding": 1
     },
     {
       "ComponentId": 1377,
@@ -142,6 +165,8 @@
     },
     {
       "ComponentId": 1266,
+      "Modification": 11,
+      "Quality": 5,
       "Y": 17,
       "BarrelId": -1
     },
@@ -161,6 +186,8 @@
     },
     {
       "ComponentId": 1266,
+      "Modification": 11,
+      "Quality": 5,
       "X": 24,
       "Y": 17,
       "BarrelId": -1

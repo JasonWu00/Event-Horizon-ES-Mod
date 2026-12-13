@@ -94,6 +94,30 @@
       "BarrelId": -1
     },
     {
+      "ComponentId": 69,
+      "X": 3,
+      "Y": 14,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 4,
+      "Y": 14,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 22,
+      "Y": 14,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 23,
+      "Y": 14,
+      "BarrelId": -1
+    },
+    {
       "ComponentId": 2110,
       "X": 24,
       "Y": 14,

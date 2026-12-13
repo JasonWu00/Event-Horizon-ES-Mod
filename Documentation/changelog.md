@@ -981,8 +981,6 @@ Changelog:
   - Added Proton Cascader to Syndicated Systems
   - Added Rapidfire Plasma Burster to Free Worlds
   - Added Thunderhead Rack to Wanderers
-  - Moved Gatling Gun to Merchant Alliance
-  - Moved Accurate Gatling to Pirates
 - Ships
   - Fixed an issue with Pug Tulikaa 1vet and 2vet having no outfits
   - Fixed an issue with the Quarg Wardragon having negative regen
@@ -993,6 +991,8 @@ Changelog:
   - Remade the builds for numerous Merchant ships
 - Tech
   - Fixed an issue with the NPT 103 tech not appearing as intended in the Sestor Federaton tech tree
+  - Moved Gatling Gun to Merchant Alliance
+  - Moved Accurate Gatling to Pirates
 - Others
   - Fixed Xmas bases not being attackable due to the Xmas event lacking combat rules
 

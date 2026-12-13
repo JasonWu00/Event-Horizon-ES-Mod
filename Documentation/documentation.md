@@ -980,7 +980,7 @@ Celestial Culverin | 1431
 Astral Ribault | 1432
 Slipstream Projector | 1437
 
-Starbases
+Starbases / Stations
 
 Item Name | Item ID
 --- | ---
@@ -989,6 +989,7 @@ Pirates | 2202
 Syndicate | 2203
 FW | 2204
 Republic | 2205
+Incipias | 2224 (size 30)
 Hai | 2206 (size 32)
 Remnant | 2207 (size 35)
 Heliarchs | 2208 (size 42)

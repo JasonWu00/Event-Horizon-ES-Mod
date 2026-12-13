@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 1393,
   "Name": "Heavy Blaster Turret",
-  "Description": "Turreted version of the heavy blaster. While it's significantly larger than Proton Turrets it's also capable of outputting more fire power to combat larger warships.",
+  "Description": "A twin-linked turreted version of the Heavy Blaster.",
   "DisplayCategory": 1,
   "Availability": 1,
   "ComponentStatsId": 1,

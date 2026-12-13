@@ -5,6 +5,6 @@
   "Image": "star tail.png",
   "Size": 0.5,
   "MainColor": "#000000",
-  "SecondColor": "#000000",
+  "SecondColor": "#00000000",
   "SecondColorMode": 1
 }

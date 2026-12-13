@@ -1,0 +1,50 @@
+{
+  "ItemType": 26,
+  "Id": 1469,
+  "Elements": [
+    {
+      "Image": "star tail upload+0.png",
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail upload+1.png",
+      "StartTime": 0.05,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail upload+2.png",
+      "StartTime": 0.1,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail upload+3.png",
+      "StartTime": 0.15,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail upload+4.png",
+      "StartTime": 0.2,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail upload+5.png",
+      "StartTime": 0.25,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail upload+6.png",
+      "StartTime": 0.3,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail upload+7.png",
+      "StartTime": 0.35,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "star tail upload+8.png",
+      "StartTime": 0.4,
+      "Lifetime": 0.1
+    }
+  ]
+}

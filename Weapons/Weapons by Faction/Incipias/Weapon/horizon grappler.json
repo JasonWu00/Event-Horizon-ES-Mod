@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1471,
+  "Name": "Horizon Grappler",
+  "Description": "The pinnacle of Incipian technology is represented by this mining utility. Perfected over centuries, this tractor beam is far beyond anything the Incipias have developed so far. The beam's name originates from its first prototypes developed before the advent of spaceflight, which gathered minerals by pulling asteroids from their homeworld's rings into its atmosphere.",
+  "DisplayCategory": 1,
+  "Availability": 3,
+  "ComponentStatsId": 1,
+  "Faction": 224,
+  "Level": 150,
+  "Icon": "horizon grappler.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1471,
+  "AmmunitionId": 1471,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

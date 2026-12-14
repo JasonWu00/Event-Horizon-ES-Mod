@@ -3,10 +3,12 @@
   "Id": 1294,
   "Body": {
     "Size": 1.0,
+    "AttachedToParent": true,
     "Range": 59.0,
     "Lifetime": 0.1,
     "BulletPrefab": 1149,
-    "EnergyCost": 19.8
+    "EnergyCost": 19.8,
+    "AiBulletBehavior": 2
   },
   "Triggers": [
     {

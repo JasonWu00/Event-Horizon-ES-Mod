@@ -1,0 +1,52 @@
+{
+  "ItemType": 12,
+  "Id": 102,
+  "Description": "$SuperDroneMod",
+  "Modifications": [
+    {
+      "Type": 10,
+      "Gray3": 0.5,
+      "Gray2": 0.7,
+      "Gray1": 0.8,
+      "Green": 1.3,
+      "Purple": 1.8,
+      "Gold": 2.5
+    },
+    {
+      "Type": 11,
+      "Gray3": 0.5,
+      "Gray2": 0.7,
+      "Gray1": 0.8,
+      "Green": 1.2,
+      "Purple": 1.8,
+      "Gold": 2.5
+    },
+    {
+      "Type": 12,
+      "Gray3": 0.5,
+      "Gray2": 0.7,
+      "Gray1": 0.8,
+      "Green": 1.2,
+      "Purple": 1.5,
+      "Gold": 1.8
+    },
+    {
+      "Type": 13,
+      "Gray3": 0.5,
+      "Gray2": 0.7,
+      "Gray1": 0.8,
+      "Green": 1.2,
+      "Purple": 1.5,
+      "Gold": 1.8
+    },
+    {
+      "Type": 61,
+      "Gray3": 2.0,
+      "Gray2": 1.5,
+      "Gray1": 1.2,
+      "Green": 0.9,
+      "Purple": 0.75,
+      "Gold": 0.5
+    }
+  ]
+}

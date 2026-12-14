@@ -434,9 +434,9 @@ Typhoon Torpedo VLS Rack | 1424
 Incipias
 Item Name | Item ID | Build IDs (if applicable)
 --- | --- | ---
+Gero | 573
 Cirrus | 571
 Stratus | 572
-Gero | 573
 Nimbus | 574
 Venta | 575
 Gas Shield | 1459

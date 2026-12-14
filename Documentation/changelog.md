@@ -967,16 +967,21 @@ Changelog:
 Changelog:
 - Major Updates
   - **Added Ka'het Aberrants and Incipias as new factions, alongside appropriate ships and outfits**
+    - Ka'het Aberrants spawn from 375 LY and Incipias from 125 LY
   - Added a "global faction reputation" system and tracker
     - You lose reputation when attacking faction bases and gain reputation when doing missions
+      - Incipias are currently not included in the reputation tracker, this will be changed next update
     - Beacon nodes give an opportunity to measure your current relation with all factions
     - Started work on a number of quests related to the reputation system. They will be fully implemented in later updates.
   - Increased map size from 200 to 250
 - Outfits
+  - Added a combined outfit quality modifier as a possible option for some drones
   - Added shield and hull damage separation for some weapons
   - Updated damage of some weapons to match latest Endless Sky values
   - KP-6 Array solar generation (per cell): 6 -> 3
   - Fixed a copy-pasted description for the Proton Punt Cannon
+  - Fixed an issue with the Korath Expeller having the wrong ammo type
+  - Gave Mereti Minelayers a custom explode vfx
   - Added Mining Laser to Merchant Alliance
   - Added Proton Cascader to Syndicated Systems
   - Added Rapidfire Plasma Burster to Free Worlds
@@ -989,12 +994,22 @@ Changelog:
   - Replaced machine guns on 1vet Haulers with blasters
   - Replaced Meteor+Sidewinder combo on Rainmaker with Typhoon+Rocket
   - Remade the builds for numerous Merchant ships
+  - Added the Flamethrower, RapidFire Plasma Burster, and Proton Punt Gun to some Free Worlds builds
 - Tech
   - Fixed an issue with the NPT 103 tech not appearing as intended in the Sestor Federaton tech tree
   - Moved Gatling Gun to Merchant Alliance
   - Moved Accurate Gatling to Pirates
 - Others
   - Fixed Xmas bases not being attackable due to the Xmas event lacking combat rules
+
+### 0.16.5 / 0.17.1 ??? Update
+
+Changelog:
+- Major Updates
+- Outfits
+- Ships
+- Tech
+- Others
 
 ### Update Template
 
@@ -1069,7 +1084,7 @@ Changelog:
   - <first> <last> challenging the player, a "worthy adversary", with a doomstack
   - Random beacon encounters:
     - Beacon node battles between different faction groups
-      - Territorial struggles, breaking up battles, etc
+      - Territorial struggles, breaking up battles, saving Bactrians, etc
     - Asteroid mining
   - Reclaim quests
     - Various factions attacking stations you took from them

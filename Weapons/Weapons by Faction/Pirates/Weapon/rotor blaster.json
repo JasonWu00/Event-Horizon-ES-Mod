@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1475,
+  "Name": "Rotor Blaster",
+  "Description": "The Rotor Blaster uses four overclocked blasters to fire an almost continuous stream of energy.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 201,
+  "Level": 50,
+  "Icon": "rotor blaster.png",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 1475,
+  "AmmunitionId": 1023,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

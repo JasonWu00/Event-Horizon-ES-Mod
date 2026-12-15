@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1477,
+  "Name": "Tri-Gatling Gun",
+  "Description": "The same engineers who built the Rotor Blaster looked at the Gatling Gun and decided that it needed to be triple-linked too.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 202,
+  "Level": 50,
+  "Icon": "trigat.png",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 1477,
+  "AmmunitionId": 1320,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

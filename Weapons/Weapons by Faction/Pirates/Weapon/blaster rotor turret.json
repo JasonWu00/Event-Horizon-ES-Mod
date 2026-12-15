@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1476,
+  "Name": "Blaster Rotor Turret",
+  "Description": "The same pirate engineers who designed the Twin Modified Blaster applied their strategy to the Quad Blaster by welding two more Blasters onto the turret mount.",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 202,
+  "Level": 75,
+  "Icon": "blaster rotor turret.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1476,
+  "AmmunitionId": 1022,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

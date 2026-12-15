@@ -273,6 +273,8 @@ Small Radar Jammer | 1321
 Jackal | 527 | 5270-5272
 Monitor | 528 | 5280-5282
 Hornet | 577 | 5770-5772
+Rotor Blaster | 1475
+Blaster Rotor Turret | 1476
 
 Marauder Pirates
 
@@ -299,6 +301,7 @@ Enforcer | 476 | 4760-4762
 Saber | 478 | 4780-4782
 Heavy Blaster Turret | 1393 (gun 2393)
 Overcharged Heavy Blaster | 1430
+Tri-Gatling | 1477
 
 Syndicate
 
@@ -374,6 +377,7 @@ D41-HY | 1058
 Liquid Nitrogen Cooling | 1079
 Plasma Repeater | 1084
 Rapid Fire Plasma Burster | 1473
+Plasma Gatling | 1474
 Quad Plasma Turret | 1246
 Capybara Plasma Engines | 1302
 Tactical Scanner | 1308

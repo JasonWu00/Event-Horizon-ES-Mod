@@ -982,19 +982,22 @@ Changelog:
   - Fixed a copy-pasted description for the Proton Punt Cannon
   - Fixed an issue with the Korath Expeller having the wrong ammo type
   - Gave Mereti Minelayers a custom explode vfx
-  - Added Mining Laser to Merchant Alliance
-  - Added Proton Cascader to Syndicated Systems
-  - Added Rapidfire Plasma Burster to Free Worlds
-  - Added Thunderhead Rack to Wanderers
+  - Added various new outfits
+    - Merchant Alliance: Mining Laser
+    - Pirates: Rotor Blaster, Blaster Rotor Turret
+    - Syndicated Systems: Proton Cascader
+    - Confederation of Free Worlds: Rapidfire Plasma Burster, Plasma Gatling
+    - Wanderers: Thunderhead Rack
 - Ships
   - Fixed an issue with Pug Tulikaa 1vet and 2vet having no outfits
   - Fixed an issue with the Quarg Wardragon having negative regen
-  - Added Hornet to Pirates
   - Decreased cooldown time for the Harbinger 2vet
   - Replaced machine guns on 1vet Haulers with blasters
   - Replaced Meteor+Sidewinder combo on Rainmaker with Typhoon+Rocket
   - Remade the builds for numerous Merchant ships
   - Added the Flamethrower, RapidFire Plasma Burster, and Proton Punt Gun to some Free Worlds builds
+  - Added various ships
+    - Pirates: Hornet
 - Tech
   - Fixed an issue with the NPT 103 tech not appearing as intended in the Sestor Federaton tech tree
   - Moved Gatling Gun to Merchant Alliance

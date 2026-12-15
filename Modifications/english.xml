@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <resources>
-	<string name="DefRegenMod">Defense $1\nRepair Rate $4\Shield Recharge Rate $5</string>
+	<string name="DefRegenMod">Defense $1\nRepair Rate $4\nShield Recharge Rate $5</string>
 	<string name="SuperDroneMod">Damage $1\nDefense $2\nDrones Speed $3\nRange $4\nEnergy Cost $5</string>
 </resources>

@@ -32,11 +32,18 @@ License: CC-BY-SA-4.0
 Comment: Converted from .wav to .ogg using AscensionGameDev's Batch .wav To .ogg Converter (https://github.com/AscensionGameDev/Batch-Wav-To-Ogg-Converter).
 
 Files:
+  Component Images/Drak/antimatter*
   Component Images/Pirates/b class plating*
   Component Images/Pirates/d class plating*
   Component Images/Pirates/f class plating*
   Component Images/Pirates/s class plating*
   Component Images/Pirates/interference plating*
+  Component Images/flux torpedo*
+  Component Images/thermite torpedo*
+  Component Images/*mine placer*
+  Component Images/*blackhole*
+  Weapons/Ammo Images/flux*
+  Weapons/Ammo Images/thermite*
 Copyright: Jonathan Steck <jsteck2000@gmail.com>
 License: CC-BY-SA-4.0
 Comment: Derived from works by Michael Zahniser (under the same license).
@@ -61,23 +68,41 @@ License: CC-BY-SA-4.0
 Comment: Derived from works by Michael Zahniser (under the same license).
 
 Files:
-  Ship Images/Korath/Sestor/kiv 750*
   Ship Images/Korath/fo ionizer*
   Ship Images/Korath/fo detainer*
+  Ship Images/Korath/Sestor/kiv 750*
+  Ship Images/Syndicate/harbinger*
   Component Images/Korath/Sestor/ionizer*
+  Component Images/Syndicate/proton cascader*
+  Component Images/Syndicate/sentinel reactor*
 Copyright: Ejo Thims
 License: CC-BY-SA-4.0
 Comment:
 
 Files:
   Component Images/Korath/reality class vector engines*
-  Component Images/Wanderers/type 0 radiant engines*
   Component Images/Korath/Mereti/disruptor*
+  Component Images/Pirates/blaster rotor*
+  Component Images/Republic/dual electron*
+  Component Images/Wanderers/type 0 radiant engines*
+  Component Images/storage locker*
+  Component Images/toolrack*
   Ship Images/Korath/Sestor/tor 681*
   Ship Images/Korath/Mereti/model 1024*
+  Ship Images/Merchant/paltry freighter*
+  Ship Images/Quarg/balaur*
+  Ship Images/Wanderers/scud*
 Copyright: Darcy Manoel <Darcman00@gmail.com>
 License: CC-BY-SA-4.0
 Comment: Derived from works by Michael Zahniser (under the same license).
+
+Files:
+  Component Images/FW/quad plasma turret*
+  Component Images/Pirates/laser*quad*
+  Component Images/Pirates/gat turret*
+  Component Images/Pirates/trigat*
+Copyright: Kitteh
+License: CC-BY-SA-4.0
 
 Files:
   Ship Images/Korath/Exiles/pillager*
@@ -86,11 +111,34 @@ License: CC-BY-SA-4.0
 Comment: Derived from works by Michael Zahniser (under the same license).
 
 Files:
+  Component Images/FW/SLD*
   Component Images/Kaltheim/*
   Ship Images/Kaltheim/*
 Copyright: Makuta-Miras (https://github.com/Makuta-Miras)
 License: CC-BY-SA-4.0
 Comment: Taken from The Enclave plugin for Endless Sky.
+
+Files:
+  Ship Images/Korath/korath battleship*
+Copyright: X-27 (www.youtube.com/x-27yt)
+License: CC-BY-SA-4.0
+
+Files:
+  Component Images/*armory*
+  Component Images/FW/plasma gatling*
+Copyright: Phil Morle
+License: CC-BY-SA-4.0
+
+Files:
+  Ship Images/Republic/glaive*
+Copyright: JimmyFiryh (@firyh [Discord])
+License: CC-BY-SA-4.0
+
+Files:
+  Ship Images/Hai/antilion*
+Copyright: Hurleveur (https://github.com/Hurleveur)
+licenses: CC-BY-SA 4.0
+Comment: Derived from works of Michael Zahniser (under the same license).
 
 Files:
   Component Images/dimensional eraser*
@@ -100,24 +148,20 @@ Copyright: Gefüllte Taubenbrust <jeaminer23@gmail.com>
 License: CC-BY-SA-4.0
 
 Files:
-  Ship Images/hai mantis*
-  Component Images/hai mantis*
-  Component Images/penta pulser*
   Component Images/octa annihilator*
-  images/hardpoint/octa annihilator*
-  Component Images/pulse sniper*
-  Component Images/long pulse sniper*
-  images/hardpoint/penta pulser*
-  Weapons/Ammo Images/octa annihilator spin/octa annihilator~*
-  Weapons/Ammo Images/octa annihilator wobble/octa annihilator~*
+  Component Images/octa annihilator*
+  Component Images/penta pulser*
+  Ship Images/hai mantis*
+  Ship Images/Hai/phrynus*
+  Weapons/Ammo Images/octa annihilator*
 Copyright: Ejo Thims
 License: CC-BY-SA-4.0
 Comment: Derived from works by Michael Zahniser (under the same license).
 
 Files:
   icon*.png
-  Ship Images/hai tarantula*
   Component Images/unfettered bomb*
+  Ship Images/hai tarantula*
   Weapons/Ammo Images/unfettered bomb*
   Weapons/Buttons/unfettered bomb*
 Copyright: Redpilot57
@@ -158,59 +202,86 @@ License: CC-BY-SA-4.0
 Comment: Derived from works by Matthew Smestad (under the same license).
 
 Files:
+  Component Images/FW/proton punt*
+  Component Images/Pug/aeekeiri*
   Component Images/Quarg/tachyon*
   Component Images/Quarg/singularity*
+  Component Images/Quarg/gravitational device*
+  Component Images/Quarg/starpike*
+  Component Images/Syndicate/spearfish*
+  Component Images/*mgf*
+  Ship Images/Korath/*greenhouse*
+  Ship Images/Marauder Pirates/tremor*
+  Ship Images/Pug/tulikaa*
   Ship Images/Quarg/amphithere*
   Ship Images/Quarg/drake*
   Ship Images/Quarg/fafnir*
+  Ship Images/Quarg/gtunahai*
   Ship Images/Quarg/hydra*
   Ship Images/Quarg/kaukas*
+  Ship Images/Quarg/psuchawrl*
   Ship Images/Quarg/slibinas*
   Ship Images/Quarg/tarasque*
-  Ship Images/Korath/model 256 greenhouse*
-  Ship Images/Korath/model 1024 greenhouse*
+  Ship Images/Syndicate/prong*
+  Ship Images/*mgf*
+  Ship Images/*imv*
 Copyright: 1010todd (https://github.com/1010todd)
 License: CC-BY-SA-4.0
 Comment:
 
 Files:
   Component Images/Hai/monolith reactor*
-  Ship Images/Hai locust*
-  Component Images/Sheragi/*core*
   Component Images/Sheragi/*afterburner*
-  Component Images/Sheragi/pulse beam*
-  Component Images/Sheragi/particle waveform cannon*
-  Component Images/Sheragi/solar intake*
-  Component Images/Sheragi/medium*
+  Component Images/Sheragi/*core*
+  Component Images/Sheragi/*fission*
   Component Images/Sheragi/kinetic spear*
+  Component Images/Sheragi/medium*
+  Component Images/Sheragi/particle waveform cannon*
+  Component Images/Sheragi/pulse beam*
+  Component Images/Sheragi/sheragi hyperdrive*
+  Component Images/Sheragi/solar intake*
+  Ship Images/Sheragi/*
+  Ship Images/Hai locust*
 Copyright: Petersupes
 License: CC-BY-SA-4.0
 Comment: Derived from works by Michael Zahniser (under the same license).
 
 Files:
-  Component Images/Korath/Sestor/detainer turret*
-  Component Images/Korath/Sestor/double detainer turret*
-  Component Images/Korath/Mereti/double slicer turret*
-  Ship Images/Korath/Sestor/fet 243*
-  Component Images/Wanderers/wanderer heavy antimissile*
   Component Images/Hai/ionic blaster*
   Component Images/Hai/ionic turret*
   Component Images/Hai/ion mortar*
-  Component Images/Pirates/barrage turret*
-  Component Images/Pirates/javelin turret*
+  Component Images/Korath/Sestor/detainer turret*
+  Component Images/Korath/Sestor/double detainer turret*
+  Component Images/Korath/Mereti/double slicer turret*
   Component Images/Marauder Pirates/modified radiothermal*
   Component Images/Marauder Pirates/stabilized gatling gun*
-  Component Images/Republic/ion beam*
-  Component Images/Republic/ion beam turret*
-  Ship Images/Wanderers/abyssal stream*
-  Ship Images/Wanderers/blizzard*
-  Ship Images/Korath/Exiles/courier*
-  Ship Images/Korath/Exiles/shipper*
+  Component Images/Pirates/barrage turret*
+  Component Images/Pirates/javelin turret*
+  Component Images/Wanderers/wanderer heavy antimissile*
+  Component Images/active radar jammer*
   Ship Images/Hai/sea scorpion*
   Ship Images/Hai/sea dragon*
+  Ship Images/Korath/Exiles/courier*
+  Ship Images/Korath/Exiles/shipper*
+  Ship Images/Korath/Sestor/fet 243*
+  Ship Images/Marauder Pirates/warbird*
+  Ship Images/Pirates/scavenger*
+  Ship Images/Remnant/robin*
+  Ship Images/Remnant/swan alt*
+  Ship Images/Wanderers/abyssal stream*
+  Ship Images/Wanderers/blizzard*
 Copyright: Becca Tomaso (https://github.com/beccabunny)
 License: CC-BY-SA-4.0
 Comment: Derived from works by Michael Zahniser (under the same license).
+
+Files:
+  Component Images/FW/rapidfire plasma burster*
+  Component Images/Republic/ion beam*
+  Component Images/Republic/ion beam turret*
+  Component Images/Special/hipc*
+Copyright: Becca Tomaso (https://github.com/beccabunny)
+License: CC-BY-SA-4.0
+Comment: Derived from works by Maximilian Korber (under the same license).
 
 Files:
   Ships/Korath/Mereti/*
@@ -241,13 +312,15 @@ Comments: Derived from works by Michael Zahniser (under the same license).
 Files:
   Component Images/Hai/quartz regenerator*
   Component Images/Republic/R*
+  Component Images/Syndicate/covalent proton*
+  Component Images/battery pdp*
 Copyright: bene-dictator (benstaples8068@gmail.com)
 License: CC-BY-SA-4.0
 Comment: Derived from works by Michael Zahniser (mzahniser@gmail.com).
 
 Files:
   Component Images/Republic/dual particle*
-  Turret Images/dual particle*
+  Hardpoints/dual particle*
 Copyright: J.C. Hamlin
 License: CC-BY-SA-4.0
 Comment: Derived from works by Michael Zahniser.
@@ -260,8 +333,13 @@ licenses: Unknown
 Comment: Taken from the Sestor Is Not Yet Lost plugin (https://github.com/The-Legendary-M/Sestor-Is-Not-Yet-Lost-Public) for Endless Sky. The copyright file in the source material did not specify the copyright status of these images.
 
 Files:
- Ship Images/Republic/battlecruiser*
+  Ship Images/Republic/battlecruiser*
 Copyright: Quarg Block
+
+Files:
+  Component Images/FW/flamethrower turret*
+Copyright: Nick Barry (github.com/itsnickbarry)
+License: GPL-3+
 
 License: GPL-3+
   This program is free software: you can redistribute it and/or modify

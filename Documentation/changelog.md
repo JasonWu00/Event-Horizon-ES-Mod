@@ -1030,6 +1030,8 @@ Changelog:
   - Cutlass, Super Scrapper, Tremor (from Todd's IMV and Tremor) to Marauder Pirates
   - Support Auxiliary (from Todd's IMV) to Republic of Earth
   - Lzdihsek (from Beyond the Sky) to Pug
+  - Robin, Swan Alt to Remnant
+  - Marauder Corvette and Dagger to Marauder Pirates
 - Add various outfits
   - Outfit/Cargo Expansions (as drone factories) to Merchants
   - Mining Laser to Merchants

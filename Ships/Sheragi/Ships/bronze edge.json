@@ -48,7 +48,7 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "sheragi am turret sprite.png"
+      "Image": "sheragi am hardpoint.png"
     }
   ]
 }

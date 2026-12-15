@@ -20,7 +20,7 @@
       },
       "Rotation": 320.0,
       "AutoAimingArc": 80.0,
-      "Image": "skylance turret sprite.png",
+      "Image": "skylance hardpoint.png",
       "Size": 0.12
     },
     {
@@ -30,7 +30,7 @@
       },
       "Rotation": 60.0,
       "AutoAimingArc": 80.0,
-      "Image": "skylance turret sprite.png",
+      "Image": "skylance hardpoint.png",
       "Size": 0.12
     },
     {
@@ -40,7 +40,7 @@
       },
       "Rotation": 240.0,
       "AutoAimingArc": 80.0,
-      "Image": "skylance turret sprite.png",
+      "Image": "skylance hardpoint.png",
       "Size": 0.12
     },
     {
@@ -50,7 +50,7 @@
       },
       "Rotation": 140.0,
       "AutoAimingArc": 80.0,
-      "Image": "detainer turret sprite.png",
+      "Image": "detainer hardpoint.png",
       "Size": 0.12
     }
   ]

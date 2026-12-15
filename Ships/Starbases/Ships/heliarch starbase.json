@@ -20,7 +20,7 @@
       },
       "Rotation": 320.0,
       "AutoAimingArc": 80.0,
-      "Image": "heliarch attractor turret sprite.png",
+      "Image": "heliarch attractor hardpoint.png",
       "Size": 0.12
     },
     {
@@ -30,7 +30,7 @@
       },
       "Rotation": 70.0,
       "AutoAimingArc": 80.0,
-      "Image": "heliarch repulsor turret sprite.png",
+      "Image": "heliarch repulsor hardpoint.png",
       "Size": 0.12
     },
     {
@@ -40,7 +40,7 @@
       },
       "Rotation": 140.0,
       "AutoAimingArc": 80.0,
-      "Image": "heliarch attractor turret sprite.png",
+      "Image": "heliarch attractor hardpoint.png",
       "Size": 0.12
     },
     {
@@ -50,7 +50,7 @@
       },
       "Rotation": 210.0,
       "AutoAimingArc": 80.0,
-      "Image": "heliarch repulsor turret sprite.png",
+      "Image": "heliarch repulsor hardpoint.png",
       "Size": 0.12
     }
   ]

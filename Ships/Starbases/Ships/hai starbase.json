@@ -20,7 +20,7 @@
       },
       "Rotation": 330.0,
       "AutoAimingArc": 80.0,
-      "Image": "pulse turret sprite.png",
+      "Image": "pulse hardpoint.png",
       "Size": 0.12
     },
     {
@@ -30,7 +30,7 @@
       },
       "Rotation": 330.0,
       "AutoAimingArc": 80.0,
-      "Image": "pulse turret sprite.png",
+      "Image": "pulse hardpoint.png",
       "Size": 0.12
     },
     {
@@ -40,7 +40,7 @@
       },
       "Rotation": 150.0,
       "AutoAimingArc": 80.0,
-      "Image": "pulse turret sprite.png",
+      "Image": "pulse hardpoint.png",
       "Size": 0.12
     },
     {
@@ -50,7 +50,7 @@
       },
       "Rotation": 150.0,
       "AutoAimingArc": 80.0,
-      "Image": "pulse turret sprite.png",
+      "Image": "pulse hardpoint.png",
       "Size": 0.12
     }
   ]

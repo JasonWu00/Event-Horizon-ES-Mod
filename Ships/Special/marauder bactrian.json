@@ -37,7 +37,7 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -46,7 +46,7 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -55,7 +55,7 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -64,7 +64,7 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -73,7 +73,7 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -82,7 +82,7 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -91,7 +91,7 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -100,7 +100,7 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -109,7 +109,7 @@
       },
       "AutoAimingArc": 80.0,
       "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "Image": "dual sunbeam hardpoint.png"
     }
   ]
 }

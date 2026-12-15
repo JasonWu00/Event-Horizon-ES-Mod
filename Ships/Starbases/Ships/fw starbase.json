@@ -20,7 +20,7 @@
       },
       "Rotation": 30.0,
       "AutoAimingArc": 80.0,
-      "Image": "plasma turret sprite.png",
+      "Image": "plasma hardpoint.png",
       "Size": 0.12
     },
     {
@@ -30,7 +30,7 @@
       },
       "Rotation": 300.0,
       "AutoAimingArc": 80.0,
-      "Image": "heavy laser turret sprite.png",
+      "Image": "heavy laser hardpoint.png",
       "Size": 0.12
     },
     {
@@ -40,7 +40,7 @@
       },
       "Rotation": 120.0,
       "AutoAimingArc": 80.0,
-      "Image": "heavy laser turret sprite.png",
+      "Image": "heavy laser hardpoint.png",
       "Size": 0.12
     },
     {
@@ -50,7 +50,7 @@
       },
       "Rotation": 210.0,
       "AutoAimingArc": 80.0,
-      "Image": "plasma turret sprite.png",
+      "Image": "plasma hardpoint.png",
       "Size": 0.12
     }
   ]

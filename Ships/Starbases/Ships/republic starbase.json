@@ -20,7 +20,7 @@
       },
       "Rotation": 30.0,
       "AutoAimingArc": 80.0,
-      "Image": "electron turret sprite.png",
+      "Image": "electron hardpoint.png",
       "Size": 0.12
     },
     {
@@ -30,7 +30,7 @@
       },
       "Rotation": 270.0,
       "AutoAimingArc": 80.0,
-      "Image": "electron turret sprite.png",
+      "Image": "electron hardpoint.png",
       "Size": 0.12
     },
     {
@@ -40,7 +40,7 @@
       },
       "Rotation": 240.0,
       "AutoAimingArc": 80.0,
-      "Image": "electron turret sprite.png",
+      "Image": "electron hardpoint.png",
       "Size": 0.12
     },
     {
@@ -50,7 +50,7 @@
       },
       "Rotation": 150.0,
       "AutoAimingArc": 80.0,
-      "Image": "electron turret sprite.png",
+      "Image": "electron hardpoint.png",
       "Size": 0.12
     }
   ]

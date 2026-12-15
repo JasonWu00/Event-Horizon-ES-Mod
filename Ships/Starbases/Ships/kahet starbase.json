@@ -20,7 +20,7 @@
       },
       "Rotation": 340.0,
       "AutoAimingArc": 80.0,
-      "Image": "annihilator turret sprite.png",
+      "Image": "annihilator hardpoint.png",
       "Size": 0.12
     },
     {
@@ -30,7 +30,7 @@
       },
       "Rotation": 340.0,
       "AutoAimingArc": 80.0,
-      "Image": "ravager turret sprite.png",
+      "Image": "ravager hardpoint.png",
       "Size": 0.12
     },
     {
@@ -40,7 +40,7 @@
       },
       "Rotation": 160.0,
       "AutoAimingArc": 80.0,
-      "Image": "annihilator turret sprite.png",
+      "Image": "annihilator hardpoint.png",
       "Size": 0.12
     },
     {
@@ -50,7 +50,7 @@
       },
       "Rotation": 160.0,
       "AutoAimingArc": 80.0,
-      "Image": "ravager turret sprite.png",
+      "Image": "ravager hardpoint.png",
       "Size": 0.12
     }
   ]

@@ -259,6 +259,7 @@ Leviathan | 353 | 3530-3532
 Hogshead | 477 | 4770-4772
 Gunbarge | 511 | 5110-5112
 Pirate Freighter | 512 | 5120-5122
+Reinforced Behemoth | 580
 Heavy Laser | 2025
 Gatling Turret | 2029
 Javelin Turret | 1274
@@ -288,8 +289,12 @@ Marauder Splinter | 440 | 4400-4402
 Marauder Leviathan | 441 | 4410-4412
 Marauder Falcon | 442 | 4420-4422
 Scrapper | 443 | 4430-4432
+Enforcer | 476 | 4760-4762
+Saber | 478 | 4780-4782
 Nighthawk | 444 | 4440-4442
 Cutthroat | 445 | 4450-4452
+Cutlass | 579
+Super Scrapper | 582
 Bulwark | 446 | 4460-4462
 Valkyrie | 447 | 4470-4472
 Mammoth | 448 | 4480-4482
@@ -297,8 +302,6 @@ Tremor | 578 | 5780-5782
 RT-II Radiothermal | 1319
 Accurate Gatling | 1320
 Large Radar Jammer | 1322
-Enforcer | 476 | 4760-4762
-Saber | 478 | 4780-4782
 Heavy Blaster Turret | 1393 (gun 2393)
 Overcharged Heavy Blaster | 1430
 Tri-Gatling | 1477
@@ -315,7 +318,9 @@ Splinter | 333 | 3330-3332
 Vanguard | 334 | 3340-3342
 Class C Freighter | 335 | 3350-3352
 Protector | 336 | 3360-3362
+Harbinger | 535 | 5350-5352
 Barb | 3001
+Prong | 3036
 RT-I Radiothermal | 1030
 NT200 Nucleiovoltaic | 103
 S1 Thermionic | 1032
@@ -330,13 +335,11 @@ Proton Gun | 2034
 Water Cooling System | 1078
 Anti-Missile Turret | 1081
 Outfit Scanner | 1307
-Prong | 3036
 Sentinel Reactor | 1414
 Covalent Proton Turret | 1415
 Meteor Turret | 1421
 Sidewinder VLS Rack | 1422
 Torpedo Launch Rack | 1423
-Harbinger | 535 | 5350-5352
 Proton Cascader | 1436
 
 FW
@@ -351,6 +354,7 @@ Osprey | 341 | 3410-3412
 Nest | 342 | 3420-3422
 Roost | 343 | 3430-3432
 Skein | 344 | 3440-3442
+Southern Quicksilver | 581
 Dreadnought | 345 | 3450-3452
 Prototype D | 576 | 5760-5762
 Dagger | 3002
@@ -396,9 +400,11 @@ Gunboat | 347 | 3470-3472
 Frigate | 348 | 3480-3482
 Cruiser | 349 | 3490-3492
 Carrier | 350 | 3500-3502
-Auxiliary C | 351 | 3510-3512
-Auxiliary H | 3511 | 11511-11513
-Auxiliary T | 3512 | 11514-11516
+Auxiliary Carrier | 351 | 3510-3512
+Auxiliary Hybrid | 583 | 
+Auxiliary Transport | 584 | 
+Auxiliary Hospital | 585
+Battlecruiser | 514 | 5140-5142
 Lance | 3005
 Dropship | 3006
 Combat Drone | 3007
@@ -432,7 +438,6 @@ R0152 | 1417
 R0234 | 1418
 R0376 | 1419
 R0518 | 1420
-Battlecruiser | 514 | 5140-5142
 Typhoon Torpedo VLS Rack | 1424
 
 Incipias

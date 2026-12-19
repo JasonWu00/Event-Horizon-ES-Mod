@@ -40,7 +40,7 @@
         "y": 0.15
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
@@ -48,21 +48,21 @@
         "y": -0.15
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
         "x": 0.8
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
         "x": 0.7
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
@@ -70,7 +70,7 @@
         "y": 0.3
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
@@ -78,7 +78,7 @@
         "y": -0.3
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     }
   ],
   "Features": {

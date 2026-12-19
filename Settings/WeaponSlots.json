@@ -27,6 +27,11 @@
       "Icon": "icon_weapon_s"
     },
     {
+      "Letter": "V",
+      "Name": "Vertically Launched Weapons",
+      "Icon": "spearfish vls.png"
+    },
+    {
       "Letter": "X",
       "Name": "Spinal Weapons",
       "Icon": "nuke.png"

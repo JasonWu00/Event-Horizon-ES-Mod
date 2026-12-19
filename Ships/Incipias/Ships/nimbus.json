@@ -62,21 +62,21 @@
         "y": 0.125
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
         "x": 0.95
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
         "x": 0.85
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
@@ -84,14 +84,14 @@
         "y": -0.125
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
         "x": -0.22
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
+      "WeaponClass": "CLV",
       "Image": "stagnation beam hardpoint.png",
       "Size": 0.1
     }

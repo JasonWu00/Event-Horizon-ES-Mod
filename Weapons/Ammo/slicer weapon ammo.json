@@ -6,7 +6,7 @@
     "AttachedToParent": true,
     "Range": 52.0,
     "Lifetime": 0.1,
-    "BulletPrefab": 1229,
+    "BulletPrefab": 2229,
     "EnergyCost": 20.7,
     "AiBulletBehavior": 2
   },

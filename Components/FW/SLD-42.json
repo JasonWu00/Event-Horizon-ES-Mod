@@ -1,0 +1,20 @@
+{
+  "ItemType": 1,
+  "Id": 1488,
+  "Name": "SLD-42 Shield Generator",
+  "Description": "The SLD-series have an unusual appearance compared to the D-series, featuring spikes that serve as additional emission antennae. This constributes to their increased shield strength. The SLD-42 is the middle member of this line of shields.",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1488,
+  "Faction": 204,
+  "Level": 180,
+  "Icon": "SLD42.png",
+  "Layout": "111111111",
+  "CellType": "1",
+  "WeaponSlotType": "\u0000",
+  "PossibleModifications": [
+    3,
+    12,
+    101
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1481,
+  "Name": "Quad Gatling Turret",
+  "Description": "The Marauder Pirates have yet to meet an enemy who can outsmart a hail of bullets - or, in this case, four. So intense is the recoil from the four guns that it shakes the entire mount when firing.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 219,
+  "Level": 125,
+  "Icon": "gat turret quad.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1481,
+  "AmmunitionId": 1320,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

@@ -9,7 +9,7 @@
   "Faction": 218,
   "Level": 50,
   "Icon": "small photovoltaic.png",
-  "Layout": "111111111",
+  "Layout": "1111",
   "CellType": "3",
   "PossibleModifications": [
     12

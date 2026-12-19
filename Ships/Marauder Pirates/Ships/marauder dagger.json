@@ -1,0 +1,48 @@
+{
+  "ItemType": 6,
+  "Id": 9040,
+  "ShipType": 1,
+  "Name": "Marauder Dagger",
+  "Description": "Whatever technician up-gunned and up-armored this dagger clearly forgot the \"lean\" part of \"lean mean fighting machine\". Though bulked out to the point where it's liable to struggle with atmospheric maneuvering, this fightercraft looks like it'd be a mighty terror in the void (for its weight class, at least).\n\nPlated over with additional armor and denser shield matrices, this ship exudes an ugly sort of menace. Some craftsman clearly put a lot of time into making this the toughest fighter around.",
+  "Faction": 219,
+  "IconImage": "marauder dagger icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "marauder dagger.png",
+  "ModelScale": 0.75,
+  "EngineColor": "#00BFFF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.2
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.2
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "0000220000000022000000442244000044224400001333310000133331000013333100001333310000155551000005555000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.6,
+        "y": 0.4
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLTM"
+    },
+    {
+      "Position": {
+        "x": 0.6,
+        "y": -0.4
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLTM"
+    }
+  ]
+}

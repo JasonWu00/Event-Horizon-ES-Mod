@@ -3,9 +3,12 @@
   "Id": 1261,
   "ArmorPoints": 1600.0,
   "ArmorRepairRate": 32.0,
+  "ArmorRepairCooldownModifier": -0.7,
   "EnergyPoints": 2500.0,
   "EnergyRechargeRate": 600.0,
+  "EnergyRechargeCooldownModifier": -0.7,
   "ShieldPoints": 1960.0,
   "ShieldRechargeRate": 102.4,
+  "ShieldRechargeCooldownModifier": -0.7,
   "Weight": 25.0
 }

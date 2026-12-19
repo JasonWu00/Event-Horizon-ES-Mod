@@ -1,0 +1,24 @@
+{
+  "ItemType": 1,
+  "Id": 9040,
+  "Name": "Marauder Dagger",
+  "Description": "Whatever technician up-gunned and up-armored this dagger clearly forgot the \"lean\" part of \"lean mean fighting machine\". Though bulked out to the point where it's liable to struggle with atmospheric maneuvering, this fightercraft looks like it'd be a mighty terror in the void (for its weight class, at least).\n\nPlated over with additional armor and denser shield matrices, this ship exudes an ugly sort of menace. Some craftsman clearly put a lot of time into making this the toughest fighter around.",
+  "DisplayCategory": 5,
+  "Availability": 2,
+  "ComponentStatsId": 9040,
+  "Faction": 219,
+  "Level": 200,
+  "Icon": "marauder dagger icon.png",
+  "Layout": "111111111",
+  "CellType": "1",
+  "DroneBayId": 9040,
+  "DroneId": 9040,
+  "PossibleModifications": [
+    17,
+    18,
+    19,
+    20,
+    2,
+    102
+  ]
+}

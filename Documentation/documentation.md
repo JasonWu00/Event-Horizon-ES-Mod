@@ -383,6 +383,7 @@ D23-QP | 1057
 D41-HY | 1058
 Liquid Nitrogen Cooling | 1079
 Plasma Repeater | 1084
+Plasma Repeater Turret | 1483
 Rapid Fire Plasma Burster | 1473
 Plasma Gatling | 1479
 Quad Plasma Turret | 1246
@@ -399,14 +400,20 @@ Republic
 Item Name | Item ID | Build IDs (if applicable)
 --- | --- | ---
 Rainmaker | 346 | 3460-3462
+Hailstorm | 590
 Gunboat | 347 | 3470-3472
 Frigate | 348 | 3480-3482
+Destroyer | 586
+Glaive | 589 | 
 Cruiser | 349 | 3490-3492
+Cruiser Mk II | 591 | 
 Carrier | 350 | 3500-3502
 Auxiliary Carrier | 351 | 3510-3512
 Auxiliary Hybrid | 583 | 
 Auxiliary Transport | 584 | 
-Auxiliary Hospital | 585
+Auxiliary Hospital | 585 |
+Auxiliary Evacuation | 587 |
+Auxiliary Heavy | 588 | 
 Battlecruiser | 514 | 5140-5142
 Lance | 3005
 Dropship | 3006
@@ -425,12 +432,14 @@ A865 Atomic Steering | 1069
 D67-TM | 1070
 D94-YV | 1071
 Particle Turret | 1072
+Heavy Particle Turret | 1484
 Electron Beam Turret | 1073
 Typhoon Torpedo | 1074 (Pod 2074)
 Fusion Reactor | 1075
 Armageddon Core | 1076
 Particle Cannon | 2072
 Electron Beam | 2073
+Dual Electron Beam | 3073
 Liquid Helium Cooling | 1080
 Heavy Anti-Missile Turret | 1082
 Fusion Cannon | 1298
@@ -1181,8 +1190,8 @@ First unused IDs:
 
 .json file type | ID
 --- | ---
-Component | 1480
-Ship | 579
+Component | 1484
+Ship | 592
 Drone | 9040
 Quest | 1049
 

@@ -981,24 +981,32 @@ Changelog:
   - KP-6 Array solar generation (per cell): 6 -> 3
   - Fixed a copy-pasted description for the Proton Punt Cannon
   - Fixed an issue with the Korath Expeller having the wrong ammo type
+  - Fixed an issue with the Super Minelayer having unrealistically symmetrical submunition spawn patterns
   - Gave Mereti Minelayers a custom explode vfx
+  - Sheragi Kinetic Spear now pierces shields
   - Added various new outfits
     - Merchant Alliance: Mining Laser
     - Pirates: Rotor Blaster, Blaster Rotor Turret
     - Syndicated Systems: Proton Cascader, Triple Gatling Turret
     - Confederation of Free Worlds: Rapidfire Plasma Burster, Plasma Gatling
     - Marauder Pirates: Tri-Gat (gun), Quad Gatling Turret, Marauder Dagger
+    - Republic of Earth: Heavy Particle Turret
     - Wanderers: Thunderhead Rack
 - Ships
+  - All Pug ships now have significantly lower recharge cooldowns
   - Fixed an issue with Pug Tulikaa 1vet and 2vet having no outfits
-  - Fixed an issue with the Quarg Wardragon having negative regen
+  - Fixed an issue with the Quarg Skylark and Wardragon having negative regen
+  - Fixed an issue with the TF 109 having 0cd
   - Decreased cooldown time for the Harbinger 2vet
   - Replaced machine guns on 1vet Haulers with blasters
   - Replaced Meteor+Sidewinder combo on Rainmaker with Typhoon+Rocket
+  - Replaced Twin Blaster on Lance with Heavy Blaster
   - Remade the builds for numerous Merchant ships
-  - Added the Flamethrower, RapidFire Plasma Burster, and Proton Punt Gun to some Free Worlds builds
+  - Updated Free Worlds ship builds with new weapons
+  - Adjusted the Battlecruiser
   - Added various ships
     - Pirates: Hornet
+    - Republic of Earth: Destroyer, Hailstorm
 - Tech
   - Fixed an issue with the NPT 103 tech not appearing as intended in the Sestor Federaton tech tree
   - Moved Gatling Gun to Merchant Alliance

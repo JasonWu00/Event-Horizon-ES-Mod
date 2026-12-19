@@ -154,7 +154,6 @@ License: CC-BY-SA-4.0
 
 Files:
   Component Images/octa annihilator*
-  Component Images/octa annihilator*
   Component Images/penta pulser*
   Ship Images/hai mantis*
   Ship Images/Hai/phrynus*
@@ -164,9 +163,8 @@ License: CC-BY-SA-4.0
 Comment: Derived from works by Michael Zahniser (under the same license).
 
 Files:
-  icon*.png
-  Component Images/unfettered bomb*
   Ship Images/hai tarantula*
+  Component Images/unfettered bomb*
   Weapons/Ammo Images/unfettered bomb*
   Weapons/Buttons/unfettered bomb*
 Copyright: Redpilot57

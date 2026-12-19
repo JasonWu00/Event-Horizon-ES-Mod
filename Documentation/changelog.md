@@ -985,8 +985,9 @@ Changelog:
   - Added various new outfits
     - Merchant Alliance: Mining Laser
     - Pirates: Rotor Blaster, Blaster Rotor Turret
-    - Syndicated Systems: Proton Cascader
+    - Syndicated Systems: Proton Cascader, Triple Gatling Turret
     - Confederation of Free Worlds: Rapidfire Plasma Burster, Plasma Gatling
+    - Marauder Pirates: Tri-Gat (gun), Quad Gatling Turret, Marauder Dagger
     - Wanderers: Thunderhead Rack
 - Ships
   - Fixed an issue with Pug Tulikaa 1vet and 2vet having no outfits

@@ -141,6 +141,11 @@ licenses: CC-BY-SA 4.0
 Comment: Derived from works of Michael Zahniser (under the same license).
 
 Files:
+  Component Images/Syndicate/gat turret triple*
+Copyright: Loyse (https://github.com/loiseeer)
+License: CC-BY-SA-4.0
+
+Files:
   Component Images/dimensional eraser*
   Weapons/Buttons/dimensional eraser*
   Ship Images/Republic/battleship*

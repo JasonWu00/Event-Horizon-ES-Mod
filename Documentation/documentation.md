@@ -265,6 +265,7 @@ Gatling Turret | 2029
 Javelin Turret | 1274
 Barrage Turret | 1275
 Twin Mod Blaster | 1297
+Accurate Gatling | 1320
 Cargo Scanner | 1306
 Small Interference Plating | 1312
 Medium Interference Plating | 1313
@@ -275,7 +276,7 @@ Jackal | 527 | 5270-5272
 Monitor | 528 | 5280-5282
 Hornet | 577 | 5770-5772
 Rotor Blaster | 1475
-Blaster Rotor Turret | 1476
+Blaster Rotor Turret | 1478
 
 Marauder Pirates
 
@@ -300,11 +301,12 @@ Valkyrie | 447 | 4470-4472
 Mammoth | 448 | 4480-4482
 Tremor | 578 | 5780-5782
 RT-II Radiothermal | 1319
-Accurate Gatling | 1320
 Large Radar Jammer | 1322
 Heavy Blaster Turret | 1393 (gun 2393)
 Overcharged Heavy Blaster | 1430
 Tri-Gatling | 1477
+Quad Gatling Turret | 1481
+Marauder Dagger | 9040
 
 Syndicate
 
@@ -341,6 +343,7 @@ Meteor Turret | 1421
 Sidewinder VLS Rack | 1422
 Torpedo Launch Rack | 1423
 Proton Cascader | 1436
+Triple Gatling Turret | 1480
 
 FW
 
@@ -381,7 +384,7 @@ D41-HY | 1058
 Liquid Nitrogen Cooling | 1079
 Plasma Repeater | 1084
 Rapid Fire Plasma Burster | 1473
-Plasma Gatling | 1474
+Plasma Gatling | 1479
 Quad Plasma Turret | 1246
 Capybara Plasma Engines | 1302
 Tactical Scanner | 1308
@@ -1178,7 +1181,7 @@ First unused IDs:
 
 .json file type | ID
 --- | ---
-Component | 1476
+Component | 1480
 Ship | 579
 Drone | 9040
 Quest | 1049

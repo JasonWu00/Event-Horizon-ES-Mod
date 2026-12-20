@@ -2,7 +2,7 @@
   "ItemType": 1,
   "Id": 1487,
   "Name": "SLD-24 Shield Generator",
-  "Description": "The original SLD-series shields had a small flaw related to its shield generation matrix and mounting system, requiring minor hull alterations to fit each SLD generator. These alterations could in cases weaken a ship's structural integrity. Edward from Kraz Cybernetics optimized some component layouts and eliminated this issue. The SLD-24 is the second in this line of shields.",
+  "Description": "The SLD-series have an unusual appearance compared to the D-series, featuring spikes extending out of the main body that serve as additional emission antennae. This contributes to their increased shield strength. The SLD-24 is the second in this line of shields.",
   "DisplayCategory": 2,
   "Availability": 1,
   "ComponentStatsId": 1487,

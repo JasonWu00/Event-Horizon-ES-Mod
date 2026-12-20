@@ -132,7 +132,7 @@ Reactor energy output | Power output / space
 Module heat production | Heat / size / 250
 Module cooling | Cooling / size / 500 (or / 250 for active cooling)
 Active cooling energy cost | Energy / size / 2.5 (or 5?)
-Shield health | (Generation / size) * 5
+Shield health | (Generation / size) * 5 (multiply per-tick gen by 60)
 Shield generation | Shield health / 10
 Shield gen energy cost | (Shield energy + energy consumption, per second) / size
 Hull regeneration | Regen / size
@@ -227,7 +227,8 @@ Boxwing | 3004
 Cooling Vent | 1077
 Asteroid Scanner | 1305
 KP-6 Photovoltaic Panel | 1412
-PK-6 Photovoltaic Array | 1413
+KP-6 Photovoltaic Array | 1413
+KP-6T Solar Mount | 1485
 Volcano Afterburner | 1409
 Hauler 6 | 517 | 5170-5172
 Ramscoop | 1453
@@ -394,6 +395,11 @@ Caldera Afterburner | 1410
 Proton Punt Gun | 1394
 Proton Punt Cannon | 1395
 Catalytic Ramscoop | 1454
+SLD-15 | 1486
+SLD-24 | 1487
+SLD-42 | 1488
+SLD-68 | 1489
+SDL-95 | 1490
 
 Republic
 
@@ -1190,7 +1196,7 @@ First unused IDs:
 
 .json file type | ID
 --- | ---
-Component | 1484
+Component | 1486
 Ship | 592
 Drone | 9040
 Quest | 1049
@@ -1234,3 +1240,4 @@ Type 5 Radiant Engines | +57% thrust and turn (to match the engine buffs in [668
 Sentinel Reactor | -10% reactor output
 KP-6 Array | -50% solar output
 Metallic Hydrogen Cell | x4 energy storage
+SLD-series | Uses these shield hp values, in order from smallest to largest: 6.75, 7.2, 7.56, 8.1, 8.88

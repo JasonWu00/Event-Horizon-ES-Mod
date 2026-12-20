@@ -146,9 +146,10 @@ Copyright: Loyse (https://github.com/loiseeer)
 License: CC-BY-SA-4.0
 
 Files:
+  Component Images/Merchants/solar turret*
   Component Images/dimensional eraser*
-  Weapons/Buttons/dimensional eraser*
   Ship Images/Republic/battleship*
+  Weapons/Buttons/dimensional eraser*
 Copyright: Gefüllte Taubenbrust <jeaminer23@gmail.com>
 License: CC-BY-SA-4.0
 
@@ -260,6 +261,7 @@ Files:
   Component Images/Marauder Pirates/stabilized gatling gun*
   Component Images/Pirates/barrage turret*
   Component Images/Pirates/javelin turret*
+  Component Images/Republic/heavy particle turret*
   Component Images/Wanderers/wanderer heavy antimissile*
   Component Images/active radar jammer*
   Ship Images/Hai/sea scorpion*

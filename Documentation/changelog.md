@@ -974,6 +974,8 @@ Changelog:
     - Beacon nodes give an opportunity to measure your current relation with all factions
     - Started work on a number of quests related to the reputation system. They will be fully implemented in later updates.
   - Increased map size from 200 to 250
+  - Created a new weapon slot type "V" and moved some outfits into it
+    - Adjusted all existing ships to add this weapon slot
 - Outfits
   - Added a combined outfit quality modifier as a possible option for some drones
   - Added shield and hull damage separation for some weapons
@@ -985,7 +987,7 @@ Changelog:
   - Gave Mereti Minelayers a custom explode vfx
   - Sheragi Kinetic Spear now pierces shields
   - Added various new outfits
-    - Merchant Alliance: Mining Laser
+    - Merchant Alliance: Mining Laser, KP-6T Solar Mount
     - Pirates: Rotor Blaster, Blaster Rotor Turret
     - Syndicated Systems: Proton Cascader, Triple Gatling Turret
     - Confederation of Free Worlds: Rapidfire Plasma Burster, Plasma Gatling

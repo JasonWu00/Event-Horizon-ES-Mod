@@ -52,7 +52,7 @@
       "Id": 20,
       "Type": 22,
       "DefaultTransition": 30,
-      "FailureTransition": 110
+      "FailureTransition": 51
     },
     {
       "Id": 30,

@@ -95,5 +95,8 @@
       "Image": "stagnation beam hardpoint.png",
       "Size": 0.1
     }
-  ]
+  ],
+  "Features": {
+    "ArmorBonus": 0.25
+  }
 }

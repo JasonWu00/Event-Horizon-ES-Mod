@@ -38,5 +38,8 @@
       "AutoAimingArc": 80.0,
       "WeaponClass": "CLVMT"
     }
-  ]
+  ],
+  "Features": {
+    "ArmorBonus": 0.25
+  }
 }

@@ -33,6 +33,9 @@
     }
   ],
   "Features": {
-    "ArmorBonus": 0.5
+    "ArmorBonus": 0.5,
+    "BuiltinDevices": [
+      13
+    ]
   }
 }

@@ -95,155 +95,136 @@
       "DefaultTransition": 51,
       "Transitions": [
         {
-          "TargetNode": 301,
+          "TargetNode": 201,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 201
+            "Type": 20,
+            "Faction": 201
           }
         },
         {
-          "TargetNode": 302,
+          "TargetNode": 202,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 202
+            "Type": 20,
+            "Faction": 202
           }
         },
         {
-          "TargetNode": 303,
+          "TargetNode": 203,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 203
+            "Type": 20,
+            "Faction": 203
           }
         },
         {
-          "TargetNode": 304,
+          "TargetNode": 204,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 204
+            "Type": 20,
+            "Faction": 204
           }
         },
         {
-          "TargetNode": 305,
+          "TargetNode": 205,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 205
+            "Type": 20,
+            "Faction": 205
           }
         },
         {
-          "TargetNode": 306,
+          "TargetNode": 206,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 206
+            "Type": 20,
+            "Faction": 206
           }
         },
         {
-          "TargetNode": 307,
+          "TargetNode": 207,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 207
+            "Type": 20,
+            "Faction": 207
           }
         },
         {
-          "TargetNode": 308,
+          "TargetNode": 208,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 208
+            "Type": 20,
+            "Faction": 208
           }
         },
         {
-          "TargetNode": 309,
+          "TargetNode": 209,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -100,
-            "MaxValue": -18,
-            "Character": 207
+            "Type": 20,
+            "Faction": 209
           }
         },
         {
-          "TargetNode": 311,
+          "TargetNode": 211,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 211
+            "Type": 20,
+            "Faction": 211
           }
         },
         {
-          "TargetNode": 312,
+          "TargetNode": 212,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 212
+            "Type": 20,
+            "Faction": 212
           }
         },
         {
-          "TargetNode": 313,
+          "TargetNode": 213,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 213
+            "Type": 20,
+            "Faction": 213
           }
         },
         {
-          "TargetNode": 314,
+          "TargetNode": 214,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 214
+            "Type": 20,
+            "Faction": 214
           }
         },
         {
-          "TargetNode": 316,
+          "TargetNode": 216,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18
+            "Type": 20,
+            "Faction": 216
           }
         },
         {
-          "TargetNode": 317,
+          "TargetNode": 217,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 217
+            "Type": 20,
+            "Faction": 217
           }
         },
         {
-          "TargetNode": 318,
+          "TargetNode": 218,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 218
+            "Type": 20,
+            "Faction": 218
           }
         },
         {
-          "TargetNode": 319,
+          "TargetNode": 219,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 219
+            "Type": 20,
+            "Faction": 219
           }
         },
         {
-          "TargetNode": 320,
+          "TargetNode": 220,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 220
+            "Type": 20,
+            "Faction": 220
           }
         },
         {
-          "TargetNode": 321,
+          "TargetNode": 221,
           "Requirement": {
-            "Type": 15,
-            "MinValue": -18,
-            "Character": 221
+            "Type": 20,
+            "Faction": 221
           }
         }
       ]

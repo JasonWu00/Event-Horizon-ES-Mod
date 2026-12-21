@@ -95,133 +95,133 @@
       "DefaultTransition": 51,
       "Transitions": [
         {
-          "TargetNode": 201,
+          "TargetNode": 301,
           "Requirement": {
             "Type": 20,
             "Faction": 201
           }
         },
         {
-          "TargetNode": 202,
+          "TargetNode": 302,
           "Requirement": {
             "Type": 20,
             "Faction": 202
           }
         },
         {
-          "TargetNode": 203,
+          "TargetNode": 303,
           "Requirement": {
             "Type": 20,
             "Faction": 203
           }
         },
         {
-          "TargetNode": 204,
+          "TargetNode": 304,
           "Requirement": {
             "Type": 20,
             "Faction": 204
           }
         },
         {
-          "TargetNode": 205,
+          "TargetNode": 305,
           "Requirement": {
             "Type": 20,
             "Faction": 205
           }
         },
         {
-          "TargetNode": 206,
+          "TargetNode": 306,
           "Requirement": {
             "Type": 20,
             "Faction": 206
           }
         },
         {
-          "TargetNode": 207,
+          "TargetNode": 307,
           "Requirement": {
             "Type": 20,
             "Faction": 207
           }
         },
         {
-          "TargetNode": 208,
+          "TargetNode": 308,
           "Requirement": {
             "Type": 20,
             "Faction": 208
           }
         },
         {
-          "TargetNode": 209,
+          "TargetNode": 309,
           "Requirement": {
             "Type": 20,
             "Faction": 209
           }
         },
         {
-          "TargetNode": 211,
+          "TargetNode": 311,
           "Requirement": {
             "Type": 20,
             "Faction": 211
           }
         },
         {
-          "TargetNode": 212,
+          "TargetNode": 312,
           "Requirement": {
             "Type": 20,
             "Faction": 212
           }
         },
         {
-          "TargetNode": 213,
+          "TargetNode": 313,
           "Requirement": {
             "Type": 20,
             "Faction": 213
           }
         },
         {
-          "TargetNode": 214,
+          "TargetNode": 314,
           "Requirement": {
             "Type": 20,
             "Faction": 214
           }
         },
         {
-          "TargetNode": 216,
+          "TargetNode": 316,
           "Requirement": {
             "Type": 20,
             "Faction": 216
           }
         },
         {
-          "TargetNode": 217,
+          "TargetNode": 317,
           "Requirement": {
             "Type": 20,
             "Faction": 217
           }
         },
         {
-          "TargetNode": 218,
+          "TargetNode": 318,
           "Requirement": {
             "Type": 20,
             "Faction": 218
           }
         },
         {
-          "TargetNode": 219,
+          "TargetNode": 319,
           "Requirement": {
             "Type": 20,
             "Faction": 219
           }
         },
         {
-          "TargetNode": 220,
+          "TargetNode": 320,
           "Requirement": {
             "Type": 20,
             "Faction": 220
           }
         },
         {
-          "TargetNode": 221,
+          "TargetNode": 321,
           "Requirement": {
             "Type": 20,
             "Faction": 221
@@ -231,17 +231,31 @@
     },
     {
       "Id": 301,
+      "Type": 15,
+      "DefaultTransition": 501,
+      "Transitions": [
+        {
+          "TargetNode": 401,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 201
+          }
+        }
+      ]
+    },
+    {
+      "Id": 401,
       "Type": 50,
-      "DefaultTransition": 50,
+      "DefaultTransition": 501,
       "Character": 201,
       "Value": -2
     },
     {
-      "Id": 302,
-      "Type": 50,
+      "Id": 501,
+      "Type": 57,
       "DefaultTransition": 50,
-      "Character": 202,
-      "Value": -2
+      "Value": 25
     },
     {
       "Id": 303,

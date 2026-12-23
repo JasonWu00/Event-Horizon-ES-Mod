@@ -35,34 +35,34 @@
     {
       "Id": 2,
       "Type": 10,
-      "Message": "$Mission_Resources_Intro",
+      "Message": "Few entries on yottrite, our scientists managed to catalog, Naturally occur in our territory, it does not. For projects of national security, required they are.",
       "Loot": 1048,
       "Character": 208,
       "Actions": [
         {
           "TargetNode": 5,
-          "ButtonText": "Give resources"
+          "ButtonText": "You can have mine at the right price"
         },
         {
           "TargetNode": 9,
-          "ButtonText": "Refuse"
+          "ButtonText": "Maybe later"
         }
       ]
     },
     {
       "Id": 3,
       "Type": 10,
-      "Message": "$Mission_Resources_Intro",
+      "Message": "Few entries on yottrite, our scientists managed to catalog, Naturally occur in our territory, it does not. For projects of national security, required they are.",
       "Loot": 1048,
       "Character": 208,
       "Actions": [
         {
           "TargetNode": 4,
-          "ButtonText": "Agree to Acquire"
+          "ButtonText": "I can get you some"
         },
         {
           "TargetNode": 9,
-          "ButtonText": "Refuse"
+          "ButtonText": "Maybe later"
         }
       ]
     },
@@ -90,7 +90,7 @@
     {
       "Id": 5,
       "Type": 10,
-      "Message": "A great service to our efforts, your donation is. Properly compensated, you will be.",
+      "Message": "A great service to our efforts, your donation is. Properly compensated, you will be. Remember this generosity, we will.",
       "Loot": 10481,
       "Character": 208,
       "Actions": [
@@ -110,7 +110,7 @@
       "Id": 7,
       "Type": 56,
       "DefaultTransition": 10,
-      "Value": 15
+      "Value": 20
     },
     {
       "Id": 8,
@@ -123,8 +123,53 @@
     {
       "Id": 10,
       "Type": 35,
-      "DefaultTransition": 8,
+      "DefaultTransition": 12,
       "Loot": 10481
+    },
+    {
+      "Id": 11,
+      "Type": 55,
+      "DefaultTransition": 13,
+      "Character": 208,
+      "Value": 5
+    },
+    {
+      "Id": 12,
+      "Type": 15,
+      "DefaultTransition": 14,
+      "Transitions": [
+        {
+          "TargetNode": 11,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": 45,
+            "Character": 208
+          }
+        }
+      ]
+    },
+    {
+      "Id": 13,
+      "Type": 10,
+      "Message": "Your reputation with the Heliarch Security Forces has increased by 5.",
+      "Actions": [
+        {
+          "TargetNode": 8,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 14,
+      "Type": 10,
+      "Message": "You have reached the limit (rep>45) of gaining reputation with the Heliarch Security Forces through this faction mission. You will need to find other ways to increase your rep further.",
+      "Actions": [
+        {
+          "TargetNode": 8,
+          "ButtonText": "OK"
+        }
+      ]
     }
   ]
 }

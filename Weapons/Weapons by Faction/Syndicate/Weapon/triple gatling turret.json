@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1480,
+  "Name": "Triple Gatling Turret",
+  "Description": "The Syndicated Systems, in an unusual deviation from its standard lineup of products, designed and produced a three-linked gatling turret for general sale. While the Marauder Pirates tri-gat is a crudely welded together and inaccurate thing, this turreted weapon has inbuilt gyroscopes that allow for finer precision. Its distinctive rounded casing design separates it from all the other gatling turrets in existence.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 203,
+  "Level": 100,
+  "Icon": "gat turret triple.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1480,
+  "AmmunitionId": 1320,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

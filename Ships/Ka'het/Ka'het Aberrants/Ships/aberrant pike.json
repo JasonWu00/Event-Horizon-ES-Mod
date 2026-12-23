@@ -1,0 +1,69 @@
+{
+  "ItemType": 6,
+  "Id": 545,
+  "Name": "Aberrant Pike",
+  "Description": "This appears to be some kind of organo-metallic entity, made from a strange mosaic of organic tissue, conventional material, and an exotic matter that defies conventional analysis.\n\nThis variant in particular has grown into a sleek, elongated shape.",
+  "Faction": 223,
+  "IconImage": "aberrant pike icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "aberrant pike.png",
+  "ModelScale": 1.75,
+  "EngineColor": "#8700FF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.2
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.2
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "0000000440440000000000000044044000000000000001000100000000000001101011000000000000111111100000000000011121110000000000001122211000000000000442224400000000000044222440000000000002222222000000000000113231100000000000011323110000000000001112111000000000000013231000000000000000222000000000000000122210000000000000055155000000000000005505500000000000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.9,
+        "y": 0.2
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.9,
+        "y": -0.2
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.2,
+        "y": 0.3
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.2,
+        "y": -0.3
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    }
+  ],
+  "Features": {
+    "Regeneration": true,
+    "BuiltinDevices": [
+      14
+    ]
+  }
+}

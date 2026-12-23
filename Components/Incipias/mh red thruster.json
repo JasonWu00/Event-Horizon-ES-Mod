@@ -1,0 +1,17 @@
+{
+  "ItemType": 1,
+  "Id": 1461,
+  "Name": "MH Red Thruster",
+  "Description": "The abundance of metallic hydrogen on the Incipias home planet has led to the development of engines that utilize this potent source of energy, allowing for more efficient thrusters than what might be expected given the Incipias' short history of spaceflight.",
+  "DisplayCategory": 4,
+  "Availability": 1,
+  "ComponentStatsId": 1461,
+  "Faction": 224,
+  "Level": 175,
+  "Icon": "mh red-class thruster.png",
+  "Layout": "1111111111111111",
+  "CellType": "5",
+  "PossibleModifications": [
+    11
+  ]
+}

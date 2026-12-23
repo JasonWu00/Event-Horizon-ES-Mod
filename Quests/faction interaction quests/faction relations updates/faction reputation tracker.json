@@ -1,0 +1,4356 @@
+{
+  "ItemType": 15,
+  "Id": 40000001,
+  "Name": "Reputation Tracker",
+  "StartCondition": 1,
+  "Weight": 1.0,
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 10,
+      "Message": "There is an ansible access point here. You can use it to check your relations with various factions.",
+      "Actions": [
+        {
+          "TargetNode": 201,
+          "ButtonText": "Check your reputation"
+        },
+        {
+          "TargetNode": 3,
+          "ButtonText": "Ignore"
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": 40
+    },
+    {
+      "Id": 201,
+      "Type": 15,
+      "DefaultTransition": 101,
+      "Transitions": [
+        {
+          "TargetNode": 101,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 102,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 103,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 104,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 105,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 106,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 107,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 108,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 109,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 110,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 111,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 201
+          }
+        }
+      ]
+    },
+    {
+      "Id": 101,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 102,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 103,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 104,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Bandit (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 105,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Fellow Trader (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 106,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Violent Brigand (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 107,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Reliable Trader (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 108,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Bandit Lord (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 109,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Trade Lane Master (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 110,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Terrorist (-100)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 111,
+      "Type": 10,
+      "Message": "Your relation with Merchant Alliance is Most Favored Friend (100)",
+      "Actions": [
+        {
+          "TargetNode": 202,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 202,
+      "Type": 15,
+      "DefaultTransition": 321,
+      "Transitions": [
+        {
+          "TargetNode": 321,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 202
+          }
+        },
+        {
+          "TargetNode": 322,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 202
+          }
+        },
+        {
+          "TargetNode": 323,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 202
+          }
+        },
+        {
+          "TargetNode": 324,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 202
+          }
+        },
+        {
+          "TargetNode": 325,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 202
+          }
+        },
+        {
+          "TargetNode": 326,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 202
+          }
+        },
+        {
+          "TargetNode": 327,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 202
+          }
+        },
+        {
+          "TargetNode": 328,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 202
+          }
+        },
+        {
+          "TargetNode": 329,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 202
+          }
+        },
+        {
+          "TargetNode": 310,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 202
+          }
+        },
+        {
+          "TargetNode": 311,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 202
+          }
+        }
+      ]
+    },
+    {
+      "Id": 321,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 322,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Bothersome Busybody (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 323,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Fellow Outlaw (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 324,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Upstart (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 325,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Accomplice (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 326,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Agent of the Law (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 327,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Raider in Arms (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 328,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Feared Executioner (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 329,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Trusted Accomplice (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 330,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Kill On Sight (-100)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 331,
+      "Type": 10,
+      "Message": "Your relation with Pirates is Sworn Brother in Arms (100)",
+      "Actions": [
+        {
+          "TargetNode": 203,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 203,
+      "Type": 15,
+      "DefaultTransition": 131,
+      "Transitions": [
+        {
+          "TargetNode": 131,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 203
+          }
+        },
+        {
+          "TargetNode": 132,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 203
+          }
+        },
+        {
+          "TargetNode": 133,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 203
+          }
+        },
+        {
+          "TargetNode": 134,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 203
+          }
+        },
+        {
+          "TargetNode": 135,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 203
+          }
+        },
+        {
+          "TargetNode": 136,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 203
+          }
+        },
+        {
+          "TargetNode": 137,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 203
+          }
+        },
+        {
+          "TargetNode": 138,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 203
+          }
+        },
+        {
+          "TargetNode": 139,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 203
+          }
+        },
+        {
+          "TargetNode": 140,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 203
+          }
+        },
+        {
+          "TargetNode": 141,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 203
+          }
+        }
+      ]
+    },
+    {
+      "Id": 131,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is Basic Consumer (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 132,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is Credit Delinquent (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 133,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is Productive Employee (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 134,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is Rebellious Indentured (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 135,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is Profit Co-Seeker (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 136,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is Malicious Actor (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 137,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is Audit Enforcer (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 138,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is MacroCorp Threat (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 139,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is Summit Director (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 140,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is Enemy of the Market (-100)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 141,
+      "Type": 10,
+      "Message": "Your relation with Syndicated Systems is Archon Magnate (100)",
+      "Actions": [
+        {
+          "TargetNode": 204,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 204,
+      "Type": 15,
+      "DefaultTransition": 341,
+      "Transitions": [
+        {
+          "TargetNode": 341,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 204
+          }
+        },
+        {
+          "TargetNode": 342,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 204
+          }
+        },
+        {
+          "TargetNode": 343,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 204
+          }
+        },
+        {
+          "TargetNode": 344,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 204
+          }
+        },
+        {
+          "TargetNode": 345,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 204
+          }
+        },
+        {
+          "TargetNode": 346,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 204
+          }
+        },
+        {
+          "TargetNode": 347,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 204
+          }
+        },
+        {
+          "TargetNode": 348,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 204
+          }
+        },
+        {
+          "TargetNode": 349,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 204
+          }
+        },
+        {
+          "TargetNode": 350,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 204
+          }
+        },
+        {
+          "TargetNode": 351,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 204
+          }
+        }
+      ]
+    },
+    {
+      "Id": 341,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 342,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Militia Fighter (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 343,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Obstructionist (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 344,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Pirate Pest (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 345,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Militia Lieutenant (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 346,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Slaver (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 347,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Militia Captain (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 348,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Pirate Warlord (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 349,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Colonel of the Defense Forces (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 350,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Kill On Sight (-100)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 351,
+      "Type": 10,
+      "Message": "Your relation with Confederation of Free Worlds is Most Favored Ally (100)",
+      "Actions": [
+        {
+          "TargetNode": 205,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 205,
+      "Type": 15,
+      "DefaultTransition": 151,
+      "Transitions": [
+        {
+          "TargetNode": 151,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 205
+          }
+        },
+        {
+          "TargetNode": 152,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 205
+          }
+        },
+        {
+          "TargetNode": 153,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 205
+          }
+        },
+        {
+          "TargetNode": 154,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 205
+          }
+        },
+        {
+          "TargetNode": 155,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 205
+          }
+        },
+        {
+          "TargetNode": 156,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 205
+          }
+        },
+        {
+          "TargetNode": 157,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 205
+          }
+        },
+        {
+          "TargetNode": 158,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 205
+          }
+        },
+        {
+          "TargetNode": 159,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 205
+          }
+        },
+        {
+          "TargetNode": 160,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 205
+          }
+        },
+        {
+          "TargetNode": 161,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 205
+          }
+        }
+      ]
+    },
+    {
+      "Id": 151,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is Neutral Citizen (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 152,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is Misdemeanor Criminal (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 153,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is New Recruit (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 154,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is Outlaw (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 155,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is Patrol Sergeant (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 156,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is Felon at Large (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 157,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is Independent Contractor (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 158,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is Anarchic Separatist (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 159,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is Problem Fixer (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 160,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is Kill On Sight (-100)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 161,
+      "Type": 10,
+      "Message": "Your relation with Republic of Earth is Valuable Deniable Asset (100)",
+      "Actions": [
+        {
+          "TargetNode": 206,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 206,
+      "Type": 15,
+      "DefaultTransition": 361,
+      "Transitions": [
+        {
+          "TargetNode": 361,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 206
+          }
+        },
+        {
+          "TargetNode": 362,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 206
+          }
+        },
+        {
+          "TargetNode": 363,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 206
+          }
+        },
+        {
+          "TargetNode": 364,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 206
+          }
+        },
+        {
+          "TargetNode": 365,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 206
+          }
+        },
+        {
+          "TargetNode": 366,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 206
+          }
+        },
+        {
+          "TargetNode": 367,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 206
+          }
+        },
+        {
+          "TargetNode": 368,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 206
+          }
+        },
+        {
+          "TargetNode": 369,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 206
+          }
+        },
+        {
+          "TargetNode": 370,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 206
+          }
+        },
+        {
+          "TargetNode": 371,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 206
+          }
+        }
+      ]
+    },
+    {
+      "Id": 361,
+      "Type": 10,
+      "Message": "Your relation with Hai is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 362,
+      "Type": 10,
+      "Message": "Your relation with Hai is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 363,
+      "Type": 10,
+      "Message": "Your relation with Hai is Helpful Tourist (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 364,
+      "Type": 10,
+      "Message": "Your relation with Hai is Cause of Problems (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 365,
+      "Type": 10,
+      "Message": "Your relation with Hai is Hard-working Emigrant (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 366,
+      "Type": 10,
+      "Message": "Your relation with Hai is Violent Threat (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 367,
+      "Type": 10,
+      "Message": "Your relation with Hai is Trusted Agent (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 368,
+      "Type": 10,
+      "Message": "Your relation with Hai is Unfettered Killer (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 369,
+      "Type": 10,
+      "Message": "Your relation with Hai is Valuable Compatriot (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 370,
+      "Type": 10,
+      "Message": "Your relation with Hai is Warlord of the Unfettered (-100)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 371,
+      "Type": 10,
+      "Message": "Your relation with Hai is Elder Council Observer (100)",
+      "Actions": [
+        {
+          "TargetNode": 207,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 207,
+      "Type": 15,
+      "DefaultTransition": 171,
+      "Transitions": [
+        {
+          "TargetNode": 171,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 207
+          }
+        },
+        {
+          "TargetNode": 172,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 207
+          }
+        },
+        {
+          "TargetNode": 173,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 207
+          }
+        },
+        {
+          "TargetNode": 174,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 207
+          }
+        },
+        {
+          "TargetNode": 175,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 207
+          }
+        },
+        {
+          "TargetNode": 176,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 207
+          }
+        },
+        {
+          "TargetNode": 177,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 207
+          }
+        },
+        {
+          "TargetNode": 178,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 207
+          }
+        },
+        {
+          "TargetNode": 179,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 207
+          }
+        },
+        {
+          "TargetNode": 180,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 207
+          }
+        },
+        {
+          "TargetNode": 181,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 207
+          }
+        }
+      ]
+    },
+    {
+      "Id": 171,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Outsider (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 172,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Prying Snooper (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 173,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Useful Human (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 174,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Unfriendly (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 175,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Friendly (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 176,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Violent Trouble (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 177,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Trusted with Secrets (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 178,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Exterminator (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 179,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Veil Protector (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 180,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Death of Hope (-100)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 181,
+      "Type": 10,
+      "Message": "Your relation with Remnant is Prefect Advisor (100)",
+      "Actions": [
+        {
+          "TargetNode": 208,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 208,
+      "Type": 15,
+      "DefaultTransition": 381,
+      "Transitions": [
+        {
+          "TargetNode": 381,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 208
+          }
+        },
+        {
+          "TargetNode": 382,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 208
+          }
+        },
+        {
+          "TargetNode": 383,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 208
+          }
+        },
+        {
+          "TargetNode": 384,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 208
+          }
+        },
+        {
+          "TargetNode": 385,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 208
+          }
+        },
+        {
+          "TargetNode": 386,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 208
+          }
+        },
+        {
+          "TargetNode": 387,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 208
+          }
+        },
+        {
+          "TargetNode": 388,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 208
+          }
+        },
+        {
+          "TargetNode": 389,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 208
+          }
+        },
+        {
+          "TargetNode": 390,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 208
+          }
+        },
+        {
+          "TargetNode": 391,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 208
+          }
+        }
+      ]
+    },
+    {
+      "Id": 381,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 382,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 383,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 384,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Unfriendly (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 385,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Friendly (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 386,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Threat to Peace (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 387,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Agent of Order (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 388,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Quarg Collaborator (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 389,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Ring Enforcer (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 390,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Bringer of Destruction (-100)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 391,
+      "Type": 10,
+      "Message": "Your relation with Heliarch Security Forces is Most Favored Friend (100)",
+      "Actions": [
+        {
+          "TargetNode": 209,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 209,
+      "Type": 15,
+      "DefaultTransition": 191,
+      "Transitions": [
+        {
+          "TargetNode": 191,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 209
+          }
+        },
+        {
+          "TargetNode": 192,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 209
+          }
+        },
+        {
+          "TargetNode": 193,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 209
+          }
+        },
+        {
+          "TargetNode": 194,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 209
+          }
+        },
+        {
+          "TargetNode": 195,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 209
+          }
+        },
+        {
+          "TargetNode": 196,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 209
+          }
+        },
+        {
+          "TargetNode": 197,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 209
+          }
+        },
+        {
+          "TargetNode": 198,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 209
+          }
+        },
+        {
+          "TargetNode": 199,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 209
+          }
+        },
+        {
+          "TargetNode": 200,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 209
+          }
+        },
+        {
+          "TargetNode": 190,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 209
+          }
+        }
+      ]
+    },
+    {
+      "Id": 191,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 192,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Prey with Teeth (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 193,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Fellow Raider (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 194,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Interesting Target (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 195,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Believer in Strength (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 196,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Especially Tough Enemy (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 197,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Loot Sharer (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 198,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Bane of the Korath (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 199,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Fellow Raider Captain (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 200,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Enemy of All Exiles (-100)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 190,
+      "Type": 10,
+      "Message": "Your relation with Korath Exiles is Respected Human Warlord (100)",
+      "Actions": [
+        {
+          "TargetNode": 211,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 211,
+      "Type": 15,
+      "DefaultTransition": 411,
+      "Transitions": [
+        {
+          "TargetNode": 411,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 211
+          }
+        },
+        {
+          "TargetNode": 412,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 211
+          }
+        },
+        {
+          "TargetNode": 413,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 211
+          }
+        },
+        {
+          "TargetNode": 414,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 211
+          }
+        },
+        {
+          "TargetNode": 415,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 211
+          }
+        },
+        {
+          "TargetNode": 416,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 211
+          }
+        },
+        {
+          "TargetNode": 417,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 211
+          }
+        },
+        {
+          "TargetNode": 418,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 211
+          }
+        },
+        {
+          "TargetNode": 419,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 211
+          }
+        },
+        {
+          "TargetNode": 420,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 211
+          }
+        },
+        {
+          "TargetNode": 421,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 211
+          }
+        }
+      ]
+    },
+    {
+      "Id": 411,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 412,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 413,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 414,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Unfriendly (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 415,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Friendly (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 416,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Betrayer of Trust (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 417,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Fellow Builder (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 418,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Agent of Destruction (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 419,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Trusted Friend (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 420,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Hurricane of Entropy (-100)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 421,
+      "Type": 10,
+      "Message": "Your relation with Wanderers is Most Favored Ally (100)",
+      "Actions": [
+        {
+          "TargetNode": 212,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 212,
+      "Type": 15,
+      "DefaultTransition": 521,
+      "Transitions": [
+        {
+          "TargetNode": 521,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 212
+          }
+        },
+        {
+          "TargetNode": 522,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 212
+          }
+        },
+        {
+          "TargetNode": 523,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 212
+          }
+        },
+        {
+          "TargetNode": 524,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 212
+          }
+        },
+        {
+          "TargetNode": 525,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 212
+          }
+        },
+        {
+          "TargetNode": 526,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 212
+          }
+        },
+        {
+          "TargetNode": 527,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 212
+          }
+        },
+        {
+          "TargetNode": 528,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 212
+          }
+        },
+        {
+          "TargetNode": 529,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 212
+          }
+        },
+        {
+          "TargetNode": 530,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 212
+          }
+        },
+        {
+          "TargetNode": 531,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 212
+          }
+        }
+      ]
+    },
+    {
+      "Id": 521,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 522,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 523,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 524,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Trustbreaker (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 525,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Trustbuilder (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 526,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Brutish Invader (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 527,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Fellow Gardener (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 528,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Destroyer of Worlds (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 529,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Future Builder (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 530,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Devil in the Sky (-100)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 531,
+      "Type": 10,
+      "Message": "Your relation with Mereti Collective is Most Favored Friend (100)",
+      "Actions": [
+        {
+          "TargetNode": 213,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 213,
+      "Type": 15,
+      "DefaultTransition": 431,
+      "Transitions": [
+        {
+          "TargetNode": 431,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 213
+          }
+        },
+        {
+          "TargetNode": 432,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 213
+          }
+        },
+        {
+          "TargetNode": 433,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 213
+          }
+        },
+        {
+          "TargetNode": 434,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 213
+          }
+        },
+        {
+          "TargetNode": 435,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 213
+          }
+        },
+        {
+          "TargetNode": 436,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 213
+          }
+        },
+        {
+          "TargetNode": 437,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 213
+          }
+        },
+        {
+          "TargetNode": 438,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 213
+          }
+        },
+        {
+          "TargetNode": 439,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 213
+          }
+        },
+        {
+          "TargetNode": 440,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 213
+          }
+        },
+        {
+          "TargetNode": 441,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 213
+          }
+        }
+      ]
+    },
+    {
+      "Id": 431,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 432,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 433,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 434,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Growing Threat (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 435,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Friendly Helper (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 436,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Butcher (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 437,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Rebuilder (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 438,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Apocalypse Bringer (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 439,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Reconstructor (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 440,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Death of Hope (-100)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 441,
+      "Type": 10,
+      "Message": "Your relation with Sestor Federation is Hero of the Federation (100)",
+      "Actions": [
+        {
+          "TargetNode": 214,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 214,
+      "Type": 15,
+      "DefaultTransition": 541,
+      "Transitions": [
+        {
+          "TargetNode": 541,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 214
+          }
+        },
+        {
+          "TargetNode": 542,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 214
+          }
+        },
+        {
+          "TargetNode": 543,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 214
+          }
+        },
+        {
+          "TargetNode": 544,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 214
+          }
+        },
+        {
+          "TargetNode": 545,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 214
+          }
+        },
+        {
+          "TargetNode": 546,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 214
+          }
+        },
+        {
+          "TargetNode": 547,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 214
+          }
+        },
+        {
+          "TargetNode": 548,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 214
+          }
+        },
+        {
+          "TargetNode": 549,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 214
+          }
+        },
+        {
+          "TargetNode": 550,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 214
+          }
+        },
+        {
+          "TargetNode": 551,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 214
+          }
+        }
+      ]
+    },
+    {
+      "Id": 541,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 542,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 543,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 544,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Unfriendly (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 545,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Friendly (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 546,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Shunned Enemy (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 547,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Reliable Helper (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 548,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Abomination (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 549,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Trusted Compatriot (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 550,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Kill On Sight (-100)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 551,
+      "Type": 10,
+      "Message": "Your relation with Quarg is Most Favored Ally (100)",
+      "Actions": [
+        {
+          "TargetNode": 216,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 216,
+      "Type": 15,
+      "DefaultTransition": 561,
+      "Transitions": [
+        {
+          "TargetNode": 561,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 216
+          }
+        },
+        {
+          "TargetNode": 562,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 216
+          }
+        },
+        {
+          "TargetNode": 563,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 216
+          }
+        },
+        {
+          "TargetNode": 564,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 216
+          }
+        },
+        {
+          "TargetNode": 565,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 216
+          }
+        },
+        {
+          "TargetNode": 566,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 216
+          }
+        },
+        {
+          "TargetNode": 567,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 216
+          }
+        },
+        {
+          "TargetNode": 568,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 216
+          }
+        },
+        {
+          "TargetNode": 569,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 216
+          }
+        },
+        {
+          "TargetNode": 570,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 216
+          }
+        },
+        {
+          "TargetNode": 571,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 216
+          }
+        }
+      ]
+    },
+    {
+      "Id": 561,
+      "Type": 10,
+      "Message": "Your relation with Pug is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 562,
+      "Type": 10,
+      "Message": "Your relation with Pug is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 563,
+      "Type": 10,
+      "Message": "Your relation with Pug is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 564,
+      "Type": 10,
+      "Message": "Your relation with Pug is Unfriendly (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 565,
+      "Type": 10,
+      "Message": "Your relation with Pug is Friendly (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 566,
+      "Type": 10,
+      "Message": "Your relation with Pug is Shunned Enemy (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 567,
+      "Type": 10,
+      "Message": "Your relation with Pug is Reliable Helper (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 568,
+      "Type": 10,
+      "Message": "Your relation with Pug is Disruptive Lower Lifeform (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 569,
+      "Type": 10,
+      "Message": "Your relation with Pug is Entertaining Lower Lifeform (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 570,
+      "Type": 10,
+      "Message": "Your relation with Pug is Particularly Meddlesome Lower Being (-100)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 571,
+      "Type": 10,
+      "Message": "Your relation with Pug is Employed Intermediatery (100)",
+      "Actions": [
+        {
+          "TargetNode": 217,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 217,
+      "Type": 15,
+      "DefaultTransition": 471,
+      "Transitions": [
+        {
+          "TargetNode": 471,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 217
+          }
+        },
+        {
+          "TargetNode": 472,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 217
+          }
+        },
+        {
+          "TargetNode": 473,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 217
+          }
+        },
+        {
+          "TargetNode": 474,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 217
+          }
+        },
+        {
+          "TargetNode": 475,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 217
+          }
+        },
+        {
+          "TargetNode": 476,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 217
+          }
+        },
+        {
+          "TargetNode": 477,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 217
+          }
+        },
+        {
+          "TargetNode": 478,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 217
+          }
+        },
+        {
+          "TargetNode": 479,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 217
+          }
+        },
+        {
+          "TargetNode": 480,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 217
+          }
+        },
+        {
+          "TargetNode": 481,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 217
+          }
+        }
+      ]
+    },
+    {
+      "Id": 471,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 472,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 473,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 474,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Unfriendly (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 475,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Friendly (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 476,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Shunned Enemy (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 477,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Reliable Helper (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 478,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Abomination (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 479,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Trusted Compatriot (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 480,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Kill On Sight (-100)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 481,
+      "Type": 10,
+      "Message": "Your relation with Sheragi is Most Favored Ally (100)",
+      "Actions": [
+        {
+          "TargetNode": 218,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 218,
+      "Type": 15,
+      "DefaultTransition": 581,
+      "Transitions": [
+        {
+          "TargetNode": 581,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 218
+          }
+        },
+        {
+          "TargetNode": 582,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 218
+          }
+        },
+        {
+          "TargetNode": 583,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 218
+          }
+        },
+        {
+          "TargetNode": 584,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 218
+          }
+        },
+        {
+          "TargetNode": 585,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 218
+          }
+        },
+        {
+          "TargetNode": 586,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 218
+          }
+        },
+        {
+          "TargetNode": 587,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 218
+          }
+        },
+        {
+          "TargetNode": 588,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 218
+          }
+        },
+        {
+          "TargetNode": 589,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 218
+          }
+        },
+        {
+          "TargetNode": 590,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 218
+          }
+        },
+        {
+          "TargetNode": 591,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 218
+          }
+        }
+      ]
+    },
+    {
+      "Id": 581,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 582,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 583,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 584,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Unfriendly (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 585,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Friendly (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 586,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Shunned Enemy (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 587,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Reliable Helper (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 588,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Abomination (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 589,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Trusted Compatriot (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 590,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Kill On Sight (-100)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 591,
+      "Type": 10,
+      "Message": "Your relation with Trisolar Coalition is Most Favored Ally (100)",
+      "Actions": [
+        {
+          "TargetNode": 219,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 219,
+      "Type": 15,
+      "DefaultTransition": 491,
+      "Transitions": [
+        {
+          "TargetNode": 491,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 219
+          }
+        },
+        {
+          "TargetNode": 492,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 219
+          }
+        },
+        {
+          "TargetNode": 493,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 219
+          }
+        },
+        {
+          "TargetNode": 494,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 219
+          }
+        },
+        {
+          "TargetNode": 495,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 219
+          }
+        },
+        {
+          "TargetNode": 496,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 219
+          }
+        },
+        {
+          "TargetNode": 497,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 219
+          }
+        },
+        {
+          "TargetNode": 498,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 219
+          }
+        },
+        {
+          "TargetNode": 499,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 219
+          }
+        },
+        {
+          "TargetNode": 500,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 219
+          }
+        },
+        {
+          "TargetNode": 400,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 219
+          }
+        }
+      ]
+    },
+    {
+      "Id": 491,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 492,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 493,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 494,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Unfriendly (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 495,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Friendly (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 496,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Shunned Enemy (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 497,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Reliable Helper (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 498,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Abomination (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 499,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Trusted Compatriot (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 500,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Kill On Sight (-100)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 400,
+      "Type": 10,
+      "Message": "Your relation with Marauder Pirates is Most Favored Ally (100)",
+      "Actions": [
+        {
+          "TargetNode": 220,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 220,
+      "Type": 15,
+      "DefaultTransition": 601,
+      "Transitions": [
+        {
+          "TargetNode": 601,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 220
+          }
+        },
+        {
+          "TargetNode": 602,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 220
+          }
+        },
+        {
+          "TargetNode": 603,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 220
+          }
+        },
+        {
+          "TargetNode": 604,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 220
+          }
+        },
+        {
+          "TargetNode": 605,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 220
+          }
+        },
+        {
+          "TargetNode": 606,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 220
+          }
+        },
+        {
+          "TargetNode": 607,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 220
+          }
+        },
+        {
+          "TargetNode": 608,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 220
+          }
+        },
+        {
+          "TargetNode": 609,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 220
+          }
+        },
+        {
+          "TargetNode": 610,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 220
+          }
+        },
+        {
+          "TargetNode": 611,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 220
+          }
+        }
+      ]
+    },
+    {
+      "Id": 601,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 602,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 603,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 604,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Unfriendly (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 605,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Friendly (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 606,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Shunned Enemy (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 607,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Reliable Helper (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 608,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Abomination (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 609,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Trusted Compatriot (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 610,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Kill On Sight (-100)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 611,
+      "Type": 10,
+      "Message": "Your relation with Kaltheim is Most Favored Ally (100)",
+      "Actions": [
+        {
+          "TargetNode": 221,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 221,
+      "Type": 15,
+      "DefaultTransition": 711,
+      "Transitions": [
+        {
+          "TargetNode": 711,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -4,
+            "MaxValue": 4,
+            "Character": 221
+          }
+        },
+        {
+          "TargetNode": 712,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -20,
+            "MaxValue": -5,
+            "Character": 221
+          }
+        },
+        {
+          "TargetNode": 713,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 5,
+            "MaxValue": 20,
+            "Character": 221
+          }
+        },
+        {
+          "TargetNode": 714,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -50,
+            "MaxValue": -21,
+            "Character": 221
+          }
+        },
+        {
+          "TargetNode": 715,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 21,
+            "MaxValue": 50,
+            "Character": 221
+          }
+        },
+        {
+          "TargetNode": 716,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -80,
+            "MaxValue": -51,
+            "Character": 221
+          }
+        },
+        {
+          "TargetNode": 717,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 80,
+            "Character": 221
+          }
+        },
+        {
+          "TargetNode": 718,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -99,
+            "MaxValue": -81,
+            "Character": 221
+          }
+        },
+        {
+          "TargetNode": 719,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 81,
+            "MaxValue": 99,
+            "Character": 221
+          }
+        },
+        {
+          "TargetNode": 720,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": -100,
+            "Character": 221
+          }
+        },
+        {
+          "TargetNode": 721,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 100,
+            "MaxValue": 100,
+            "Character": 221
+          }
+        }
+      ]
+    },
+    {
+      "Id": 711,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Neutral Bystander (-4 to 4)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 712,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Bothersome Outsider (-20 to -5)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 713,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Helpful Stranger (5 to 20)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 714,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Unfriendly (-51 to -20)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 715,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Friendly (21 to 50)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 716,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Shunned Enemy (-80 to -51)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 717,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Reliable Helper (51 to 80)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 718,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Abomination (-99 to -81)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 719,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Trusted Compatriot (81 to 99)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 720,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Kill On Sight (-100)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 721,
+      "Type": 10,
+      "Message": "Your relation with Bunrodea is Most Favored Ally (100)",
+      "Actions": [
+        {
+          "TargetNode": 900,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 900,
+      "Type": 10,
+      "Message": "Check your reputation again?",
+      "Actions": [
+        {
+          "TargetNode": 201,
+          "ButtonText": "Check your reputation"
+        },
+        {
+          "TargetNode": 3,
+          "ButtonText": "Finish"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ItemType": 2,
+  "Id": 134600,
+  "DeviceClass": 14,
+  "Power": 50000.0,
+  "Range": 1000.0,
+  "Size": 1000.0,
+  "Lifetime": 10.0,
+  "Color": "#0F0F0F",
+  "ObjectPrefab": "CloudEffect",
+  "ControlButtonIcon": "controls_gear"
+}

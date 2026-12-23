@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 3073,
+  "Name": "Dual Electron Beam",
+  "Description": "At the request of the Republic of Earth Navy, Deep Sky Labs twin-linked a pair of Electron Beams together to pack even more punch into a single gun port. Though not as hard hitting as a dedicated turret with its improved power supply, it is still more powerful than a bare Electron Beam.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 205,
+  "Level": 225,
+  "Icon": "dual electron beam.png",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 2073,
+  "AmmunitionId": 3073,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

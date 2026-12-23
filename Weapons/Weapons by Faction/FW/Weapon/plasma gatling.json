@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1479,
+  "Name": "Plasma Gatling",
+  "Description": "The Plasma Gatling compacts the firepower of three Plasma Cannons into a single gun.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 204,
+  "Level": 150,
+  "Icon": "plasma gatling.png",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 1479,
+  "AmmunitionId": 1051,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

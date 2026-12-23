@@ -1,0 +1,1087 @@
+{
+  "ItemType": 15,
+  "Id": 40000000,
+  "QuestType": 3,
+  "Weight": 1.0,
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 15,
+      "DefaultTransition": 2,
+      "Transitions": [
+        {
+          "TargetNode": 10,
+          "Requirement": {
+            "Type": 1,
+            "Requirements": [
+              {
+                "Type": 19
+              },
+              {
+                "Type": 16,
+                "MaxValue": -100
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Type": 10,
+      "RequiredView": 1,
+      "Message": "$AttackStarbase_Message",
+      "Actions": [
+        {
+          "TargetNode": 10,
+          "ButtonText": "$Attack"
+        },
+        {
+          "TargetNode": 51,
+          "ButtonText": "$Cancel"
+        }
+      ]
+    },
+    {
+      "Id": 10,
+      "Type": 51,
+      "DefaultTransition": 20,
+      "Value": -100
+    },
+    {
+      "Id": 20,
+      "Type": 22,
+      "DefaultTransition": 30,
+      "FailureTransition": 51
+    },
+    {
+      "Id": 30,
+      "Type": 60,
+      "DefaultTransition": 100
+    },
+    {
+      "Id": 40,
+      "Type": 10,
+      "Message": "You captured a faction base whose owner keeps track of your reputation. You may wish to consult a reputation tracker at a beacon for more information.",
+      "Actions": [
+        {
+          "TargetNode": 41,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 41,
+      "Type": 40
+    },
+    {
+      "Id": 50,
+      "Type": 10,
+      "Message": "You attacked but failed to conquer a faction base whose owner keeps track of your reputation. You may wish to consult a reputation tracker at a beacon for more information.",
+      "Actions": [
+        {
+          "TargetNode": 51,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 51,
+      "Type": 41
+    },
+    {
+      "Id": 110,
+      "Type": 15,
+      "DefaultTransition": 51,
+      "Transitions": [
+        {
+          "TargetNode": 301,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 201
+          }
+        },
+        {
+          "TargetNode": 302,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 202
+          }
+        },
+        {
+          "TargetNode": 303,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 203
+          }
+        },
+        {
+          "TargetNode": 304,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 204
+          }
+        },
+        {
+          "TargetNode": 305,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 205
+          }
+        },
+        {
+          "TargetNode": 306,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 206
+          }
+        },
+        {
+          "TargetNode": 307,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 207
+          }
+        },
+        {
+          "TargetNode": 308,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 208
+          }
+        },
+        {
+          "TargetNode": 309,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 209
+          }
+        },
+        {
+          "TargetNode": 311,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 211
+          }
+        },
+        {
+          "TargetNode": 312,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 212
+          }
+        },
+        {
+          "TargetNode": 313,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 213
+          }
+        },
+        {
+          "TargetNode": 314,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 214
+          }
+        },
+        {
+          "TargetNode": 316,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 216
+          }
+        },
+        {
+          "TargetNode": 317,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 217
+          }
+        },
+        {
+          "TargetNode": 318,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 218
+          }
+        },
+        {
+          "TargetNode": 319,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 219
+          }
+        },
+        {
+          "TargetNode": 320,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 220
+          }
+        },
+        {
+          "TargetNode": 321,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 221
+          }
+        },
+        {
+          "TargetNode": 324,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 224
+          }
+        }
+      ]
+    },
+    {
+      "Id": 301,
+      "Type": 15,
+      "DefaultTransition": 501,
+      "Transitions": [
+        {
+          "TargetNode": 401,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 201
+          }
+        }
+      ]
+    },
+    {
+      "Id": 401,
+      "Type": 50,
+      "DefaultTransition": 501,
+      "Character": 201,
+      "Value": -2
+    },
+    {
+      "Id": 501,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 302,
+      "Type": 15,
+      "DefaultTransition": 502,
+      "Transitions": [
+        {
+          "TargetNode": 402,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 202
+          }
+        }
+      ]
+    },
+    {
+      "Id": 402,
+      "Type": 50,
+      "DefaultTransition": 502,
+      "Character": 202,
+      "Value": -2
+    },
+    {
+      "Id": 502,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 303,
+      "Type": 15,
+      "DefaultTransition": 503,
+      "Transitions": [
+        {
+          "TargetNode": 403,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 203
+          }
+        }
+      ]
+    },
+    {
+      "Id": 403,
+      "Type": 50,
+      "DefaultTransition": 503,
+      "Character": 203,
+      "Value": -2
+    },
+    {
+      "Id": 503,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 304,
+      "Type": 15,
+      "DefaultTransition": 504,
+      "Transitions": [
+        {
+          "TargetNode": 404,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 204
+          }
+        }
+      ]
+    },
+    {
+      "Id": 404,
+      "Type": 50,
+      "DefaultTransition": 504,
+      "Character": 204,
+      "Value": -2
+    },
+    {
+      "Id": 504,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 305,
+      "Type": 15,
+      "DefaultTransition": 505,
+      "Transitions": [
+        {
+          "TargetNode": 405,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 205
+          }
+        }
+      ]
+    },
+    {
+      "Id": 405,
+      "Type": 50,
+      "DefaultTransition": 505,
+      "Character": 205,
+      "Value": -2
+    },
+    {
+      "Id": 505,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 306,
+      "Type": 15,
+      "DefaultTransition": 506,
+      "Transitions": [
+        {
+          "TargetNode": 406,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 206
+          }
+        }
+      ]
+    },
+    {
+      "Id": 406,
+      "Type": 50,
+      "DefaultTransition": 506,
+      "Character": 206,
+      "Value": -2
+    },
+    {
+      "Id": 506,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 307,
+      "Type": 15,
+      "DefaultTransition": 507,
+      "Transitions": [
+        {
+          "TargetNode": 407,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 201
+          }
+        }
+      ]
+    },
+    {
+      "Id": 407,
+      "Type": 50,
+      "DefaultTransition": 507,
+      "Character": 207,
+      "Value": -2
+    },
+    {
+      "Id": 507,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 308,
+      "Type": 15,
+      "DefaultTransition": 508,
+      "Transitions": [
+        {
+          "TargetNode": 408,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 208
+          }
+        }
+      ]
+    },
+    {
+      "Id": 408,
+      "Type": 50,
+      "DefaultTransition": 508,
+      "Character": 208,
+      "Value": -2
+    },
+    {
+      "Id": 508,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 309,
+      "Type": 15,
+      "DefaultTransition": 509,
+      "Transitions": [
+        {
+          "TargetNode": 409,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 209
+          }
+        }
+      ]
+    },
+    {
+      "Id": 409,
+      "Type": 50,
+      "DefaultTransition": 509,
+      "Character": 209,
+      "Value": -2
+    },
+    {
+      "Id": 509,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 311,
+      "Type": 15,
+      "DefaultTransition": 511,
+      "Transitions": [
+        {
+          "TargetNode": 411,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 211
+          }
+        }
+      ]
+    },
+    {
+      "Id": 411,
+      "Type": 50,
+      "DefaultTransition": 511,
+      "Character": 211,
+      "Value": -2
+    },
+    {
+      "Id": 511,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 312,
+      "Type": 15,
+      "DefaultTransition": 512,
+      "Transitions": [
+        {
+          "TargetNode": 412,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 212
+          }
+        }
+      ]
+    },
+    {
+      "Id": 412,
+      "Type": 50,
+      "DefaultTransition": 512,
+      "Character": 212,
+      "Value": -2
+    },
+    {
+      "Id": 512,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 313,
+      "Type": 15,
+      "DefaultTransition": 513,
+      "Transitions": [
+        {
+          "TargetNode": 413,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 213
+          }
+        }
+      ]
+    },
+    {
+      "Id": 413,
+      "Type": 50,
+      "DefaultTransition": 513,
+      "Character": 213,
+      "Value": -2
+    },
+    {
+      "Id": 513,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 314,
+      "Type": 15,
+      "DefaultTransition": 514,
+      "Transitions": [
+        {
+          "TargetNode": 414,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 214
+          }
+        }
+      ]
+    },
+    {
+      "Id": 414,
+      "Type": 50,
+      "DefaultTransition": 514,
+      "Character": 214,
+      "Value": -2
+    },
+    {
+      "Id": 514,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 316,
+      "Type": 15,
+      "DefaultTransition": 516,
+      "Transitions": [
+        {
+          "TargetNode": 416,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 216
+          }
+        }
+      ]
+    },
+    {
+      "Id": 416,
+      "Type": 50,
+      "DefaultTransition": 516,
+      "Character": 216,
+      "Value": -2
+    },
+    {
+      "Id": 516,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 317,
+      "Type": 15,
+      "DefaultTransition": 517,
+      "Transitions": [
+        {
+          "TargetNode": 417,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 217
+          }
+        }
+      ]
+    },
+    {
+      "Id": 417,
+      "Type": 50,
+      "DefaultTransition": 517,
+      "Character": 217,
+      "Value": -2
+    },
+    {
+      "Id": 517,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 318,
+      "Type": 15,
+      "DefaultTransition": 518,
+      "Transitions": [
+        {
+          "TargetNode": 418,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 218
+          }
+        }
+      ]
+    },
+    {
+      "Id": 418,
+      "Type": 50,
+      "DefaultTransition": 518,
+      "Character": 218,
+      "Value": -2
+    },
+    {
+      "Id": 518,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 319,
+      "Type": 15,
+      "DefaultTransition": 519,
+      "Transitions": [
+        {
+          "TargetNode": 419,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 219
+          }
+        }
+      ]
+    },
+    {
+      "Id": 419,
+      "Type": 50,
+      "DefaultTransition": 519,
+      "Character": 219,
+      "Value": -2
+    },
+    {
+      "Id": 519,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 320,
+      "Type": 15,
+      "DefaultTransition": 520,
+      "Transitions": [
+        {
+          "TargetNode": 420,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 220
+          }
+        }
+      ]
+    },
+    {
+      "Id": 420,
+      "Type": 50,
+      "DefaultTransition": 520,
+      "Character": 220,
+      "Value": -2
+    },
+    {
+      "Id": 520,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 321,
+      "Type": 15,
+      "DefaultTransition": 521,
+      "Transitions": [
+        {
+          "TargetNode": 421,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 221
+          }
+        }
+      ]
+    },
+    {
+      "Id": 421,
+      "Type": 50,
+      "DefaultTransition": 521,
+      "Character": 221,
+      "Value": -2
+    },
+    {
+      "Id": 521,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 324,
+      "Type": 15,
+      "DefaultTransition": 524,
+      "Transitions": [
+        {
+          "TargetNode": 424,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -18,
+            "Character": 224
+          }
+        }
+      ]
+    },
+    {
+      "Id": 424,
+      "Type": 50,
+      "DefaultTransition": 524,
+      "Character": 224,
+      "Value": -2
+    },
+    {
+      "Id": 524,
+      "Type": 57,
+      "DefaultTransition": 50,
+      "Value": 25
+    },
+    {
+      "Id": 100,
+      "Type": 15,
+      "DefaultTransition": 41,
+      "Transitions": [
+        {
+          "TargetNode": 201,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 201
+          }
+        },
+        {
+          "TargetNode": 202,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 202
+          }
+        },
+        {
+          "TargetNode": 203,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 203
+          }
+        },
+        {
+          "TargetNode": 204,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 204
+          }
+        },
+        {
+          "TargetNode": 205,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 205
+          }
+        },
+        {
+          "TargetNode": 206,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 206
+          }
+        },
+        {
+          "TargetNode": 207,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 207
+          }
+        },
+        {
+          "TargetNode": 208,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 208
+          }
+        },
+        {
+          "TargetNode": 209,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 209
+          }
+        },
+        {
+          "TargetNode": 211,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 211
+          }
+        },
+        {
+          "TargetNode": 212,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 212
+          }
+        },
+        {
+          "TargetNode": 213,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 213
+          }
+        },
+        {
+          "TargetNode": 214,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 214
+          }
+        },
+        {
+          "TargetNode": 216,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 216
+          }
+        },
+        {
+          "TargetNode": 217,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 217
+          }
+        },
+        {
+          "TargetNode": 218,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 218
+          }
+        },
+        {
+          "TargetNode": 219,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 219
+          }
+        },
+        {
+          "TargetNode": 220,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 220
+          }
+        },
+        {
+          "TargetNode": 221,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 221
+          }
+        },
+        {
+          "TargetNode": 224,
+          "Requirement": {
+            "Type": 20,
+            "Faction": 224
+          }
+        }
+      ]
+    },
+    {
+      "Id": 201,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 201,
+      "Value": -5
+    },
+    {
+      "Id": 202,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 202,
+      "Value": -5
+    },
+    {
+      "Id": 203,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 203,
+      "Value": -5
+    },
+    {
+      "Id": 204,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 204,
+      "Value": -5
+    },
+    {
+      "Id": 205,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 205,
+      "Value": -5
+    },
+    {
+      "Id": 206,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 206,
+      "Value": -5
+    },
+    {
+      "Id": 207,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 207,
+      "Value": -5
+    },
+    {
+      "Id": 208,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 208,
+      "Value": -5
+    },
+    {
+      "Id": 209,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 209,
+      "Value": -5
+    },
+    {
+      "Id": 211,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 211,
+      "Value": -5
+    },
+    {
+      "Id": 212,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 212,
+      "Value": -5
+    },
+    {
+      "Id": 213,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 213,
+      "Value": -5
+    },
+    {
+      "Id": 214,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 214,
+      "Value": -5
+    },
+    {
+      "Id": 216,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 216,
+      "Value": -5
+    },
+    {
+      "Id": 217,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 217,
+      "Value": -5
+    },
+    {
+      "Id": 218,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 218,
+      "Value": -5
+    },
+    {
+      "Id": 219,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 219,
+      "Value": -5
+    },
+    {
+      "Id": 220,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 220,
+      "Value": -5
+    },
+    {
+      "Id": 221,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 221,
+      "Value": -5
+    },
+    {
+      "Id": 224,
+      "Type": 50,
+      "DefaultTransition": 40,
+      "Character": 224,
+      "Value": -5
+    }
+  ]
+}

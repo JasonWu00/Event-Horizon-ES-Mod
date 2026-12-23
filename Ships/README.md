@@ -39,7 +39,7 @@ Below is an example of a component file, followed by a description of what each 
         "y": -0.2
       },
       "PlatformType": 3,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -47,7 +47,7 @@ Below is an example of a component file, followed by a description of what each 
         "y": 0.2
       },
       "PlatformType": 3,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     }
   ]
 }

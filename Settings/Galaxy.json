@@ -10,7 +10,7 @@
   "SupporterPackShip": 92,
   "DefaultStarbaseBuild": 192,
   "EnemyLevel": "MIN(distance/2, MaxEnemyShipsLevel)",
-  "CaptureStarbaseQuest": 9,
+  "CaptureStarbaseQuest": 40000000,
   "SurvivalCombatRules": 3,
   "StarbaseCombatRules": 4,
   "FlagshipCombatRules": 5,

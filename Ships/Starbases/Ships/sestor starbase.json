@@ -20,7 +20,7 @@
       },
       "Rotation": 340.0,
       "AutoAimingArc": 80.0,
-      "Image": "detainer turret sprite.png",
+      "Image": "detainer hardpoint.png",
       "Size": 0.12
     },
     {
@@ -30,7 +30,7 @@
       },
       "Rotation": 60.0,
       "AutoAimingArc": 80.0,
-      "Image": "repeater turret sprite.png",
+      "Image": "repeater hardpoint.png",
       "Size": 0.12
     },
     {
@@ -40,7 +40,7 @@
       },
       "Rotation": 240.0,
       "AutoAimingArc": 80.0,
-      "Image": "repeater turret sprite.png",
+      "Image": "repeater hardpoint.png",
       "Size": 0.12
     },
     {
@@ -50,7 +50,7 @@
       },
       "Rotation": 160.0,
       "AutoAimingArc": 80.0,
-      "Image": "detainer turret sprite.png",
+      "Image": "detainer hardpoint.png",
       "Size": 0.12
     }
   ]

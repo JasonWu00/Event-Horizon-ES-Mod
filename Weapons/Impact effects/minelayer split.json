@@ -1,0 +1,25 @@
+{
+  "ItemType": 26,
+  "Id": 1228,
+  "Elements": [
+    {
+      "Image": "minelayer split+0.png",
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "minelayer split+1.png",
+      "StartTime": 0.05,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "minelayer split+2.png",
+      "StartTime": 0.1,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "minelayer split+3.png",
+      "StartTime": 0.15,
+      "Lifetime": 0.1
+    }
+  ]
+}

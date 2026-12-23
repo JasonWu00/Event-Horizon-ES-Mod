@@ -1,0 +1,20 @@
+{
+  "ItemType": 1,
+  "Id": 1490,
+  "Name": "SLD-95 Shield Generator",
+  "Description": "Republic of Earth Counterintelligence investigations into the SLD-series yielded a small number of partially destroyed Syndicated Drive Yards internal memos discussing the SLD-series. The acronym \"XSZ\" appears several times in these documents. Exactly who this \"XSZ\" is remains unknown. The SLD-95 is the largest shield in this line.",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1490,
+  "Faction": 201,
+  "Level": 200,
+  "Icon": "SLD95.png",
+  "Layout": "0111011111111111111101110",
+  "CellType": "1",
+  "WeaponSlotType": "\u0000",
+  "PossibleModifications": [
+    3,
+    12,
+    101
+  ]
+}

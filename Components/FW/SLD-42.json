@@ -1,0 +1,20 @@
+{
+  "ItemType": 1,
+  "Id": 1488,
+  "Name": "SLD-42 Shield Generator",
+  "Description": "The original SLD-series shields had a small flaw related to its shield generation matrix and mounting system, requiring minor hull alterations to fit each SLD generator. These alterations could in cases weaken a ship's structural integrity. Edward from Kraz Cybernetics optimized some component layouts and eliminated this issue. The SLD-42 is the middle member of this line of shields.",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1488,
+  "Faction": 204,
+  "Level": 180,
+  "Icon": "SLD42.png",
+  "Layout": "111111111",
+  "CellType": "1",
+  "WeaponSlotType": "\u0000",
+  "PossibleModifications": [
+    3,
+    12,
+    101
+  ]
+}

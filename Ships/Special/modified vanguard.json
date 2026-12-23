@@ -2,10 +2,10 @@
   "ItemType": 6,
   "Id": 5003,
   "ShipType": 3,
-  "ShipRarity": 3,
+  "ShipRarity": 2,
   "SizeClass": 3,
   "Name": "Modified Vanguard",
-  "Description": "No description.",
+  "Description": "This may be a further iteration of the Harbinger, or a one-off custom design commissioned by some Syndicated Systems magnate. Whatever it is, its owner made sure to outfit it with a powerful array of forward guns.",
   "Faction": 203,
   "IconImage": "vanguard icon.png",
   "IconScale": 1.0,
@@ -35,7 +35,7 @@
         "x": 0.98
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
@@ -43,7 +43,7 @@
         "y": 0.185
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
@@ -51,14 +51,14 @@
         "y": -0.185
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
         "x": 0.93
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
@@ -66,7 +66,7 @@
         "y": 0.27
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
@@ -74,7 +74,7 @@
         "y": -0.27
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
@@ -82,7 +82,7 @@
         "y": 0.27
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -90,7 +90,7 @@
         "y": -0.27
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -98,7 +98,7 @@
         "y": 0.3
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -106,7 +106,7 @@
         "y": -0.3
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -114,7 +114,7 @@
         "y": 0.3
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -122,14 +122,14 @@
         "y": -0.3
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
         "x": -0.3
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL"
+      "WeaponClass": "CLV"
     }
   ]
 }

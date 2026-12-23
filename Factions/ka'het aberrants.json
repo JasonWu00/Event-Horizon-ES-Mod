@@ -2,10 +2,8 @@
   "ItemType": 14,
   "Id": 223,
   "Name": "Ka'het Aberrants",
-  "Color": "#E921D2",
-  "NoTerritories": true,
-  "NoWanderingShips": true,
-  "HideFromMerchants": true,
-  "HideResearchTree": true,
+  "Color": "#FF00E5",
+  "HomeStarDistance": 375,
+  "WanderingShipsDistance": 375,
   "NoMissions": true
 }

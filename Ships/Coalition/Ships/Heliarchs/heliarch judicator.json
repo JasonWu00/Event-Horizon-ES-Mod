@@ -34,7 +34,7 @@
         "y": 0.05
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "Position": {
@@ -42,11 +42,11 @@
         "y": -0.05
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLMT"
+      "WeaponClass": "CLVMT"
     },
     {
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL"
+      "WeaponClass": "CLV"
     }
   ]
 }

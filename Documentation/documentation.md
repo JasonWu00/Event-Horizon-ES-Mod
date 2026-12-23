@@ -10,6 +10,7 @@ Syndicated Systems | 100 | 203
 Confederation of Free Worlds | 150 | 204
 Marauder Pirates | 175 | 219
 Republic of Earth | 200 | 205
+Incipias | 225 | 224
 Hai | 250 | 206
 Trisolar Coalition | 250 | 218
 Sheragi | 275 | 217
@@ -18,6 +19,7 @@ Korath Exiles | 300 | 209
 Bunrodea | 325 | 221
 Wanderers | 350 | 211
 Ka'het | 350 | 210
+Ka'het Aberrants | 375 | 223
 Kaltheim | 375 | 220
 Mereti Collective | 400 | 212
 Sestor Federation | 400 | 213
@@ -103,11 +105,11 @@ Note: Since weapons can now deal separate hull and shield damage, set hull and s
 
 Weapon type | Damage conversion
 --- | ---
-Projectile weapons | (Shield + Hull) / 10
-Beam weapons | (Shield + Hull) / 15
+Projectile weapons | Hull dmg / 10 and (hull-shields, use rechargeshields if negative)/10 (if using raw values, multiply by 4)
+Beam weapons | Hull dmg / 15 and (hull-shields, same deal) / 15 (if using raw data values, multiply by 4)
 Missiles, torpedoes | (Shield + Hull) / 20 (and / 2 for high damage)
 Ion damage | Ion / 20 (or / 50 for high damage)
-Push force | (Push / 2.5) * power of 10
+Impact/push force | 0.0001 * force
 Slowing force | Slow / 500
 Superweapons | Converted damage / 100
 
@@ -120,18 +122,17 @@ Missile, torpedo reload | Reload / 5 (and / 2.25 for pods)
 Cannon reload | Reload / 2
 Scanner range | ???
 Anti-missile range | Range * 0.2 (Put the value in "Size" field)
+Burst-fire missile/rocket outfit reloads | Salvo-fire outfit reload / (burst-fire count : salvo-fire count) + "a little wiggle room"
 
 Non-weapon stats | Conversion
 --- | ---
 Battery energy storage | (Energy / space) * 10 (and * 2 for Syscores and Sun Reactors)
 Alternate battery energy storage | (Energy / space) / 40 (or /20)
 Reactor energy output | Power output / space
-Engine thrust | (Thrust / size) / (ion engine thrust / size)
-Engine steering | (Steering / size) / (ion engine thrust / size)
 Module heat production | Heat / size / 250
 Module cooling | Cooling / size / 500 (or / 250 for active cooling)
 Active cooling energy cost | Energy / size / 2.5 (or 5?)
-Shield health | (Generation / size) * 5
+Shield health | (Generation / size) * 5 (multiply per-tick gen by 60)
 Shield generation | Shield health / 10
 Shield gen energy cost | (Shield energy + energy consumption, per second) / size
 Hull regeneration | Regen / size
@@ -144,7 +145,8 @@ Determining stats:
 
 Calculating engine thrust: ((thrust + steering) / (sum of outfit sizes)) / scaler   
 Scaler is in the range of (2000, 1500) inclusive and decreases as the "size scale" of the engine increases   
-1x1 engines have a scaler of 2000 while Vector Engines have a scaler of 1500   
+1x1 engines have a scaler of 2000 while Vector Engines (6x4) have a scaler of 1500   
+(1 -> 2000, 2 -> 1900, 3 -> 1800, 4 -> 1700, 5 -> 1600, 6 -> 1500)    
 Afterburners have a scaler of 1000.
 
 Calculating engine power consumption: [(thrust energy + steering energy) / (sum of outfit sizes)] / 10   
@@ -169,6 +171,9 @@ Some early build IDs have a trailing 1 to avoid conflict with drone IDs.
 Explosion ammo starts at 5000 and correspond to their parent munition in IDs.   
 Gun version of turret weapons start at 2000 and correspond to their turret variant.   
 Submunitions for weapons start at 3000 and correspond to their weapon.   
+
+== Ship Cell Counts ==
+Take the square root of the outfit space and adjust from there.
 
 Merchants
 
@@ -222,10 +227,16 @@ Boxwing | 3004
 Cooling Vent | 1077
 Asteroid Scanner | 1305
 KP-6 Photovoltaic Panel | 1412
-PK-6 Photovoltaic Array | 1413
+KP-6 Photovoltaic Array | 1413
+KP-6T Solar Mount | 1485
 Volcano Afterburner | 1409
 Hauler 6 | 517 | 5170-5172
 Ramscoop | 1453
+Blaster | 2022
+Twin Blaster | 1296
+Blaster Turret | 4022
+Beam Laser | 2024 (Turret 1024)
+Mining Laser Turret | 1474 (Gun 2474)
 
 Pirates
 
@@ -236,7 +247,6 @@ Marauder Bounder | 326 | 3260-3262
 Quad Blaster | 1022
 Modified Blaster Turret | 1023
 Modified Blaster | 2023
-Laser Turret | 1024
 Heavy Laser Turret | 1025
 Modified Argosy | 327 | 3270-3272
 Raven | 328 | 3280-3282
@@ -250,15 +260,13 @@ Leviathan | 353 | 3530-3532
 Hogshead | 477 | 4770-4772
 Gunbarge | 511 | 5110-5112
 Pirate Freighter | 512 | 5120-5122
-Blaster | 2022
-Blaster Turret | 4022
-Laser Beam | 2024
+Reinforced Behemoth | 580
 Heavy Laser | 2025
 Gatling Turret | 2029
 Javelin Turret | 1274
 Barrage Turret | 1275
-Twin Blaster | 1296
 Twin Mod Blaster | 1297
+Accurate Gatling | 1320
 Cargo Scanner | 1306
 Small Interference Plating | 1312
 Medium Interference Plating | 1313
@@ -267,6 +275,9 @@ Extra Large Interference Plating | 1315
 Small Radar Jammer | 1321
 Jackal | 527 | 5270-5272
 Monitor | 528 | 5280-5282
+Hornet | 577 | 5770-5772
+Rotor Blaster | 1475
+Blaster Rotor Turret | 1478
 
 Marauder Pirates
 
@@ -280,18 +291,23 @@ Marauder Splinter | 440 | 4400-4402
 Marauder Leviathan | 441 | 4410-4412
 Marauder Falcon | 442 | 4420-4422
 Scrapper | 443 | 4430-4432
+Enforcer | 476 | 4760-4762
+Saber | 478 | 4780-4782
 Nighthawk | 444 | 4440-4442
 Cutthroat | 445 | 4450-4452
+Cutlass | 579
+Super Scrapper | 582
 Bulwark | 446 | 4460-4462
 Valkyrie | 447 | 4470-4472
 Mammoth | 448 | 4480-4482
+Tremor | 578 | 5780-5782
 RT-II Radiothermal | 1319
-Accurate Gatling | 1320
 Large Radar Jammer | 1322
-Enforcer | 476 | 4760-4762
-Saber | 478 | 4780-4782
 Heavy Blaster Turret | 1393 (gun 2393)
 Overcharged Heavy Blaster | 1430
+Tri-Gatling | 1477
+Quad Gatling Turret | 1481
+Marauder Dagger | 9040
 
 Syndicate
 
@@ -305,7 +321,9 @@ Splinter | 333 | 3330-3332
 Vanguard | 334 | 3340-3342
 Class C Freighter | 335 | 3350-3352
 Protector | 336 | 3360-3362
+Harbinger | 535 | 5350-5352
 Barb | 3001
+Prong | 3036
 RT-I Radiothermal | 1030
 NT200 Nucleiovoltaic | 103
 S1 Thermionic | 1032
@@ -320,14 +338,13 @@ Proton Gun | 2034
 Water Cooling System | 1078
 Anti-Missile Turret | 1081
 Outfit Scanner | 1307
-Prong | 3036
 Sentinel Reactor | 1414
 Covalent Proton Turret | 1415
 Meteor Turret | 1421
 Sidewinder VLS Rack | 1422
 Torpedo Launch Rack | 1423
-Harbinger | 535 | 5350-5352
 Proton Cascader | 1436
+Triple Gatling Turret | 1480
 
 FW
 
@@ -341,7 +358,9 @@ Osprey | 341 | 3410-3412
 Nest | 342 | 3420-3422
 Roost | 343 | 3430-3432
 Skein | 344 | 3440-3442
+Southern Quicksilver | 581
 Dreadnought | 345 | 3450-3452
+Prototype D | 576 | 5760-5762
 Dagger | 3002
 Finch | 3003
 Chipmunk Plasma Thruster | 1040
@@ -365,6 +384,9 @@ D23-QP | 1057
 D41-HY | 1058
 Liquid Nitrogen Cooling | 1079
 Plasma Repeater | 1084
+Plasma Repeater Turret | 1483
+Rapid Fire Plasma Burster | 1473
+Plasma Gatling | 1479
 Quad Plasma Turret | 1246
 Capybara Plasma Engines | 1302
 Tactical Scanner | 1308
@@ -373,19 +395,32 @@ Caldera Afterburner | 1410
 Proton Punt Gun | 1394
 Proton Punt Cannon | 1395
 Catalytic Ramscoop | 1454
+SLD-15 | 1486
+SLD-24 | 1487
+SLD-42 | 1488
+SLD-68 | 1489
+SDL-95 | 1490
 
 Republic
 
 Item Name | Item ID | Build IDs (if applicable)
 --- | --- | ---
 Rainmaker | 346 | 3460-3462
+Hailstorm | 590
 Gunboat | 347 | 3470-3472
 Frigate | 348 | 3480-3482
+Destroyer | 586
+Glaive | 589 | 
 Cruiser | 349 | 3490-3492
+Cruiser Mk II | 591 | 
 Carrier | 350 | 3500-3502
-Auxiliary C | 351 | 3510-3512
-Auxiliary H | 3511 | 11511-11513
-Auxiliary T | 3512 | 11514-11516
+Auxiliary Carrier | 351 | 3510-3512
+Auxiliary Hybrid | 583 | 
+Auxiliary Transport | 584 | 
+Auxiliary Hospital | 585 |
+Auxiliary Evacuation | 587 |
+Auxiliary Heavy | 588 | 
+Battlecruiser | 514 | 5140-5142
 Lance | 3005
 Dropship | 3006
 Combat Drone | 3007
@@ -403,12 +438,14 @@ A865 Atomic Steering | 1069
 D67-TM | 1070
 D94-YV | 1071
 Particle Turret | 1072
+Heavy Particle Turret | 1484
 Electron Beam Turret | 1073
 Typhoon Torpedo | 1074 (Pod 2074)
 Fusion Reactor | 1075
 Armageddon Core | 1076
 Particle Cannon | 2072
 Electron Beam | 2073
+Dual Electron Beam | 3073
 Liquid Helium Cooling | 1080
 Heavy Anti-Missile Turret | 1082
 Fusion Cannon | 1298
@@ -419,8 +456,30 @@ R0152 | 1417
 R0234 | 1418
 R0376 | 1419
 R0518 | 1420
-Battlecruiser | 514 | 5140-5142
 Typhoon Torpedo VLS Rack | 1424
+
+Incipias
+Item Name | Item ID | Build IDs (if applicable)
+--- | --- | ---
+Gero | 573
+Cirrus | 571
+Stratus | 572
+Nimbus | 574
+Venta | 575
+Gas Shield | 1459
+Liquid Shield | 1460
+MH Red Thruster | 1461
+MH Red Steering | 1462
+MH Green Thruster | 1463
+MH Green Steering | 1464
+MH Blue Thruster | 1465
+MH Blue Steeriing | 1466
+Stagnation Beam | 1467
+Plasma Discharger | 1468
+Star Tail Launcher | 1469
+Star Tail Holding Rack | 1470
+Horizon Grappler | 1471
+Metallic Hydrogen Cell | 1472
 
 Hai
 
@@ -486,7 +545,7 @@ Antlion | 524 | 5240-5242
 Sea Dragon | 525 | 5250-5252
 Anomalocaris | 534 | 5340-5342
 Scarab | 536 | 5360-5362
-Cicada | 537 | 5370-5372
+Cicada | 550 | 5550-5552
 
 Remnant
 
@@ -715,13 +774,18 @@ Ravager Turret | 1182 (Gun 2182)
 EMP Deployer | 1183
 MHD Deployer | 1184
 Nullifier | 1185
-Ka'het Aberrants |
+
+Ka'het Aberrants
+
+Item Name | Item ID | Build IDs (if applicable)
+--- | --- | ---
 Aberrant Spiker | 1439
 Nucleolysis Beam | 1440
 Telescopic Antimissile | 1441 
 Anomalous Shield Restorer | 1442
 Antimatter Power Cell | 1443
 Anomalous Mass | 1444
+Ka'het Ion Trap | 1457
 Aberrant Latte | 537
 Aberrant Chomper ("heavily armed") | 538
 Aberrant Pileup ("larger and sturdier") | 539
@@ -735,6 +799,24 @@ Aberrant Mole ("sharp, bladed prow, more guns") | 546
 Aberrant Whiskers ("tail structure, agility") | 547
 Aberrant Trip ("lopsided, deformed") | 548
 Aberrant Triplet ("two or three fused") | 549
+
+Ka'het Aberrants Organization
+
+Ship Name | Description | Size class
+--- | --- | ---
+Aberrant Latte | n/a | Frigate
+Aberrant Pike | ("sleek, elongated") | Frigate
+Aberrant Junior | ("compact, still growing") | Frigate
+Aberrant Longfellow | ("extra thrusters") | Destroyer
+Aberrant Chomper | ("heavily armed") | Destroyer
+Aberrant Hugger | ("lighter, yet still enlarged armaments") | Destroyer
+Aberrant Pileup | ("larger and sturdier") | Cruiser
+Aberrant Mole | ("sharp, bladed prow, more guns") | Cruiser
+Aberrant Whiskers | ("tail structure, agility") | Cruiser
+Aberrant Icebreaker | ("tougher hull than most") | Battleship
+Aberrant Trip | ("lopsided, deformed") | Battleship
+Aberrant Dancer | ("extra turrets") | Capital
+Aberrant Triplet | ("two or three fused") | Capital
 
 Kaltheim
 
@@ -786,6 +868,7 @@ Wanderer Heat Sink | 1205
 Wanderer Large Heat Sink | 1206
 Sunbeam Turret | 1207 (gun 2207)
 Thunderhead Launcher | 1208 (fragment 3208)
+Thunderhead Storage Rack | 1476
 Wanderer AM | 1209
 Wanderer Heavy AM | 1210
 Type 0 Radiant Engines | 1211
@@ -924,7 +1007,7 @@ Celestial Culverin | 1431
 Astral Ribault | 1432
 Slipstream Projector | 1437
 
-Starbases
+Starbases / Stations
 
 Item Name | Item ID
 --- | ---
@@ -933,6 +1016,7 @@ Pirates | 2202
 Syndicate | 2203
 FW | 2204
 Republic | 2205
+Incipias | 2224 (size 30)
 Hai | 2206 (size 32)
 Remnant | 2207 (size 35)
 Heliarchs | 2208 (size 42)
@@ -1112,8 +1196,8 @@ First unused IDs:
 
 .json file type | ID
 --- | ---
-Component | 1453
-Ship | 560
+Component | 1486
+Ship | 592
 Drone | 9040
 Quest | 1049
 
@@ -1154,3 +1238,6 @@ Fusion Power Converter | stats are arbitrarily made up
 Baellie Engines | -25% thrust and turn
 Type 5 Radiant Engines | +57% thrust and turn (to match the engine buffs in [6686](https://github.com/endless-sky/endless-sky/pull/6686) and [9616](https://github.com/endless-sky/endless-sky/pull/9616))
 Sentinel Reactor | -10% reactor output
+KP-6 Array | -50% solar output
+Metallic Hydrogen Cell | x4 energy storage
+SLD-series | Uses these shield hp values, in order from smallest to largest: 6.75, 7.2, 7.56, 8.1, 8.88

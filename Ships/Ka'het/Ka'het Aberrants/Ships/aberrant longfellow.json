@@ -1,0 +1,59 @@
+{
+  "ItemType": 6,
+  "Id": 541,
+  "SizeClass": 1,
+  "Name": "Aberrant Longfellow",
+  "Description": "This appears to be some kind of organo-metallic entity, made from a strange mosaic of organic tissue, conventional material, and an exotic matter that defies conventional analysis.\n\nThis variant in particular seems to have grown extra thrusters around a lean, sleek fuselage.",
+  "Faction": 223,
+  "IconImage": "aberrant longfellow icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "aberrant longfellow.png",
+  "ModelScale": 2.75,
+  "EngineColor": "#8700FF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.5
+      },
+      "Size": 0.2
+    }
+  ],
+  "Layout": "000000000441144000000000000000000441144000000000000000000111111000000000000000001111111100000000000000001112211100000000000000001112211100000000000000001222222100000000000000001222222100000000000000001222222100000000000000004442244400000000000000004442244400000000000000004442244400000000000000001122221100000000000000001122221100000000000000000155551000000000000000000155551000000000000000000155551000000000000000001155551100000000000000001100001100000000000000010100001010000000000000010100001010000000000000000100001000000000000000000100001000000000000000000100001000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.9,
+        "y": 0.1
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.9,
+        "y": -0.1
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.1,
+        "y": 0.15
+      },
+      "AutoAimingArc": 80.0,
+      "WeaponClass": "CLV"
+    },
+    {
+      "Position": {
+        "x": 0.1,
+        "y": -0.15
+      },
+      "AutoAimingArc": 80.0,
+      "WeaponClass": "CLV"
+    }
+  ],
+  "Features": {
+    "Regeneration": true
+  }
+}

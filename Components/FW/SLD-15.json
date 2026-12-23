@@ -1,0 +1,20 @@
+{
+  "ItemType": 1,
+  "Id": 1486,
+  "Name": "SLD-15 Shield Generator",
+  "Description": "After the end of the human civil war, the Syndicated Systems Summit Council capitulated to a series of reparations enforced by Earth in exchange for maintaining limited power to rule. As part of one such reparation Kraz Cybernetics received documents and physical examples of an under-development line of shield generators, more efficient than the D-series used by most civilians but not as strong as the Republic Navy R-series. The SLD-15 is the smallest of this line.",
+  "DisplayCategory": 2,
+  "Availability": 1,
+  "ComponentStatsId": 1486,
+  "Faction": 204,
+  "Level": 160,
+  "Icon": "SLD15.png",
+  "Layout": "1",
+  "CellType": "1",
+  "WeaponSlotType": "\u0000",
+  "PossibleModifications": [
+    3,
+    12,
+    101
+  ]
+}

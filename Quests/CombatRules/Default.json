@@ -2,5 +2,7 @@
   "ItemType": 30,
   "Id": 1,
   "MaxEnemyShips": "50",
-  "TimeLimit": "MAX(30, 90 - level/3.33)"
+  "BattleMapSize": 250,
+  "TimeLimit": "MAX(30, 90 - level/3.33)",
+  "NextEnemyButton": false
 }

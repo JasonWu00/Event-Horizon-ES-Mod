@@ -20,7 +20,7 @@
       },
       "Rotation": 30.0,
       "AutoAimingArc": 80.0,
-      "Image": "blaster turret sprite.png",
+      "Image": "blaster hardpoint.png",
       "Size": 0.12
     },
     {
@@ -29,7 +29,7 @@
         "y": -0.2
       },
       "AutoAimingArc": 360.0,
-      "Image": "blaster turret sprite.png",
+      "Image": "blaster hardpoint.png",
       "Size": 0.12
     },
     {
@@ -38,7 +38,7 @@
       },
       "Rotation": 270.0,
       "AutoAimingArc": 80.0,
-      "Image": "blaster turret sprite.png",
+      "Image": "blaster hardpoint.png",
       "Size": 0.12
     },
     {
@@ -48,7 +48,7 @@
       },
       "Rotation": 150.0,
       "AutoAimingArc": 80.0,
-      "Image": "blaster turret sprite.png",
+      "Image": "blaster hardpoint.png",
       "Size": 0.12
     }
   ]

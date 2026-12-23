@@ -1,0 +1,9 @@
+{
+  "ItemType": 3,
+  "Id": 1474,
+  "WeaponClass": 2,
+  "ActivationType": 1,
+  "ShotSound": "*mining laser~",
+  "ShotEffectPrefab": "OrbAdditive",
+  "ControlButtonIcon": "controls_laser"
+}

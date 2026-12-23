@@ -153,11 +153,11 @@
       "BarrelId": -1
     },
     {
-      "ComponentId": 1082,
+      "ComponentId": 1496,
       "X": 11,
       "Y": 15,
       "BarrelId": 10,
-      "KeyBinding": -2
+      "KeyBinding": 2
     },
     {
       "ComponentId": 1007,

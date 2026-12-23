@@ -1,0 +1,105 @@
+{
+  "ItemType": 8,
+  "Id": 2224,
+  "ShipId": 2224,
+  "DifficultyClass": 1,
+  "BuildFaction": 224,
+  "Components": [
+    {
+      "ComponentId": 2105,
+      "X": 13,
+      "Y": 8,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1467,
+      "X": 10,
+      "Y": 9
+    },
+    {
+      "ComponentId": 1460,
+      "Modification": 101,
+      "Quality": 5,
+      "X": 13,
+      "Y": 12,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1470,
+      "X": 22,
+      "Y": 12,
+      "BarrelId": 1,
+      "KeyBinding": 1
+    },
+    {
+      "ComponentId": 1472,
+      "X": 5,
+      "Y": 13,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1472,
+      "X": 7,
+      "Y": 13,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1460,
+      "Modification": 101,
+      "Quality": 5,
+      "X": 9,
+      "Y": 14,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 2109,
+      "X": 13,
+      "Y": 16,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1470,
+      "X": 4,
+      "Y": 17,
+      "BarrelId": 2,
+      "KeyBinding": 1
+    },
+    {
+      "ComponentId": 1472,
+      "X": 22,
+      "Y": 17,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1472,
+      "X": 21,
+      "Y": 19,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1467,
+      "X": 17,
+      "Y": 20,
+      "BarrelId": 3
+    },
+    {
+      "ComponentId": 1472,
+      "X": 20,
+      "Y": 21,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1472,
+      "X": 9,
+      "Y": 25,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 1472,
+      "X": 15,
+      "Y": 27,
+      "BarrelId": -1
+    }
+  ],
+  "Perks": {}
+}

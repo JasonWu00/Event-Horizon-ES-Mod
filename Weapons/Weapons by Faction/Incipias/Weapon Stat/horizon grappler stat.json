@@ -1,0 +1,9 @@
+{
+  "ItemType": 3,
+  "Id": 1471,
+  "WeaponClass": 2,
+  "ActivationType": 1,
+  "ShotSound": "*tractor beam~",
+  "ShotEffectPrefab": "OrbAdditive",
+  "ControlButtonIcon": "controls_laser"
+}

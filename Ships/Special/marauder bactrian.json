@@ -2,10 +2,10 @@
   "ItemType": 6,
   "Id": 5004,
   "ShipType": 3,
-  "ShipRarity": 3,
+  "ShipRarity": 2,
   "SizeClass": 3,
   "Name": "Marauder Bactrian",
-  "Description": "No description.",
+  "Description": "A chariot worthy of a true pirate warlord, this upgunned and uparmored Bactrian roams the stars in search of convoys to raid and Republic of Earth kill teams to avoid.",
   "Faction": 219,
   "IconImage": "bactrian icon.png",
   "IconScale": 1.0,
@@ -36,8 +36,8 @@
         "y": 0.15
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "WeaponClass": "CLV",
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -45,8 +45,8 @@
         "y": -0.15
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "WeaponClass": "CLV",
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -54,8 +54,8 @@
         "y": -0.09
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "WeaponClass": "CLV",
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -63,8 +63,8 @@
         "y": -0.125
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "WeaponClass": "CLV",
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -72,8 +72,8 @@
         "y": 0.02
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "WeaponClass": "CLV",
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -81,8 +81,8 @@
         "y": 0.08
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "WeaponClass": "CLV",
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -90,8 +90,8 @@
         "y": -0.15
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "WeaponClass": "CLV",
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -99,8 +99,8 @@
         "y": -0.125
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "WeaponClass": "CLV",
+      "Image": "dual sunbeam hardpoint.png"
     },
     {
       "Position": {
@@ -108,8 +108,8 @@
         "y": 0.18
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "dual sunbeam turret sprite.png"
+      "WeaponClass": "CLV",
+      "Image": "dual sunbeam hardpoint.png"
     }
   ]
 }

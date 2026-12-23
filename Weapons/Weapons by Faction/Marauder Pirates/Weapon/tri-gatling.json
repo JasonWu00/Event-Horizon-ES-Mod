@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1477,
+  "Name": "Tri-Gatling Gun",
+  "Description": "The same engineers who built the Rotor Blaster looked at the Gatling Gun and decided that it needed to be triple-linked too. The weapon physically rattles and shakes when it is fired, limiting its accuracy. As the mercenary Jeremy Willis would put it, \"Them $200 bullets ain't so hot if they don't hit nuthin'.\"",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 219,
+  "Level": 125,
+  "Icon": "trigat.png",
+  "Layout": "1111",
+  "CellType": "4",
+  "WeaponId": 1477,
+  "AmmunitionId": 1320,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

@@ -2,7 +2,7 @@
   "ItemType": 6,
   "Id": 5010,
   "ShipType": 3,
-  "ShipRarity": 3,
+  "ShipRarity": 2,
   "SizeClass": 3,
   "Name": "Giftbringer",
   "Description": "This particular Republic of Earth Navy Carrier exists nowhere on the Geminus Shipyards registry list. Its hull carries extensive modifications that push the design to its limits. The Unfettered Hai know it as Giftbringer, source of many alien technologies. The Sestor Federation and Mereti Collective knows it as a pest, raiding its smaller automata patrols and plundering their outfits. Republic Intelligence desires to see it destroyed and will handsomely compensate you if you are to bring it down.",
@@ -36,7 +36,7 @@
         "y": 0.1
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -44,7 +44,7 @@
         "y": -0.1
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -52,7 +52,7 @@
         "y": -0.15
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -60,7 +60,7 @@
         "y": 0.15
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -68,7 +68,7 @@
         "y": 0.2
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -76,7 +76,7 @@
         "y": -0.2
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -84,14 +84,14 @@
         "y": 0.35
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
         "x": 0.25
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL"
+      "WeaponClass": "CLV"
     },
     {
       "Position": {
@@ -99,14 +99,14 @@
         "y": -0.35
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
         "x": -0.1
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL"
+      "WeaponClass": "CLV"
     },
     {
       "Position": {
@@ -114,7 +114,7 @@
         "y": 0.2
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -122,7 +122,7 @@
         "y": -0.2
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -130,7 +130,7 @@
         "y": 0.5
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -138,7 +138,7 @@
         "y": 0.4
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -146,7 +146,7 @@
         "y": -0.4
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
@@ -154,21 +154,21 @@
         "y": -0.5
       },
       "AutoAimingArc": 20.0,
-      "WeaponClass": "CLTM"
+      "WeaponClass": "CLVTM"
     },
     {
       "Position": {
         "x": -0.45
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL"
+      "WeaponClass": "CLV"
     },
     {
       "Position": {
         "x": -0.7
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL"
+      "WeaponClass": "CLV"
     }
   ]
 }

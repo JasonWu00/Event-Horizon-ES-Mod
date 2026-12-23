@@ -1,0 +1,59 @@
+{
+  "ItemType": 6,
+  "Id": 543,
+  "Name": "Aberrant Junior",
+  "Description": "This appears to be some kind of organo-metallic entity, made from a strange mosaic of organic tissue, conventional material, and an exotic matter that defies conventional analysis.\n\nThis variant in particular seems to be compact, smaller-than-average, and still in the process of growing.",
+  "Faction": 223,
+  "IconImage": "aberrant junior icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "aberrant junior.png",
+  "ModelScale": 1.75,
+  "EngineColor": "#8700FF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9
+      },
+      "Size": 0.2
+    }
+  ],
+  "Layout": "0000000100010000000000000010001000000000000011000110000000000001100011000000000000144144100000000000014414410000000000011112111100000000001112221110000000000441222144000000000044222224400000000002222222220000000000112222211000000000011122211100000000001112221110000000000111222111000000000001122211000000000000005550000000000000000555000000000000000055500000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.5,
+        "y": 0.1
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.5,
+        "y": -0.1
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "y": 0.4
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "y": -0.4
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    }
+  ],
+  "Features": {
+    "Regeneration": true,
+    "BuiltinDevices": [
+      14
+    ]
+  }
+}

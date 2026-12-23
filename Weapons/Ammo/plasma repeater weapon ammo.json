@@ -6,7 +6,7 @@
     "Velocity": 18.0,
     "Range": 45.6,
     "BulletPrefab": 1051,
-    "EnergyCost": 3.0,
+    "EnergyCost": 1.3,
     "CanBeDisarmed": true
   },
   "Triggers": [
@@ -25,7 +25,12 @@
   "Effects": [
     {
       "DamageType": 2,
-      "Power": 4.6
+      "Power": 1.3
+    },
+    {
+      "Type": 11,
+      "DamageType": 2,
+      "Power": 3.3
     }
   ]
 }

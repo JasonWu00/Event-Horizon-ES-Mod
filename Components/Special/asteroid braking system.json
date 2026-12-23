@@ -1,0 +1,13 @@
+{
+  "ItemType": 1,
+  "Id": 22222,
+  "Name": "Asteroid Braking System",
+  "Description": "Hold still! You are not supposed to have this.",
+  "DisplayCategory": 6,
+  "Availability": 3,
+  "ComponentStatsId": 3,
+  "Icon": "unknown.png",
+  "Color": "#E179FF",
+  "Layout": "1",
+  "DeviceId": 22222
+}

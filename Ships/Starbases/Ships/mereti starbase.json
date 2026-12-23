@@ -20,7 +20,7 @@
       },
       "Rotation": 40.0,
       "AutoAimingArc": 80.0,
-      "Image": "slicer turret sprite.png",
+      "Image": "slicer hardpoint.png",
       "Size": 0.12
     },
     {
@@ -30,7 +30,7 @@
       },
       "Rotation": 40.0,
       "AutoAimingArc": 80.0,
-      "Image": "disruptor turret sprite.png",
+      "Image": "disruptor hardpoint.png",
       "Size": 0.12
     },
     {
@@ -40,7 +40,7 @@
       },
       "Rotation": 220.0,
       "AutoAimingArc": 80.0,
-      "Image": "slicer turret sprite.png",
+      "Image": "slicer hardpoint.png",
       "Size": 0.12
     },
     {
@@ -50,7 +50,7 @@
       },
       "Rotation": 220.0,
       "AutoAimingArc": 80.0,
-      "Image": "disruptor turret sprite.png",
+      "Image": "disruptor hardpoint.png",
       "Size": 0.12
     }
   ]

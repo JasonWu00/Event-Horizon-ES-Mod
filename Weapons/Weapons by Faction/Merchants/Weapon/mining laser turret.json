@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1474,
+  "Name": "Mining Laser Turret",
+  "Description": "While asteroid miners typically prefer more nimble ships that can keep speed with asteroids, the Mining Laser Turret makes it easier for large and slow ships with spacious cargo holds to mine.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 201,
+  "Level": 25,
+  "Icon": "mining laser turret.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1474,
+  "AmmunitionId": 1474,
+  "WeaponSlotType": "L",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

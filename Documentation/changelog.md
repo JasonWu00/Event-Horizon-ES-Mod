@@ -935,7 +935,7 @@ Changelog:
   - **Added descriptions to a large number of ships**
   - Added Giftbringer, a Marauder Carrier with alien outfits, and a basic capture quest
   - Added the Jackal and Monitor to Pirates
-  - Added the Squall and Hailstone to Wandrers
+  - Added the Squall and Hailstone to Wanderers
   - Added the KIT 7 and 6 World-ship variants to Korath Exiles
   - Added the Sea Dragon and Anomalocaris to Hai
   - Added the TOR 681, MPT 41, MIP 43, NPT 103 to Sestor Federation
@@ -962,12 +962,67 @@ Changelog:
   - Adjusted parameters for many battles (starbase capture, local pirates, etc)
     - Timer now ranges from 90 at 0LY to 30 at 200LY
 
-### 0.17.1 ??? Update
+### 0.16.4 "Redias" (also the third Australian Bloody Pissmas Miracle) Update
 
 Changelog:
 - Major Updates
-  - Added a "global faction reputation" system
-  - Added a number of "faction invasion" missions that occur spontaneously
+  - **Added Ka'het Aberrants and Incipias as new factions, alongside appropriate ships and outfits**
+    - Ka'het Aberrants spawn from 375 LY and Incipias from 125 LY
+  - Added a "global faction reputation" system and tracker
+    - You lose reputation when attacking faction bases and gain reputation when doing missions
+      - Failed base attacks will also cause the enemy to reinforce the base.
+    - Beacon nodes give an opportunity to measure your current relation with all factions
+    - Started work on a number of quests related to the reputation system. They will be fully implemented in later updates.
+  - Increased map size from 200 to 250
+  - Created a new weapon slot type "V" and moved some outfits into it
+    - Adjusted all existing ships to add this weapon slot
+- Outfits
+  - Added a combined outfit quality modifier as a possible option for some drones
+  - Added shield and hull damage separation for some weapons
+  - Updated damage of some weapons to match latest Endless Sky values
+  - KP-6 Array solar generation (per cell): 6 -> 3
+  - Fixed a copy-pasted description for the Proton Punt Cannon
+  - Fixed an issue with the Korath Expeller having the wrong ammo type
+  - Fixed an issue with the Super Minelayer having unrealistically symmetrical submunition spawn patterns
+  - Gave Mereti Minelayers a custom explode vfx
+  - Sheragi Kinetic Spear now pierces shields
+  - Added various new outfits
+    - Merchant Alliance: Mining Laser, KP-6T Solar Mount
+    - Pirates: Rotor Blaster, Blaster Rotor Turret
+    - Syndicated Systems: Proton Cascader, Triple Gatling Turret
+    - Confederation of Free Worlds: Rapidfire Plasma Burster, Plasma Gatling
+    - Marauder Pirates: Tri-Gat (gun), Quad Gatling Turret, Marauder Dagger
+    - Republic of Earth: Heavy Particle Turret
+    - Wanderers: Thunderhead Rack
+- Ships
+  - Adjusted the Shooting Star
+    - Replaced death shockwave with a map wide poison cloud to prevent flinging certain ships out of the map
+  - All Pug ships now have significantly lower recharge cooldowns
+  - Fixed an issue with Pug Tulikaa 1vet and 2vet having no outfits
+  - Fixed an issue with the Quarg Skylark and Wardragon having negative regen
+  - Fixed an issue with the TF 109 having 0cd
+  - Decreased cooldown time for the Harbinger 2vet
+  - Replaced machine guns on 1vet Haulers with blasters
+  - Replaced Meteor+Sidewinder combo on Rainmaker with Typhoon+Rocket
+  - Replaced Twin Blaster on Lance with Heavy Blaster
+  - Remade the builds for numerous Merchant ships
+  - Updated Free Worlds ship builds with new weapons
+  - Adjusted the Battlecruiser
+  - Added various ships
+    - Pirates: Hornet
+    - Republic of Earth: Destroyer, Hailstorm
+- Tech
+  - Fixed an issue with the NPT 103 tech not appearing as intended in the Sestor Federaton tech tree
+  - Moved Gatling Gun to Merchant Alliance
+  - Moved Accurate Gatling to Pirates
+- Others
+  - Fixed Xmas bases not being attackable due to the Xmas event lacking combat rules
+  - Soft-fixed an issue with the asteroid mining mission not spawning asteroids to mine
+
+### 0.16.5 / 0.17.1 ??? Update
+
+Changelog:
+- Major Updates
 - Outfits
 - Ships
 - Tech
@@ -983,21 +1038,34 @@ Changelog:
 - Others
 
 ### Planned changes:
-- Add ramscoops as blue-slot energy recovery outfits
+- Reverse engines go in red slots
 - Add Korath afterburners (and maybe reversers too?)
-- Add 1vet and 2vet variants of all new ships (except drones)
-- Add new Quarg weapons (and some unused old ones) to new and old Quarg builds
 - Add the Flintlock and/or Coffer to Korath Exiles
-- Add the Cicada, Antlion, Scarab, Stag Beetle to Hai
-- Add the Ka'het Aberrants
+- Add various ships
+  - Cicada, Antlion, Scarab, Stag Beetle to Hai
+  - Palisade (Southern Quicksilver) to Free Worlds
+  - Cutlass, Super Scrapper, Tremor (from Todd's IMV and Tremor) to Marauder Pirates
+  - Support Auxiliary (from Todd's IMV) to Republic of Earth
+  - Lzdihsek (from Beyond the Sky) to Pug
+  - Robin, Swan Alt to Remnant
+  - Marauder Corvette and Dagger to Marauder Pirates
+- Add various outfits
+  - Outfit/Cargo Expansions (as drone factories) to Merchants
+  - Mining Laser to Merchants
+  - Ion Mortar to Hai
+  - AGS Trapper Minelayer and Tremor to Marauder Pirates
+  - Jump Tunnel as a super Jump Drive
+  - Thunderhead Rack to Wanderers
 - Create 3vet Merchants builds to be used in Pirates
 - Create 3vet Pirates builds to be used in Marauder Pirates
 - Create Syndicate Extremists faction to contain the nuclear missile
-- **Add the new aliens**
-  - Gegno (all 3 subfactions at once)
-  - Vyu-ira and other misc alien ships
+- **Add the new aliens** (in order of feasibility)
+  - Avgi
+    - Electric engines go everywhere
+    - Torch drives are weapons
   - Successors
-  - Incipias
+  - Vyu-ira and other misc alien ships
+  - Gegno (all 3 subfactions at once)
   - Decompression of the faction light year requirement list
 - **Add new ships and outfits**
   - Mega Freight outfits and possibly ships
@@ -1005,6 +1073,10 @@ Changelog:
 - Incorporate scanners as drone and missile capturer weapons (ON HOLD)
 - Incorporate the Shunt-Strike
 - Incorporate the IBS as a C type weapon firing triple HIPC rounds
+- Other quests
+  - Salvaging derelict ships for random outfits
+
+#### Planned Changes: Faction Reputations
 - Faction interaction missions and corresponding loot
   - Faction raids and invasions against each other (e.g. Exiles or Unfettered attacks)
     - Exiles -> Wanderers, Mereti, Sestor, Hai, Syndicate, Republic, Remnant
@@ -1013,13 +1085,29 @@ Changelog:
     - Republic, FW -> Marauders
     - FW, Merchants, Syndicate -> Pirates
     - Possibly "extra large" variants of these quests with more ships at higher light years
+  - Spying Missions
+    - Heliarchs <> Quarg
+    - Remnant <> Exiles
+    - Mereti <> Sestor
+    - Others
+  - Tech Sampling
+    - Remnant -> everything
+    - Republic -> aliens
+    - Heliarchs -> Quarg
+    - Coalition -> Humans
   - Hunter-killer revenge attacks (after reaching a relation limit; includes unique ships)
     - Auto -100 reputation with factions you stole unique ships from
   - <first> <last> challenging the player, a "worthy adversary", with a doomstack
   - Random beacon encounters:
     - Beacon node battles between different faction groups
+      - Territorial struggles, breaking up battles, saving Bactrians, etc
     - Asteroid mining
   - Reclaim quests
     - Various factions attacking stations you took from them
-  - <first> <last>
-    - Undecided as of now
+  - Max reputation rewards
+    - Open access to faction bases (shop, outfitter, shipyard)
+    - Reinforcements (special spawners for drone version of big ships)
+    - Unique ships given, if available
+    - "Tribute" (Pirates/Marauders)?
+  - Min reputation punishments
+    - Hunter-Killer forces with unique ships

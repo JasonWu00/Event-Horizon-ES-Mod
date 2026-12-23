@@ -1,0 +1,11 @@
+{
+  "ItemType": 3,
+  "Id": 1470,
+  "WeaponClass": 3,
+  "FireRate": 0.02,
+  "Spread": 180.0,
+  "Magazine": 20,
+  "ActivationType": 1,
+  "ShotEffectPrefab": "OrbAdditive",
+  "ControlButtonIcon": "star tail cell storage.png"
+}

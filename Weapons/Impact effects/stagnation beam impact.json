@@ -1,0 +1,35 @@
+{
+  "ItemType": 26,
+  "Id": 1467,
+  "Elements": [
+    {
+      "Image": "stagnation beam impact.png",
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "stagnation beam impact+1.png",
+      "StartTime": 0.05,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "stagnation beam impact+2.png",
+      "StartTime": 0.1,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "stagnation beam impact+3.png",
+      "StartTime": 0.15,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "stagnation beam impact+4.png",
+      "StartTime": 0.2,
+      "Lifetime": 0.1
+    },
+    {
+      "Image": "stagnation beam impact+5.png",
+      "StartTime": 0.25,
+      "Lifetime": 0.1
+    }
+  ]
+}

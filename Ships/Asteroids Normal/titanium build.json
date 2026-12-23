@@ -2,6 +2,7 @@
   "ItemType": 8,
   "Id": 5690,
   "ShipId": 569,
+  "AvailableForPlayer": false,
   "BuildFaction": 222,
   "Components": [
     {
@@ -17,11 +18,43 @@
       "BarrelId": -1
     },
     {
+      "ComponentId": 22222,
+      "X": 9,
+      "Y": 8,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 66,
+      "X": 10,
+      "Y": 9,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 78,
+      "X": 12,
+      "Y": 10,
+      "BarrelId": -1
+    },
+    {
       "ComponentId": 2100,
       "X": 2,
       "Y": 11,
       "BarrelId": -1
+    },
+    {
+      "ComponentId": 78,
+      "X": 11,
+      "Y": 11,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 78,
+      "X": 12,
+      "Y": 11,
+      "BarrelId": -1
     }
   ],
-  "Perks": {}
+  "Perks": {},
+  "LeftSatelliteBuild": 222,
+  "RightSatelliteBuild": 222
 }

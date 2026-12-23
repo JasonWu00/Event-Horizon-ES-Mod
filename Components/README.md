@@ -26,7 +26,8 @@ Below is an example of a component file, followed by a description of what each 
     18,
     19,
     20,
-    2
+    2,
+    102
   ]
 }
 ```

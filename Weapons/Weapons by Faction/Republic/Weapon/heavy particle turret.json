@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1484,
+  "Name": "Heavy Particle Turret",
+  "Description": "The Heavy Particle Turret hammers a target with such violence that even larger ships can be thrown off course. There is, however, no gun mount version of this weapon - its logistics footprint does not allow for such an option.",
+  "DisplayCategory": 1,
+  "Availability": 2,
+  "ComponentStatsId": 1,
+  "Faction": 205,
+  "Level": 350,
+  "Icon": "heavy particle turret.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1484,
+  "AmmunitionId": 1484,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1496,
+  "Name": "Proton Cascader",
+  "Description": "A supersized version of the Proton Gun developed independently of the Punt Gun series. Though initially mothballed, the Syndicated Systems later restored it as a spinal mount on the new Harbinger. This weapon delivers severe damage against slow-moving targets and is even more deadly up close.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 203,
+  "Level": 200,
+  "Icon": "proton cascader.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1496,
+  "AmmunitionId": 1496,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

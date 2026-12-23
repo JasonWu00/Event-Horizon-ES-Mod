@@ -1,0 +1,53 @@
+{
+  "ItemType": 6,
+  "Id": 537,
+  "Name": "Aberrant Latte",
+  "Description": "This appears to be some kind of organo-metallic entity, made from a strange mosaic of organic tissue, conventional material, and an exotic matter that defies conventional analysis.\n\nThis variant in particular seems to be as close to the baseline as can be expected from such a strange creature.",
+  "Faction": 223,
+  "IconImage": "aberrant latte icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "aberrant latte.png",
+  "ModelScale": 1.75,
+  "EngineColor": "#8700FF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.6,
+        "y": -0.2
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.6,
+        "y": 0.2
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "0000044000440000000000440004400000000001100011000000000011323110000000000113231100000000001132311000000000011323110000000000113231100000000001132311000000000011323110000000000113231100000000005532355000000000055222550000000000022222000000000000022200000000000000020000000000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.9,
+        "y": 0.3
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.9,
+        "y": -0.3
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    }
+  ],
+  "Features": {
+    "Regeneration": true,
+    "BuiltinDevices": [
+      14
+    ]
+  }
+}

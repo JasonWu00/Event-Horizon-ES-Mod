@@ -4,6 +4,7 @@
   "Name": "Asteroid Mining",
   "StartCondition": 1,
   "Weight": 1.0,
+  "UseRandomSeed": true,
   "Nodes": [
     {
       "Id": 1,

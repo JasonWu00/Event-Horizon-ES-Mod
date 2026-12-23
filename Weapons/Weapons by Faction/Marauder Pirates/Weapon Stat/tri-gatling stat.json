@@ -1,0 +1,11 @@
+{
+  "ItemType": 3,
+  "Id": 1477,
+  "WeaponClass": 4,
+  "FireRate": 20.0,
+  "Spread": 6.5,
+  "Magazine": 3,
+  "ActivationType": 1,
+  "ShotEffectPrefab": "OrbAdditive",
+  "ControlButtonIcon": "gatling.png"
+}

@@ -1,0 +1,102 @@
+{
+  "ItemType": 6,
+  "Id": 574,
+  "SizeClass": 3,
+  "Name": "Nimbus",
+  "Description": "The Nimbus is the first spaceship that the Incipias built that was truly able to navigate through a system. Since it was first manufactured it has been cherished among wealthier captains and a dream of captains just starting out.\n\nAlthough the Nimbus is labeled as a medium warship, it is multipurpose; whether one uses it for mining, passenger transport or cargo, it will perform its job nicely.",
+  "Faction": 224,
+  "IconImage": "nimbus icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "nimbus.png",
+  "ModelScale": 4.2,
+  "EngineColor": "#FF32FE",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.25
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.25
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.9
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": 0.4,
+        "y": 0.15
+      }
+    },
+    {
+      "Position": {
+        "x": 0.4,
+        "y": -0.15
+      }
+    },
+    {
+      "Position": {
+        "y": 0.2
+      }
+    },
+    {
+      "Position": {
+        "y": -0.2
+      }
+    }
+  ],
+  "Layout": "000004404424404400000000004414424414400000000000013222310000000000000013222310000000000000013222310000000000000115525511000000000000115525511000000000000112222211000000000000112222211000000000001155222551100000000001155222551100000000001111444111100000000001111444111100000000001111444111100000000001113222311100000000000113222311000000000000113222311000000000000113222311000000000000555222555000000000000555222555000000000000555222555000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.9,
+        "y": 0.125
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.95
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.85
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.9,
+        "y": -0.125
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": -0.22
+      },
+      "AutoAimingArc": 80.0,
+      "WeaponClass": "CLV",
+      "Image": "stagnation beam hardpoint.png",
+      "Size": 0.1
+    }
+  ],
+  "Features": {
+    "ArmorBonus": 0.25
+  }
+}

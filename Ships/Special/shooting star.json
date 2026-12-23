@@ -5,7 +5,7 @@
     "CustomExplosionEffect": 6000
   },
   "ShipType": 3,
-  "ShipRarity": 3,
+  "ShipRarity": 2,
   "SizeClass": 4,
   "Name": "Shooting Star",
   "Description": "This ship appears to be a hollowed-out asteroid filled with strange equipment. It is unclear what is creating the rays of light, but they must have something to do with how it moves without obvious engines. Some things are better off not questioned.",
@@ -21,18 +21,23 @@
         "x": 0.7
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL"
+      "WeaponClass": "CLV"
     },
     {
       "Position": {
         "x": 0.35
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL"
+      "WeaponClass": "CLV"
     },
     {
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL"
+      "WeaponClass": "CLV"
     }
-  ]
+  ],
+  "Features": {
+    "BuiltinDevices": [
+      134600
+    ]
+  }
 }

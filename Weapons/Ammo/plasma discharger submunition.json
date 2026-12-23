@@ -1,0 +1,36 @@
+{
+  "ItemType": 25,
+  "Id": 2468,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 10.0,
+    "Range": 60.0,
+    "BulletPrefab": 2468,
+    "EnergyCost": 3.0,
+    "CanBeDisarmed": true
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "VisualEffect": 1022
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "plasma",
+      "Color": "#00000000"
+    }
+  ],
+  "Effects": [
+    {
+      "DamageType": 2,
+      "Power": 2.5
+    },
+    {
+      "Type": 11,
+      "DamageType": 2,
+      "Power": 6.3
+    }
+  ]
+}

@@ -8,7 +8,8 @@
     "Weight": 0.1,
     "HitPoints": 50,
     "BulletPrefab": 1233,
-    "EnergyCost": 40.0
+    "EnergyCost": 40.0,
+    "CanBeDisarmed": true
   },
   "Controller": {
     "StartingVelocityModifier": 0.1
@@ -27,7 +28,8 @@
       "EffectType": 2,
       "AudioClip": "mine deploy",
       "Ammunition": 3228,
-      "Quantity": 10
+      "Quantity": 10,
+      "RandomFactor": 1.0
     },
     {
       "Condition": 2,
@@ -35,7 +37,8 @@
       "AudioClip": "mine deploy",
       "Ammunition": 3228,
       "Color": "#00000000",
-      "Quantity": 10
+      "Quantity": 10,
+      "RandomFactor": 1.0
     },
     {
       "Condition": 1,

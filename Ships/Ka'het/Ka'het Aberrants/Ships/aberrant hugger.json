@@ -1,0 +1,73 @@
+{
+  "ItemType": 6,
+  "Id": 540,
+  "SizeClass": 1,
+  "Name": "Aberrant Hugger",
+  "Description": "This appears to be some kind of organo-metallic entity, made from a strange mosaic of organic tissue, conventional material, and an exotic matter that defies conventional analysis.\n\nThis variant in particular seems to be lighter and capable of higher speeds than most other Aberrant ships, yet it still carries an enlarged armament.",
+  "Faction": 223,
+  "IconImage": "aberrant hugger icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "aberrant hugger.png",
+  "ModelScale": 2.75,
+  "EngineColor": "#8700FF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.1
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.1
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.8
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "0000000000000000000000000000000000010000001000000000000000000100000010000000000000000001000000100000000000000000010000001000000000000000000100000010000000000000000004400004400000000000000000044000044000000000000000000110000110000000000000000044100001440000000000000000441000014400000000000000001111111111000000000000000001113311100000000000000000011322311000000000000000000132222310000000000000000011222222110000000000000000112222221100000000000000000122222210000000000000000001122221100000000000000000011122111000000000000000000101221010000000000000000000112211000000000000000000001122110000000000000000000055555500000000000000000000555555000000000000000000000000000000000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.9,
+        "y": 0.3
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.9,
+        "y": -0.3
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.3,
+        "y": 0.35
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.3,
+        "y": -0.35
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    }
+  ],
+  "Features": {
+    "Regeneration": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ItemType": 25,
+  "Id": 2034,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 22.0,
+    "ParentVelocityEffect": 0.0,
+    "Range": 70.4,
+    "BulletPrefab": 2034,
+    "EnergyCost": 1.5,
+    "CanBeDisarmed": true
+  },
+  "Triggers": [
+    {
+      "Condition": 3,
+      "EffectType": 1,
+      "VisualEffect": 1034,
+      "Size": 1.0
+    },
+    {
+      "Condition": 1,
+      "EffectType": 1,
+      "AudioClip": "proton",
+      "Color": "#00000000"
+    }
+  ],
+  "Effects": [
+    {
+      "DamageType": 1,
+      "Power": 0.6
+    },
+    {
+      "Type": 11,
+      "DamageType": 1,
+      "Power": 0.2
+    }
+  ]
+}

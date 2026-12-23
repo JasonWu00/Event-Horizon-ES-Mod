@@ -9,6 +9,24 @@
       "X": 6
     },
     {
+      "ComponentId": 69,
+      "X": 6,
+      "Y": 3,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 7,
+      "Y": 3,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 8,
+      "Y": 3,
+      "BarrelId": -1
+    },
+    {
       "ComponentId": 1388,
       "X": 5,
       "Y": 4,
@@ -78,6 +96,18 @@
       "BarrelId": -1
     },
     {
+      "ComponentId": 69,
+      "X": 5,
+      "Y": 9,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 9,
+      "Y": 9,
+      "BarrelId": -1
+    },
+    {
       "ComponentId": 222,
       "X": 3,
       "Y": 10,
@@ -86,6 +116,18 @@
     {
       "ComponentId": 222,
       "X": 4,
+      "Y": 10,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 5,
+      "Y": 10,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 9,
       "Y": 10,
       "BarrelId": -1
     },
@@ -108,9 +150,39 @@
       "BarrelId": -1
     },
     {
+      "ComponentId": 69,
+      "X": 5,
+      "Y": 11,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 9,
+      "Y": 11,
+      "BarrelId": -1
+    },
+    {
       "ComponentId": 1237,
       "X": 10,
       "Y": 11,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 5,
+      "Y": 12,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 9,
+      "Y": 12,
+      "BarrelId": -1
+    },
+    {
+      "ComponentId": 69,
+      "X": 7,
+      "Y": 14,
       "BarrelId": -1
     }
   ],

@@ -35,8 +35,8 @@
         "y": 0.3
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "pug gridfire turret sprite.png",
+      "WeaponClass": "CLV",
+      "Image": "pug gridfire hardpoint.png",
       "Size": 0.12
     },
     {
@@ -45,8 +45,8 @@
         "y": -0.3
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "pug gridfire turret sprite.png",
+      "WeaponClass": "CLV",
+      "Image": "pug gridfire hardpoint.png",
       "Size": 0.12
     },
     {
@@ -54,8 +54,8 @@
         "x": -0.25
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "pug t3 am turret sprite.png",
+      "WeaponClass": "CLV",
+      "Image": "pug t3 am hardpoint.png",
       "Size": 0.12
     },
     {
@@ -64,8 +64,8 @@
         "y": 0.4
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "pug gridfire turret sprite.png",
+      "WeaponClass": "CLV",
+      "Image": "pug gridfire hardpoint.png",
       "Size": 0.12
     },
     {
@@ -74,8 +74,8 @@
         "y": -0.4
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CL",
-      "Image": "pug gridfire turret sprite.png",
+      "WeaponClass": "CLV",
+      "Image": "pug gridfire hardpoint.png",
       "Size": 0.12
     }
   ],

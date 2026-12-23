@@ -1,0 +1,9 @@
+{
+  "ItemType": 3,
+  "Id": 1467,
+  "WeaponClass": 2,
+  "ActivationType": 1,
+  "ShotSound": "*stagnation beam",
+  "ShotEffectPrefab": "OrbAdditive",
+  "ControlButtonIcon": "controls_laser"
+}

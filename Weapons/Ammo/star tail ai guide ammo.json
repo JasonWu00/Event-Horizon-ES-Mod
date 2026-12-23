@@ -1,0 +1,33 @@
+{
+  "ItemType": 25,
+  "Id": 1469,
+  "Body": {
+    "Size": 1.0,
+    "Velocity": 10.0,
+    "Range": 30.0,
+    "Weight": 0.15,
+    "EnergyCost": 2.5,
+    "CanBeDisarmed": true,
+    "AiBulletBehavior": 1
+  },
+  "Controller": {
+    "Type": 1,
+    "StartingVelocityModifier": 0.1,
+    "SmartAim": true
+  },
+  "Triggers": [
+    {
+      "Condition": 1,
+      "EffectType": 2,
+      "Ammunition": 4469,
+      "Color": "#00000000",
+      "Quantity": 1
+    }
+  ],
+  "Effects": [
+    {
+      "DamageType": 2,
+      "Power": 0.01
+    }
+  ]
+}

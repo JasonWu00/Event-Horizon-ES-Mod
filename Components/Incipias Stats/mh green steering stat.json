@@ -1,0 +1,12 @@
+{
+  "ItemType": 11,
+  "Id": 1464,
+  "Type": 1,
+  "ArmorRepairCooldownModifier": 0.0236,
+  "EnergyRechargeRate": -0.33,
+  "EnergyRechargeCooldownModifier": 0.0236,
+  "ShieldRechargeCooldownModifier": 0.0236,
+  "Weight": 25.0,
+  "EnginePower": 1.34,
+  "TurnRate": 3.68
+}

@@ -1,0 +1,85 @@
+{
+  "ItemType": 6,
+  "Id": 590,
+  "SizeClass": 1,
+  "Name": "Hailstorm",
+  "Description": "The Navy developed the Hailstorm as a replacement for the Rainmaker around the time that the Typhoon was produced. It packs significantly greater ammunition reserves but is no more maneuverable.",
+  "Faction": 205,
+  "IconImage": "hailstorm icon.png",
+  "IconScale": 1.0,
+  "ModelImage": "hailstorm.png",
+  "ModelScale": 2.25,
+  "EngineColor": "#00B2FF",
+  "Engines": [
+    {
+      "Position": {
+        "x": -0.9,
+        "y": 0.2
+      },
+      "Size": 0.1
+    },
+    {
+      "Position": {
+        "x": -0.9,
+        "y": -0.2
+      },
+      "Size": 0.1
+    }
+  ],
+  "Layout": "000000002200000000000000002200000000004440002200044400004440022220044400004440222222044400000004442244400000044404442244404440044404442244404440044401222222104440000111224422111000000111224422111000000111222222111000001111222222111100001111222222111100000111222222111000000011555555110000000001555555100000000000555555000000",
+  "Barrels": [
+    {
+      "Position": {
+        "x": 0.1,
+        "y": 0.3
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": 0.1,
+        "y": -0.3
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "y": 0.2
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "y": -0.2
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": -0.1,
+        "y": 0.5
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": -0.1,
+        "y": -0.5
+      },
+      "AutoAimingArc": 20.0,
+      "WeaponClass": "CLVMT"
+    },
+    {
+      "Position": {
+        "x": -0.05
+      },
+      "AutoAimingArc": 80.0,
+      "WeaponClass": "CLV"
+    }
+  ]
+}

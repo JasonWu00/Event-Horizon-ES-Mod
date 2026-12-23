@@ -1,0 +1,8 @@
+{
+  "ItemType": 30,
+  "Id": 100002,
+  "InitialEnemyShips": "15",
+  "MaxEnemyShips": "50",
+  "BattleMapSize": 250,
+  "TimeLimit": "MAX(30, 90 - level/3.33)"
+}

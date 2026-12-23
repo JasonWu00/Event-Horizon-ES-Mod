@@ -1,6 +1,6 @@
 {
   "ItemType": 15,
-  "Id": 1046,
+  "Id": 2061,
   "Name": "Repel Unfettered Warband",
   "StartCondition": 3,
   "Weight": 1.0,
@@ -48,7 +48,7 @@
       "Id": 3,
       "Type": 10,
       "Message": "It seems they are not willing to listen to my words. Make them listen to your guns.",
-      "Enemy": 1046,
+      "Enemy": 2061,
       "Character": 206,
       "Actions": [
         {
@@ -62,7 +62,7 @@
       "Type": 20,
       "DefaultTransition": 11,
       "FailureTransition": 6,
-      "Enemy": 1046
+      "Enemy": 2061
     },
     {
       "Id": 11,

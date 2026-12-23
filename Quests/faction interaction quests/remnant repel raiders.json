@@ -1,6 +1,6 @@
 {
   "ItemType": 15,
-  "Id": 1045,
+  "Id": 2071,
   "Name": "Repel Exiles Raiders",
   "StartCondition": 3,
   "Weight": 1.0,
@@ -48,7 +48,7 @@
       "Id": 3,
       "Type": 10,
       "Message": "Destroy the Exile raiders.",
-      "Enemy": 1045,
+      "Enemy": 2093,
       "Character": 207,
       "Actions": [
         {
@@ -62,7 +62,7 @@
       "Type": 20,
       "DefaultTransition": 11,
       "FailureTransition": 6,
-      "Enemy": 1045
+      "Enemy": 2093
     },
     {
       "Id": 11,

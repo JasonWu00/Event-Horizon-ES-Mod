@@ -1,6 +1,6 @@
 {
   "ItemType": 15,
-  "Id": 1044,
+  "Id": 2031,
   "Name": "Cull Pirates",
   "StartCondition": 3,
   "Weight": 1.0,
@@ -48,7 +48,7 @@
       "Id": 3,
       "Type": 10,
       "Message": "Destroy these pirates and clear out the trade route.",
-      "Enemy": 1044,
+      "Enemy": 2022,
       "Character": 203,
       "Actions": [
         {
@@ -62,7 +62,7 @@
       "Type": 20,
       "DefaultTransition": 11,
       "FailureTransition": 6,
-      "Enemy": 1044
+      "Enemy": 2022
     },
     {
       "Id": 11,

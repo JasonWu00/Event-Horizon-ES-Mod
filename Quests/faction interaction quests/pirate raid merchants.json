@@ -1,6 +1,6 @@
 {
   "ItemType": 15,
-  "Id": 1043,
+  "Id": 2021,
   "Name": "Raid Merchant Convoy",
   "StartCondition": 3,
   "Weight": 1.0,
@@ -48,7 +48,7 @@
       "Id": 3,
       "Type": 10,
       "Message": "There they are. Get them!",
-      "Enemy": 1043,
+      "Enemy": 2012,
       "Character": 202,
       "Actions": [
         {
@@ -62,7 +62,7 @@
       "Type": 20,
       "DefaultTransition": 11,
       "FailureTransition": 6,
-      "Enemy": 1043
+      "Enemy": 2012
     },
     {
       "Id": 11,

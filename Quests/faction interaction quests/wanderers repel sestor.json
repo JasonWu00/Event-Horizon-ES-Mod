@@ -1,6 +1,6 @@
 {
   "ItemType": 15,
-  "Id": 10471,
+  "Id": 2112,
   "Name": "Repel Sestor attack",
   "StartCondition": 3,
   "Weight": 1.0,
@@ -48,7 +48,7 @@
       "Id": 3,
       "Type": 10,
       "Message": "[repel, drive out] these invaders.",
-      "Enemy": 10471,
+      "Enemy": 21211,
       "Character": 211,
       "Actions": [
         {
@@ -62,7 +62,7 @@
       "Type": 20,
       "DefaultTransition": 11,
       "FailureTransition": 6,
-      "Enemy": 10471
+      "Enemy": 21211
     },
     {
       "Id": 11,

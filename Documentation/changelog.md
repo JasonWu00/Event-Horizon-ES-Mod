@@ -970,7 +970,7 @@ Changelog:
     - Ka'het Aberrants spawn from 375 LY and Incipias from 125 LY
   - Added a "global faction reputation" system and tracker
     - You lose reputation when attacking faction bases and gain reputation when doing missions
-      - Incipias are currently not included in the reputation tracker, this will be changed next update
+      - Failed base attacks will also cause the enemy to reinforce the base.
     - Beacon nodes give an opportunity to measure your current relation with all factions
     - Started work on a number of quests related to the reputation system. They will be fully implemented in later updates.
   - Increased map size from 200 to 250
@@ -995,6 +995,8 @@ Changelog:
     - Republic of Earth: Heavy Particle Turret
     - Wanderers: Thunderhead Rack
 - Ships
+  - Adjusted the Shooting Star
+    - Replaced death shockwave with a map wide poison cloud to prevent flinging certain ships out of the map
   - All Pug ships now have significantly lower recharge cooldowns
   - Fixed an issue with Pug Tulikaa 1vet and 2vet having no outfits
   - Fixed an issue with the Quarg Skylark and Wardragon having negative regen
@@ -1015,6 +1017,7 @@ Changelog:
   - Moved Accurate Gatling to Pirates
 - Others
   - Fixed Xmas bases not being attackable due to the Xmas event lacking combat rules
+  - Soft-fixed an issue with the asteroid mining mission not spawning asteroids to mine
 
 ### 0.16.5 / 0.17.1 ??? Update
 
@@ -1050,7 +1053,6 @@ Changelog:
   - Outfit/Cargo Expansions (as drone factories) to Merchants
   - Mining Laser to Merchants
   - Ion Mortar to Hai
-  - Proton Cascader to Syndicate
   - AGS Trapper Minelayer and Tremor to Marauder Pirates
   - Jump Tunnel as a super Jump Drive
   - Thunderhead Rack to Wanderers
@@ -1058,8 +1060,6 @@ Changelog:
 - Create 3vet Pirates builds to be used in Marauder Pirates
 - Create Syndicate Extremists faction to contain the nuclear missile
 - **Add the new aliens** (in order of feasibility)
-  - Aberrants (almost done)
-  - Incipias (in progress)
   - Avgi
     - Electric engines go everywhere
     - Torch drives are weapons

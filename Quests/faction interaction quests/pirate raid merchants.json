@@ -21,7 +21,7 @@
     {
       "Id": 1,
       "Type": 10,
-      "Message": "Some Merchant Alliance ships escaped our ambush earlier. Go clean them up and we might let you keep some loot.",
+      "Message": "Some merchant ships escaped our ambush earlier. Go clean them up and you can get a cut of the loot.",
       "Character": 202,
       "Actions": [
         {
@@ -79,7 +79,7 @@
     {
       "Id": 5,
       "Type": 10,
-      "Message": "Excellent work. Here's some of the loot we recovered from the ships. It's all yours.",
+      "Message": "Excellent work. Here's your share of the loot.",
       "Loot": 1043,
       "Character": 202,
       "Actions": [
@@ -92,7 +92,7 @@
     {
       "Id": 6,
       "Type": 10,
-      "Message": "Look what you have done.",
+      "Message": "You are a failure. Get out of here now.",
       "Character": 202,
       "Actions": [
         {
@@ -124,8 +124,30 @@
     {
       "Id": 15,
       "Type": 35,
-      "DefaultTransition": 7,
+      "DefaultTransition": 202,
       "Loot": 1043
+    },
+    {
+      "Id": 202,
+      "Type": 15,
+      "DefaultTransition": 7,
+      "Transitions": [
+        {
+          "TargetNode": 203,
+          "Requirement": {
+            "Type": 15,
+            "MaxValue": 48,
+            "Character": 202
+          }
+        }
+      ]
+    },
+    {
+      "Id": 203,
+      "Type": 55,
+      "DefaultTransition": 7,
+      "Character": 202,
+      "Value": 2
     }
   ]
 }

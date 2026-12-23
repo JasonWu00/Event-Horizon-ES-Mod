@@ -58,7 +58,7 @@
       "Actions": [
         {
           "TargetNode": 4,
-          "ButtonText": "Give resources"
+          "ButtonText": "Agree to Acquire"
         },
         {
           "TargetNode": 9,
@@ -110,7 +110,7 @@
       "Id": 7,
       "Type": 56,
       "DefaultTransition": 10,
-      "Value": 30
+      "Value": 15
     },
     {
       "Id": 8,

@@ -23,11 +23,6 @@
     {
       "DamageType": 1,
       "Power": 0.1
-    },
-    {
-      "Type": 6,
-      "DamageType": 1,
-      "Power": 1.0
     }
   ]
 }

@@ -41,7 +41,7 @@
         "y": 0.15
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     },
     {
       "Position": {
@@ -49,14 +49,14 @@
         "y": -0.15
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     },
     {
       "Position": {
         "x": 0.65
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     },
     {
       "Position": {
@@ -64,7 +64,7 @@
         "y": 0.2
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     },
     {
       "Position": {
@@ -72,7 +72,7 @@
         "y": -0.2
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     },
     {
       "Position": {
@@ -80,7 +80,7 @@
         "y": 0.2
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     },
     {
       "Position": {
@@ -88,7 +88,7 @@
         "y": -0.2
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     },
     {
       "Position": {
@@ -96,7 +96,7 @@
         "y": 0.1
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     },
     {
       "Position": {
@@ -104,7 +104,7 @@
         "y": -0.1
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     }
   ],
   "Features": {

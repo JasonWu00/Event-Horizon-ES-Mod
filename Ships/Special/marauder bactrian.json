@@ -36,7 +36,7 @@
         "y": 0.15
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV",
+      "WeaponClass": "CL",
       "Image": "dual sunbeam hardpoint.png"
     },
     {
@@ -45,7 +45,7 @@
         "y": -0.15
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV",
+      "WeaponClass": "CL",
       "Image": "dual sunbeam hardpoint.png"
     },
     {
@@ -54,7 +54,7 @@
         "y": -0.09
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV",
+      "WeaponClass": "CL",
       "Image": "dual sunbeam hardpoint.png"
     },
     {
@@ -63,7 +63,7 @@
         "y": -0.125
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV",
+      "WeaponClass": "CL",
       "Image": "dual sunbeam hardpoint.png"
     },
     {
@@ -72,7 +72,7 @@
         "y": 0.02
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV",
+      "WeaponClass": "CL",
       "Image": "dual sunbeam hardpoint.png"
     },
     {
@@ -81,7 +81,7 @@
         "y": 0.08
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV",
+      "WeaponClass": "CL",
       "Image": "dual sunbeam hardpoint.png"
     },
     {
@@ -90,7 +90,7 @@
         "y": -0.15
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV",
+      "WeaponClass": "CL",
       "Image": "dual sunbeam hardpoint.png"
     },
     {
@@ -99,7 +99,7 @@
         "y": -0.125
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV",
+      "WeaponClass": "CL",
       "Image": "dual sunbeam hardpoint.png"
     },
     {
@@ -108,7 +108,7 @@
         "y": 0.18
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV",
+      "WeaponClass": "CL",
       "Image": "dual sunbeam hardpoint.png"
     }
   ]

@@ -22,7 +22,7 @@
   "Barrels": [
     {
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     }
   ]
 }

@@ -74,7 +74,7 @@
         "y": 0.3
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     },
     {
       "Position": {
@@ -82,14 +82,14 @@
         "y": -0.3
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     },
     {
       "Position": {
         "x": -0.05
       },
       "AutoAimingArc": 80.0,
-      "WeaponClass": "CLV"
+      "WeaponClass": "CL"
     }
   ]
 }

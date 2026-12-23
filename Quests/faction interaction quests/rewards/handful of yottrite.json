@@ -9,8 +9,8 @@
         "Loot": {
           "Type": 25,
           "ItemId": 16,
-          "MinAmount": 3,
-          "MaxAmount": 5
+          "MinAmount": 5,
+          "MaxAmount": 7
         }
       }
     ]

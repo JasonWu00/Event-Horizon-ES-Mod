@@ -113,7 +113,7 @@
     {
       "ComponentId": 1080,
       "X": 11,
-      "Y": 20,
+      "Y": 18,
       "BarrelId": -1
     },
     {
@@ -133,6 +133,13 @@
       "X": 6,
       "Y": 22,
       "BarrelId": -1
+    },
+    {
+      "ComponentId": 1409,
+      "X": 12,
+      "Y": 22,
+      "BarrelId": -1,
+      "KeyBinding": 2
     },
     {
       "ComponentId": 1062,

@@ -1,0 +1,22 @@
+{
+  "ItemType": 1,
+  "Id": 1483,
+  "Name": "Plasma Repeater Turret",
+  "Description": "This turret places two Plasma Repeaters on one big mount, with a creative twist: The firing clocks have been tweaked so each individual gun fires slightly faster, allowing the turret to overall more effectively saturate an area. Because of its effectiveness, the Free Worlds have restricted the sale of this weapon to its Militia only.",
+  "DisplayCategory": 1,
+  "Availability": 1,
+  "ComponentStatsId": 1,
+  "Faction": 204,
+  "Level": 150,
+  "Icon": "plasma repeater turret.png",
+  "Layout": "111111111",
+  "CellType": "4",
+  "WeaponId": 1483,
+  "AmmunitionId": 1084,
+  "WeaponSlotType": "C",
+  "PossibleModifications": [
+    16,
+    5,
+    7
+  ]
+}

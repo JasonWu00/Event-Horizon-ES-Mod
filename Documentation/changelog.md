@@ -1021,10 +1021,12 @@ Changelog:
 
 ### 0.16.5 / 0.17.1 ??? Update
 
-Changelog:
 - Major Updates
 - Outfits
+  - Fixed the Mining Laser missing its bullet prefab
 - Ships
+  - Fixed Clipper missing a model image
+  - Gave the Destroyer an afterburner
 - Tech
 - Others
 
@@ -1085,6 +1087,8 @@ Changelog:
     - Republic, FW -> Marauders
     - FW, Merchants, Syndicate -> Pirates
     - Possibly "extra large" variants of these quests with more ships at higher light years
+  - Random Beacon Encounters (2 factions fighting, pick a side or leave)
+    - Losing still yields some rep gain with the side you helped
   - Spying Missions
     - Heliarchs <> Quarg
     - Remnant <> Exiles
@@ -1095,13 +1099,15 @@ Changelog:
     - Republic -> aliens
     - Heliarchs -> Quarg
     - Coalition -> Humans
+  - Item-limited quests
+    - Syndicate VIP transports (requires luxury accoms, possibly even a fancy pool)
   - Hunter-killer revenge attacks (after reaching a relation limit; includes unique ships)
     - Auto -100 reputation with factions you stole unique ships from
+  - 100 global rep items that unlock convenience quests
+    - Automatic base capturing, automatic node clearing / suppressing, etc
   - <first> <last> challenging the player, a "worthy adversary", with a doomstack
-  - Random beacon encounters:
-    - Beacon node battles between different faction groups
-      - Territorial struggles, breaking up battles, saving Bactrians, etc
-    - Asteroid mining
+  - Mammon, an enigmatic smuggler, and their collection of wares not available elsewhere
+    - Possible single-use quest items such as treasure maps and access codes to locked caches?
   - Reclaim quests
     - Various factions attacking stations you took from them
   - Max reputation rewards

@@ -8,7 +8,7 @@
   "Cooldown": 6.0,
   "ActivationType": 1,
   "Color": "#FFE100",
-  "Sound": "*afterburner~",
+  "Sound": "*afterburner",
   "EffectPrefab": "Flicker",
   "ControlButtonIcon": "volcano afterburner.png"
 }

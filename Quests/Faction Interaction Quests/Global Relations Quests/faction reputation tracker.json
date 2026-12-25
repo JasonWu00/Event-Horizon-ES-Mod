@@ -4340,6 +4340,17 @@
     {
       "Id": 900,
       "Type": 10,
+      "Message": "The Ka'het (including Aberrants) and indigenous space lifeforms do not track your reputation as they lack the intellect to.",
+      "Actions": [
+        {
+          "TargetNode": 901,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 901,
+      "Type": 10,
       "Message": "Check your reputation again?",
       "Actions": [
         {

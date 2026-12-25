@@ -1024,11 +1024,14 @@ Changelog:
 - Major Updates
 - Outfits
   - Fixed the Mining Laser missing its bullet prefab
+  - Fixed the Hai Railgun having unreasonably storng push force
+  - Fixed a very old bug where the Korath Banisher used the Heliarch Repulsor's beam prefab
 - Ships
-  - Fixed Clipper missing a model image
+  - Fixed Clipper and Class C Freighter missing a model image
   - Gave the Destroyer an afterburner
 - Tech
 - Others
+  - (internal) administratively reorganized weapons and quests folders
 
 ### Update Template
 
@@ -1117,3 +1120,141 @@ Changelog:
     - "Tribute" (Pirates/Marauders)?
   - Min reputation punishments
     - Hunter-Killer forces with unique ships
+
+## Per-Faction Quests
+
+Template
+- Starbase quests
+- Beacon quests
+- Special one-time quests
+- Rep threshold license quests
+- License-tied quests
+- Min/Max rep "permanent status" quests
+
+Merchant Alliance
+- Starbase quests
+  - Cargo / passenger haul to nearby base
+  - Big cargo / passenger (requires certain outfits in inventory)
+  - Urgent hauls (time limit: maybe 15 minutes?)
+  - Convoy rescues: defeat 2 waves of pirates
+    - Defeat both: full rewards
+    - Defeat only 1: partial rewards
+    - Defeat none: nothing
+  - Pirate clearing ops (big version too)
+  - Spy on pirate base
+- Beacon quests
+  - Merchants convoy shop
+  - Merchants convoy refuel
+- Special one-time quests
+- Rep threshold license quests
+  - Max/min rep: commodore of the Frontier Defense Legion
+- License-tied quests
+- Min/Max rep "permanent status" quests
+  - 100 rep: Merchants give ore processor, which unlocks a max fuel at all times quest
+
+Pirates
+- Starbase quests
+  - Kill rivals
+  - Attack merchants convoy
+  - Attack big merchants convoy
+  - Attack Syndicate security patrol
+  - Scout merchants / Syndicate base
+- Beacon quests
+- Special one-time quests
+  - Defeat 4 warlords (north, core, south, southwest)
+- Rep threshold license quests
+  - 100 rep: "Great Khan" of all pirates
+- License-tied quests
+- Min/Max rep "permanent status" quests
+
+Syndicated Systems
+- Starbase quests
+  - Clear out pirates
+  - 50 rep: clear out rogue employees
+  - Clear out marauders
+  - Bribe employee for rep
+    - Can defer (will be available again) or reject (counts as completion but no rep gain)
+  - 40 rep: haul management to nearby starbase (needs accoms, pay more)
+  - 60 rep: haul executives to nearby starbase (needs giant pool, pay lot more)
+- Beacon quests
+  - Syndicate convoy shop
+  - Syndicate convoy refuel
+  - 50 rep: special webstore (rare techs from higher factions)
+- Special one-time quests
+  - Multiple: Collections agent demands loan repayment
+    - spread across 10 payments of 25k credits each
+    - option to pay more (2x, 5x, all)
+    - option to kill the agent (-20 rep immediately)
+  - 80 rep: hunt down rogue Summit Council agent (+20 rep, get mod vanguard)
+  - -80 rep: kill pursuing Summit Council agent (-20 rep, get mod vanguard)
+- Rep threshold license quests
+  - 100 rep: Summit Council Agent
+  - -100 rep: an infinite debt
+- License-tied quests
+- Min/Max rep "permanent status" quests
+  - 100 rep: Daily wage (1000?)
+
+FW
+- Starbase quests
+  - Destroy pirates
+  - Destroy marauders (more rep gain)
+  - Destroy rogue Syndicate employees
+  - Lead training exercises (attack FW ships; "simulation")
+    - Global rep only for successes
+- Beacon quests
+  - 50 rep: Kraz Cybernetics catalog (spare Republic equipment?)
+- Special one-time quests
+- Rep threshold license quests
+  - 100 rep: honorary colonel of the militias
+- License-tied quests
+- Min/Max rep "permanent status" quests
+
+Marauder Pirates
+- Starbase quests
+  - Kill rivals
+  - Attack Syndicate convoy
+  - Attack FW militias
+  - Attack Republic ships
+- Beacon quests
+  - 50 rep: Smuggler Stashes (free equipment)
+- Special one-time quests
+  - +-75 rep: kill Beezelbub, current warlord, and take his Marauder Bactrian
+    - +-25 rep with Marauders, +20 with Republic
+- Rep threshold license quests
+  - 100 rep: "Warmaster" of all marauders
+- License-tied quests
+- Min/Max rep "permanent status" quests
+
+Republic of Earth
+- Starbase quests
+  - Eradicate marauders
+  - Partake in naval exercises (attack Republic ships; "simulation")
+    - 3 rounds?
+    - Global rep for each success
+  - Enforcement ops on Syndicate (visit and return)
+- Beacon quests
+- Special one-time quests
+- Rep threshold license quests
+- License-tied quests
+- Min/Max rep "permanent status" quests
+
+Other (not tied to faction)
+- Asteroid mining
+  - Basic
+  - Rare Minerals (Yottrite, possibly others)
+  - Weird Asteroids
+- Mammon (multiple shop tiers, track reputation)
+  - First shop (Mammon introduction)
+  - Tier 1 (Access codes for human caches, human special outfits (nukes?), tech)
+  - Tier 2 (Access codes for alien caches, alien special outfits (???), tech)
+  - Tier 3 ???
+- Alpha activities
+  - Kill Giftbringer (+10 rep with Republic, Hai, Remnant, Mereti, Sestor, Coalition)
+  - 3 supercarriers (each +20 rep)
+- Starbase rep adjustments based on global rep (use the starbase attack global rep setter as reference)
+  - Unlock shop, outfitter, shipyard for positive reps
+    - Auto-capture base at 100 global rep
+  - Starbase reinforcements for negative reps
+  - Hunter-Killer force attacks at -100 global rep
+
+<first> <last> To Be Determined

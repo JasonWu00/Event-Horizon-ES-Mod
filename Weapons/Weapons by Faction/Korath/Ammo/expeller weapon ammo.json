@@ -6,7 +6,7 @@
     "AttachedToParent": true,
     "Range": 59.0,
     "Lifetime": 0.1,
-    "BulletPrefab": 1149,
+    "BulletPrefab": 1169,
     "EnergyCost": 19.8,
     "AiBulletBehavior": 2
   },
@@ -14,7 +14,7 @@
     {
       "Condition": 3,
       "EffectType": 1,
-      "VisualEffect": 1149
+      "VisualEffect": 1169
     }
   ],
   "ImpactType": 2,

@@ -3,7 +3,6 @@
   "Id": 4,
   "Name": "$Beacon_EscapePod",
   "StartCondition": 1,
-  "Weight": 0.5,
   "Nodes": [
     {
       "Id": 1,

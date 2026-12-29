@@ -1,0 +1,212 @@
+{
+  "ItemType": 15,
+  "Id": 2011,
+  "Name": "Dispel Pirate Stragglers",
+  "StartCondition": 3,
+  "Weight": 1.0,
+  "Origin": {
+    "Type": 1,
+    "Factions": {
+      "Type": 1,
+      "List": [
+        202
+      ]
+    }
+  },
+  "Requirement": {
+    "Type": 20,
+    "Faction": 202
+  },
+  "Nodes": [
+    {
+      "Id": 1,
+      "Type": 10,
+      "Message": "A nearby convoy reported spotting stray pirates in this region. Get rid of them before they become an issue.",
+      "Character": 201,
+      "Actions": [
+        {
+          "TargetNode": 2,
+          "ButtonText": "Continue"
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Type": 17,
+      "Transitions": [
+        {
+          "TargetNode": 3,
+          "Requirement": {
+            "Type": 7,
+            "MinValue": 3,
+            "MaxValue": 4
+          }
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": 10,
+      "Message": "There they are. Get them!",
+      "Enemy": 2022,
+      "Character": 201,
+      "Actions": [
+        {
+          "TargetNode": 4,
+          "ButtonText": "Attack"
+        }
+      ]
+    },
+    {
+      "Id": 4,
+      "Type": 20,
+      "DefaultTransition": 11,
+      "FailureTransition": 6,
+      "Enemy": 2022
+    },
+    {
+      "Id": 11,
+      "Type": 17,
+      "Transitions": [
+        {
+          "TargetNode": 5,
+          "Requirement": {
+            "Type": 30
+          }
+        }
+      ]
+    },
+    {
+      "Id": 5,
+      "Type": 10,
+      "Message": "Excellent work. Our accountants will wire the payment over to you.",
+      "Loot": 1043,
+      "Character": 201,
+      "Actions": [
+        {
+          "TargetNode": 15,
+          "ButtonText": "Get paid"
+        }
+      ]
+    },
+    {
+      "Id": 6,
+      "Type": 10,
+      "Message": "We will send someone else over to clean up.",
+      "Character": 201,
+      "Actions": [
+        {
+          "TargetNode": 8,
+          "ButtonText": "$Continue"
+        }
+      ]
+    },
+    {
+      "Id": 7,
+      "Type": 56,
+      "DefaultTransition": 9,
+      "Value": 10
+    },
+    {
+      "Id": 8,
+      "Type": 56,
+      "DefaultTransition": 10,
+      "Value": -1
+    },
+    {
+      "Id": 9,
+      "Type": 40
+    },
+    {
+      "Id": 10,
+      "Type": 41
+    },
+    {
+      "Id": 15,
+      "Type": 35,
+      "DefaultTransition": 202,
+      "Loot": 2021
+    },
+    {
+      "Id": 202,
+      "Type": 15,
+      "DefaultTransition": 7,
+      "Transitions": [
+        {
+          "TargetNode": 203,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": -100,
+            "MaxValue": 48,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 205,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 49,
+            "MaxValue": 50,
+            "Character": 201
+          }
+        },
+        {
+          "TargetNode": 207,
+          "Requirement": {
+            "Type": 15,
+            "MinValue": 51,
+            "MaxValue": 100,
+            "Character": 201
+          }
+        }
+      ]
+    },
+    {
+      "Id": 203,
+      "Type": 55,
+      "DefaultTransition": 204,
+      "Character": 201,
+      "Value": 2
+    },
+    {
+      "Id": 205,
+      "Type": 50,
+      "DefaultTransition": 206,
+      "Character": 201,
+      "Value": 50
+    },
+    {
+      "Id": 204,
+      "Type": 10,
+      "Message": "You have gained 2 reputation with the Merchant Alliance.",
+      "Actions": [
+        {
+          "TargetNode": 7,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 206,
+      "Type": 10,
+      "Message": "You have reached 50 reputation with the Merchant Alliance.",
+      "Actions": [
+        {
+          "TargetNode": 7,
+          "ButtonText": "OK"
+        }
+      ]
+    },
+    {
+      "Id": 207,
+      "Type": 10,
+      "Message": "Your reputation with the Merchant Alliance is above this mission's reputation cap of 50. You will need to use other methods to raise your reputation further.",
+      "Actions": [
+        {
+          "TargetNode": 7,
+          "ButtonText": "OK"
+        }
+      ]
+    }
+  ]
+}

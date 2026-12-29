@@ -1,7 +1,7 @@
 {
   "ItemType": 15,
   "Id": 10003,
-  "Name": "Friendly Merchant nodes",
+  "Name": "Friendly Merchant nodes (neutral or positive relations with merchants only)",
   "QuestType": 3,
   "StartCondition": 2,
   "Weight": 1.0,
@@ -16,7 +16,21 @@
     "MaxRelations": 100
   },
   "Requirement": {
-    "Type": 8
+    "Type": 2,
+    "Requirements": [
+      {
+        "Type": 8
+      },
+      {
+        "Type": 20,
+        "Faction": 201
+      },
+      {
+        "Type": 15,
+        "MaxValue": 100,
+        "Character": 201
+      }
+    ]
   },
   "Nodes": [
     {

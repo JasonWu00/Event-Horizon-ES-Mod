@@ -82,7 +82,7 @@ Comment:
 Files:
   Component Images/Korath/reality class vector engines*
   Component Images/Korath/Mereti/disruptor*
-  Component Images/Pirates/blaster rotor*
+  Component Images/Pirates/*rotor*
   Component Images/Republic/dual electron*
   Component Images/Wanderers/type 0 radiant engines*
   Component Images/storage locker*

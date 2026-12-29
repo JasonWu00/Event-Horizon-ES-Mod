@@ -1030,6 +1030,10 @@ Changelog:
   - Fixed Clipper and Class C Freighter missing a model image
   - Gave the Destroyer an afterburner
 - Tech
+- Quests
+  - Set the spawn chance of the escape pod quest to 0
+  - Integrated some existing faction quests into the global rep tracker
+  - Added a number of quests for the human factions
 - Others
   - (internal) administratively reorganized weapons and quests folders
 
@@ -1040,6 +1044,7 @@ Changelog:
 - Outfits
 - Ships
 - Tech
+- Quests
 - Others
 
 ### Planned changes:
@@ -1140,6 +1145,8 @@ Merchant Alliance
     - Defeat both: full rewards
     - Defeat only 1: partial rewards
     - Defeat none: nothing
+  - Convoy escorts: pass through 3 (or variable?) nodes
+    - Each node has a chance of nothing happening or a pirate attack
   - Pirate clearing ops (big version too)
   - Spy on pirate base
 - Beacon quests
@@ -1159,6 +1166,8 @@ Pirates
   - Attack big merchants convoy
   - Attack Syndicate security patrol
   - Scout merchants / Syndicate base
+  - Smuggling mission: pass through 3 nodes
+    - Each node has a chance of nothing or an enemy force
 - Beacon quests
 - Special one-time quests
   - Defeat 4 warlords (north, core, south, southwest)
@@ -1174,6 +1183,7 @@ Syndicated Systems
   - Clear out marauders
   - Bribe employee for rep
     - Can defer (will be available again) or reject (counts as completion but no rep gain)
+    - Multiple options (shop, outfitter, shipyard, each with its own cost)
   - 40 rep: haul management to nearby starbase (needs accoms, pay more)
   - 60 rep: haul executives to nearby starbase (needs giant pool, pay lot more)
 - Beacon quests
@@ -1215,6 +1225,7 @@ Marauder Pirates
   - Attack Syndicate convoy
   - Attack FW militias
   - Attack Republic ships
+  - Big smuggling missions (pirate smuggling but everything is bigger)
 - Beacon quests
   - 50 rep: Smuggler Stashes (free equipment)
 - Special one-time quests
@@ -1231,7 +1242,7 @@ Republic of Earth
   - Partake in naval exercises (attack Republic ships; "simulation")
     - 3 rounds?
     - Global rep for each success
-  - Enforcement ops on Syndicate (visit and return)
+  - Enforcement ops on Syndicate (visit and return, possibly fight defenses, possibly chase down escapees)
 - Beacon quests
 - Special one-time quests
 - Rep threshold license quests

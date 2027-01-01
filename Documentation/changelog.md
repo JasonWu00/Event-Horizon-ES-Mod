@@ -1149,9 +1149,11 @@ Merchant Alliance
     - Each node has a chance of nothing happening or a pirate attack
   - Pirate clearing ops (big version too)
   - Spy on pirate base
+  - Merchant self-defense training exercises
 - Beacon quests
   - Merchants convoy shop
   - Merchants convoy refuel
+  - Escape pod: bring merchants back to base
 - Special one-time quests
 - Rep threshold license quests
   - Max/min rep: commodore of the Frontier Defense Legion
@@ -1186,6 +1188,7 @@ Syndicated Systems
     - Multiple options (shop, outfitter, shipyard, each with its own cost)
   - 40 rep: haul management to nearby starbase (needs accoms, pay more)
   - 60 rep: haul executives to nearby starbase (needs giant pool, pay lot more)
+  - Special ship live fire testing
 - Beacon quests
   - Syndicate convoy shop
   - Syndicate convoy refuel
@@ -1197,6 +1200,7 @@ Syndicated Systems
     - option to kill the agent (-20 rep immediately)
   - 80 rep: hunt down rogue Summit Council agent (+20 rep, get mod vanguard)
   - -80 rep: kill pursuing Summit Council agent (-20 rep, get mod vanguard)
+    - Bribery guy gives you hints in exchange for creds
 - Rep threshold license quests
   - 100 rep: Summit Council Agent
   - -100 rep: an infinite debt
